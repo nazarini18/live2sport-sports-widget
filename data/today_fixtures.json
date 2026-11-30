@@ -1,161 +1,161 @@
 {
   "provider": "TVEvents.org",
   "provider_url": "https://tvevents.org",
-  "updated_at": "2026-11-29 13:54:17 UTC",
+  "updated_at": "2026-11-30 16:26:38 UTC",
   "total_fixtures": 17,
   "fixtures": [
     {
-      "title": "Ulsan HD vs Jeonbuk Hyundai Motors",
+      "title": "Persatuan Kota Pasuruan vs PSMS Medan",
       "sport": "Soccer",
-      "league": "South Korean K-League 1",
-      "time": "November 29, 2026 00:00:00",
-      "url": "https://tvevents.org/Soccer.php/Ulsan-HD---Jeonbuk-Hyundai-Motors/3925574/",
-      "has_tv": true,
-      "has_pred": true
-    },
-    {
-      "title": "Chungnam Asan vs Busan I Park",
-      "sport": "Soccer",
-      "league": "South Korean K-League 2",
-      "time": "November 29, 2026 00:00:00",
-      "url": "https://tvevents.org/Soccer.php/Chungnam-Asan---Busan-I-Park/3925576/",
-      "has_tv": true,
-      "has_pred": true
-    },
-    {
-      "title": "Cheonan City vs Daegu",
-      "sport": "Soccer",
-      "league": "South Korean K-League 2",
-      "time": "November 29, 2026 00:00:00",
-      "url": "https://tvevents.org/Soccer.php/Cheonan-City---Daegu/3925577/",
-      "has_tv": true,
-      "has_pred": true
-    },
-    {
-      "title": "Gimpo vs Hwaseong",
-      "sport": "Soccer",
-      "league": "South Korean K-League 2",
-      "time": "November 29, 2026 00:00:00",
-      "url": "https://tvevents.org/Soccer.php/Gimpo---Hwaseong/3925578/",
-      "has_tv": true,
-      "has_pred": true
-    },
-    {
-      "title": "Gyeongnam vs Seoul E-Land",
-      "sport": "Soccer",
-      "league": "South Korean K-League 2",
-      "time": "November 29, 2026 00:00:00",
-      "url": "https://tvevents.org/Soccer.php/Gyeongnam---Seoul-E-Land/3925579/",
+      "league": "Indonesian Championship",
+      "time": "November 30, 2026 03:30:00",
+      "url": "https://tvevents.org/Soccer.php/Persatuan-Kota-Pasuruan---PSMS-Medan/3932061/",
       "has_tv": true,
       "has_pred": false
     },
     {
-      "title": "Jeonnam Dragons vs Suwon Bluewings",
+      "title": "Wales U19 W vs Israel U19 W",
       "sport": "Soccer",
-      "league": "South Korean K-League 2",
-      "time": "November 29, 2026 00:00:00",
-      "url": "https://tvevents.org/Soccer.php/Jeonnam-Dragons---Suwon-Bluewings/3925580/",
-      "has_tv": true,
-      "has_pred": true
-    },
-    {
-      "title": "JX Eneos Sunflowers vs Denso Iris",
-      "sport": "Basketball",
-      "league": "Japan W League Basketball",
-      "time": "November 29, 2026 00:00:00",
-      "url": "https://tvevents.org/Basketball.php/JX-Eneos-Sunflowers---Denso-Iris/3932803/",
+      "league": "UEFA Euro U19 Women",
+      "time": "November 30, 2026 03:30:00",
+      "url": "https://tvevents.org/Soccer.php/Wales-U19-W---Israel-U19-W/3934337/",
       "has_tv": false,
       "has_pred": false
     },
     {
-      "title": "Fujitsu Red Wave vs Aisin Wings",
-      "sport": "Basketball",
-      "league": "Japan W League Basketball",
-      "time": "November 29, 2026 00:00:00",
-      "url": "https://tvevents.org/Basketball.php/Fujitsu-Red-Wave---Aisin-Wings/3932966/",
+      "title": "Cyprus W vs Luxembourg W",
+      "sport": "Soccer",
+      "league": "Friendly International Women",
+      "time": "November 30, 2026 04:00:00",
+      "url": "https://tvevents.org/Soccer.php/Cyprus-W---Luxembourg-W/3933093/",
       "has_tv": false,
       "has_pred": false
     },
     {
-      "title": "Toyota Boshoku Sunshine Rabbits vs Chanson V-Magic",
-      "sport": "Basketball",
-      "league": "Japan W League Basketball",
-      "time": "November 29, 2026 00:00:00",
-      "url": "https://tvevents.org/Basketball.php/Toyota-Boshoku-Sunshine-Rabbits---Chanson-V-Magic/3932967/",
+      "title": "Thitsar Arman vs Yadanarbon",
+      "sport": "Soccer",
+      "league": "Myanmar M League",
+      "time": "November 30, 2026 04:00:00",
+      "url": "https://tvevents.org/Soccer.php/Thitsar-Arman---Yadanarbon/3934431/",
+      "has_tv": true,
+      "has_pred": false
+    },
+    {
+      "title": "Odishi 1919 vs Aragvi Dusheti",
+      "sport": "Soccer",
+      "league": "Georgian Erovnuli Liga 2",
+      "time": "November 30, 2026 04:30:00",
+      "url": "https://tvevents.org/Soccer.php/Odishi-1919---Aragvi-Dusheti/3934637/",
       "has_tv": false,
       "has_pred": false
     },
     {
-      "title": "Fiji vs Indonesia",
+      "title": "Ahrobiznes Volochysk vs Kolos Kovalivka 2",
+      "sport": "Soccer",
+      "league": "Ukrainian Persha Liga",
+      "time": "November 30, 2026 05:00:00",
+      "url": "https://tvevents.org/Soccer.php/Ahrobiznes-Volochysk---Kolos-Kovalivka-2/3930254/",
+      "has_tv": false,
+      "has_pred": true
+    },
+    {
+      "title": "Politehnica Timișoara vs Agronomia București",
+      "sport": "Basketball",
+      "league": "Romanian Liga National Basketball Women",
+      "time": "November 30, 2026 04:00:00",
+      "url": "https://tvevents.org/Basketball.php/Politehnica-TimiC899oara---Agronomia-BucureC899ti/3934795/",
+      "has_tv": false,
+      "has_pred": false
+    },
+    {
+      "title": "Asan Woori Bank Wibee vs Incheon Shinhan Bank S-Birds",
+      "sport": "Basketball",
+      "league": "WKBL",
+      "time": "November 30, 2026 05:00:00",
+      "url": "https://tvevents.org/Basketball.php/Asan-Woori-Bank-Wibee---Incheon-Shinhan-Bank-S-Birds/3934264/",
+      "has_tv": false,
+      "has_pred": false
+    },
+    {
+      "title": "Quezon Huskers vs Abra Weavers",
+      "sport": "Basketball",
+      "league": "Philippines MBPL",
+      "time": "November 30, 2026 05:30:00",
+      "url": "https://tvevents.org/Basketball.php/Quezon-Huskers---Abra-Weavers/3934796/",
+      "has_tv": false,
+      "has_pred": false
+    },
+    {
+      "title": "Sri Lanka vs Kuwait",
       "sport": "Basketball",
       "league": "Asia Cup Basketball",
-      "time": "November 29, 2026 00:00:00",
-      "url": "https://tvevents.org/Basketball.php/Fiji---Indonesia/3932995/",
+      "time": "November 30, 2026 07:00:00",
+      "url": "https://tvevents.org/Basketball.php/Sri-Lanka---Kuwait/3934327/",
       "has_tv": true,
       "has_pred": false
     },
     {
-      "title": "Karan Singh vs William Rejchtman Vinciguerra",
+      "title": "Rares Teodor Pieleanu vs Joshua Charlton",
       "sport": "Tennis",
-      "league": "ITF Men Singles M25 Bhopal",
-      "time": "November 29, 2026 00:00:00",
-      "url": "https://tvevents.org/Tennis.php/Karan-Singh---William-Rejchtman-Vinciguerra/3932825/",
+      "league": "Challenger Men Singles Chisinau 2",
+      "time": "November 30, 2026 03:35:00",
+      "url": "https://tvevents.org/Tennis.php/Rares-Teodor-Pieleanu---Joshua-Charlton/3934189/",
       "has_tv": false,
       "has_pred": false
     },
     {
-      "title": "Sebastian Gima vs Thilo Behrmann",
+      "title": "Lorenzo Rottoli vs Vladislav Melnic",
       "sport": "Tennis",
-      "league": "ITF Men Singles M15 Antalya 9",
-      "time": "November 29, 2026 02:00:00",
-      "url": "https://tvevents.org/Tennis.php/Sebastian-Gima---Thilo-Behrmann/3932909/",
+      "league": "Challenger Men Singles Chisinau 2",
+      "time": "November 30, 2026 03:35:00",
+      "url": "https://tvevents.org/Tennis.php/Lorenzo-Rottoli---Vladislav-Melnic/3934293/",
+      "has_tv": false,
+      "has_pred": true
+    },
+    {
+      "title": "Elena Pridankina vs Valentina Ryser",
+      "sport": "Tennis",
+      "league": "Challenger Women Singles Angers",
+      "time": "November 30, 2026 04:00:00",
+      "url": "https://tvevents.org/Tennis.php/Elena-Pridankina---Valentina-Ryser/3933463/",
       "has_tv": false,
       "has_pred": false
     },
     {
-      "title": "Ani Amiraghyan vs Anna Petkovic",
+      "title": "Jannik Maute vs Wojciech Marek",
       "sport": "Tennis",
-      "league": "ITF Women Singles W15 Antalya 9",
-      "time": "November 29, 2026 02:00:00",
-      "url": "https://tvevents.org/Tennis.php/Ani-Amiraghyan---Anna-Petkovic/3933095/",
+      "league": "Challenger Men Singles Soma Bay",
+      "time": "November 30, 2026 04:00:00",
+      "url": "https://tvevents.org/Tennis.php/Jannik-Maute---Wojciech-Marek/3934253/",
       "has_tv": false,
       "has_pred": false
     },
     {
-      "title": "Pierluigi Basile vs Conor Gannon",
-      "sport": "Tennis",
-      "league": "ITF Men Singles M15 Heraklion 12",
-      "time": "November 29, 2026 02:30:00",
-      "url": "https://tvevents.org/Tennis.php/Pierluigi-Basile---Conor-Gannon/3932957/",
-      "has_tv": false,
-      "has_pred": false
-    },
-    {
-      "title": "Yokohama GRITS vs Anyang Halla",
+      "title": "Ermak Angarsk vs Proton Novovoronezh",
       "sport": "Ice Hockey",
-      "league": "Asia League Ice Hockey",
-      "time": "November 29, 2026 00:00:00",
-      "url": "https://tvevents.org/Hockey.php/Yokohama-GRITS---Anyang-Halla/3932860/",
+      "league": "RHL",
+      "time": "November 30, 2026 06:00:00",
+      "url": "https://tvevents.org/Hockey.php/Ermak-Angarsk---Proton-Novovoronezh/3934027/",
       "has_tv": false,
       "has_pred": false
     },
     {
-      "title": "Nikkō Ice Bucks vs Red Eagles Hokkaido",
+      "title": "Sokol Krasnoyarsk vs Ryazan",
       "sport": "Ice Hockey",
-      "league": "Asia League Ice Hockey",
-      "time": "November 29, 2026 00:00:00",
-      "url": "https://tvevents.org/Hockey.php/NikkC58D-Ice-Bucks---Red-Eagles-Hokkaido/3932889/",
+      "league": "VHL",
+      "time": "November 30, 2026 07:00:00",
+      "url": "https://tvevents.org/Hockey.php/Sokol-Krasnoyarsk---Ryazan/3931585/",
       "has_tv": false,
-      "has_pred": false
+      "has_pred": true
     },
     {
-      "title": "Sibirskie Snaypery vs Sputnik Almetyevsk",
+      "title": "Dynamo-Altay vs AKM",
       "sport": "Ice Hockey",
-      "league": "MHL",
-      "time": "November 29, 2026 01:00:00",
-      "url": "https://tvevents.org/Hockey.php/Sibirskie-Snaypery---Sputnik-Almetyevsk/3931161/",
+      "league": "VHL",
+      "time": "November 30, 2026 07:00:00",
+      "url": "https://tvevents.org/Hockey.php/Dynamo-Altay---AKM/3932645/",
       "has_tv": false,
-      "has_pred": false
+      "has_pred": true
     }
   ]
 }

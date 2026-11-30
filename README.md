@@ -36,27 +36,27 @@ Try the interactive widget directly in your browser:
 ## 📅 Today's Featured Match Center (Live Broadcast Directory)
 
 <!-- DAILY_MATCHES_START -->
-*Daily schedule snapshot curated from the [TVEvents.org](https://tvevents.org) broadcast engine. Last updated: 2026-11-29 13:54 UTC.*
+*Daily schedule snapshot curated from the [TVEvents.org](https://tvevents.org) broadcast engine. Last updated: 2026-11-30 16:26 UTC.*
 
 | Sport | Match | Competition | Kick-off | Live TV Broadcast & Channels |
 | :--- | :--- | :--- | :---: | :--- |
-| **Soccer** | Ulsan HD vs Jeonbuk Hyundai Motors | South Korean K-League 1 | November 29, 2026 00:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Ulsan-HD---Jeonbuk-Hyundai-Motors/3925574/) |
-| **Soccer** | Chungnam Asan vs Busan I Park | South Korean K-League 2 | November 29, 2026 00:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Chungnam-Asan---Busan-I-Park/3925576/) |
-| **Soccer** | Cheonan City vs Daegu | South Korean K-League 2 | November 29, 2026 00:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Cheonan-City---Daegu/3925577/) |
-| **Soccer** | Gimpo vs Hwaseong | South Korean K-League 2 | November 29, 2026 00:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Gimpo---Hwaseong/3925578/) |
-| **Soccer** | Gyeongnam vs Seoul E-Land | South Korean K-League 2 | November 29, 2026 00:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Gyeongnam---Seoul-E-Land/3925579/) |
-| **Soccer** | Jeonnam Dragons vs Suwon Bluewings | South Korean K-League 2 | November 29, 2026 00:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Jeonnam-Dragons---Suwon-Bluewings/3925580/) |
-| **Basketball** | JX Eneos Sunflowers vs Denso Iris | Japan W League Basketball | November 29, 2026 00:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Basketball.php/JX-Eneos-Sunflowers---Denso-Iris/3932803/) |
-| **Basketball** | Fujitsu Red Wave vs Aisin Wings | Japan W League Basketball | November 29, 2026 00:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Basketball.php/Fujitsu-Red-Wave---Aisin-Wings/3932966/) |
-| **Basketball** | Toyota Boshoku Sunshine Rabbits vs Chanson V-Magic | Japan W League Basketball | November 29, 2026 00:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Basketball.php/Toyota-Boshoku-Sunshine-Rabbits---Chanson-V-Magic/3932967/) |
-| **Basketball** | Fiji vs Indonesia | Asia Cup Basketball | November 29, 2026 00:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Basketball.php/Fiji---Indonesia/3932995/) |
-| **Tennis** | Karan Singh vs William Rejchtman Vinciguerra | ITF Men Singles M25 Bhopal | November 29, 2026 00:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Tennis.php/Karan-Singh---William-Rejchtman-Vinciguerra/3932825/) |
-| **Tennis** | Sebastian Gima vs Thilo Behrmann | ITF Men Singles M15 Antalya 9 | November 29, 2026 02:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Tennis.php/Sebastian-Gima---Thilo-Behrmann/3932909/) |
-| **Tennis** | Ani Amiraghyan vs Anna Petkovic | ITF Women Singles W15 Antalya 9 | November 29, 2026 02:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Tennis.php/Ani-Amiraghyan---Anna-Petkovic/3933095/) |
-| **Tennis** | Pierluigi Basile vs Conor Gannon | ITF Men Singles M15 Heraklion 12 | November 29, 2026 02:30:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Tennis.php/Pierluigi-Basile---Conor-Gannon/3932957/) |
-| **Ice Hockey** | Yokohama GRITS vs Anyang Halla | Asia League Ice Hockey | November 29, 2026 00:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Hockey.php/Yokohama-GRITS---Anyang-Halla/3932860/) |
-| **Ice Hockey** | Nikkō Ice Bucks vs Red Eagles Hokkaido | Asia League Ice Hockey | November 29, 2026 00:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Hockey.php/NikkC58D-Ice-Bucks---Red-Eagles-Hokkaido/3932889/) |
-| **Ice Hockey** | Sibirskie Snaypery vs Sputnik Almetyevsk | MHL | November 29, 2026 01:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Hockey.php/Sibirskie-Snaypery---Sputnik-Almetyevsk/3931161/) |
+| **Soccer** | Persatuan Kota Pasuruan vs PSMS Medan | Indonesian Championship | November 30, 2026 03:30:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Persatuan-Kota-Pasuruan---PSMS-Medan/3932061/) |
+| **Soccer** | Wales U19 W vs Israel U19 W | UEFA Euro U19 Women | November 30, 2026 03:30:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Wales-U19-W---Israel-U19-W/3934337/) |
+| **Soccer** | Cyprus W vs Luxembourg W | Friendly International Women | November 30, 2026 04:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Cyprus-W---Luxembourg-W/3933093/) |
+| **Soccer** | Thitsar Arman vs Yadanarbon | Myanmar M League | November 30, 2026 04:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Thitsar-Arman---Yadanarbon/3934431/) |
+| **Soccer** | Odishi 1919 vs Aragvi Dusheti | Georgian Erovnuli Liga 2 | November 30, 2026 04:30:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Odishi-1919---Aragvi-Dusheti/3934637/) |
+| **Soccer** | Ahrobiznes Volochysk vs Kolos Kovalivka 2 | Ukrainian Persha Liga | November 30, 2026 05:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Ahrobiznes-Volochysk---Kolos-Kovalivka-2/3930254/) |
+| **Basketball** | Politehnica Timișoara vs Agronomia București | Romanian Liga National Basketball Women | November 30, 2026 04:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Basketball.php/Politehnica-TimiC899oara---Agronomia-BucureC899ti/3934795/) |
+| **Basketball** | Asan Woori Bank Wibee vs Incheon Shinhan Bank S-Birds | WKBL | November 30, 2026 05:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Basketball.php/Asan-Woori-Bank-Wibee---Incheon-Shinhan-Bank-S-Birds/3934264/) |
+| **Basketball** | Quezon Huskers vs Abra Weavers | Philippines MBPL | November 30, 2026 05:30:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Basketball.php/Quezon-Huskers---Abra-Weavers/3934796/) |
+| **Basketball** | Sri Lanka vs Kuwait | Asia Cup Basketball | November 30, 2026 07:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Basketball.php/Sri-Lanka---Kuwait/3934327/) |
+| **Tennis** | Rares Teodor Pieleanu vs Joshua Charlton | Challenger Men Singles Chisinau 2 | November 30, 2026 03:35:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Tennis.php/Rares-Teodor-Pieleanu---Joshua-Charlton/3934189/) |
+| **Tennis** | Lorenzo Rottoli vs Vladislav Melnic | Challenger Men Singles Chisinau 2 | November 30, 2026 03:35:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Tennis.php/Lorenzo-Rottoli---Vladislav-Melnic/3934293/) |
+| **Tennis** | Elena Pridankina vs Valentina Ryser | Challenger Women Singles Angers | November 30, 2026 04:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Tennis.php/Elena-Pridankina---Valentina-Ryser/3933463/) |
+| **Tennis** | Jannik Maute vs Wojciech Marek | Challenger Men Singles Soma Bay | November 30, 2026 04:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Tennis.php/Jannik-Maute---Wojciech-Marek/3934253/) |
+| **Ice Hockey** | Ermak Angarsk vs Proton Novovoronezh | RHL | November 30, 2026 06:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Hockey.php/Ermak-Angarsk---Proton-Novovoronezh/3934027/) |
+| **Ice Hockey** | Sokol Krasnoyarsk vs Ryazan | VHL | November 30, 2026 07:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Hockey.php/Sokol-Krasnoyarsk---Ryazan/3931585/) |
+| **Ice Hockey** | Dynamo-Altay vs AKM | VHL | November 30, 2026 07:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Hockey.php/Dynamo-Altay---AKM/3932645/) |
 
 <!-- DAILY_MATCHES_END -->
 
