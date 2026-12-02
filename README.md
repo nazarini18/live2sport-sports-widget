@@ -141,6 +141,21 @@ Explore international tournament broadcast guides by sport:
 
 ---
 
+## 🔌 Public Sports Data JSON API (OpenAPI 3.0) & AI Index
+
+Developers and AI agents can also access structured match schedules, live scores, and TV broadcast data directly via the **Public Sports Data JSON API (v1)** operated by **Live2Sport LLC** ([TVEvents.org](https://tvevents.org/) & [Live2Sport.com](https://live2sport.com/), active since 2012):
+
+* **API Documentation:** [tvevents.org/sports-api.php](https://tvevents.org/sports-api.php) | [live2sport.com/sports-api.php](https://live2sport.com/sports-api.php)
+* **OpenAPI 3.0 Spec:** [tvevents.org/api/v1/openapi.json](https://tvevents.org/api/v1/openapi.json) | [live2sport.com/api/v1/openapi.json](https://live2sport.com/api/v1/openapi.json)
+* **AI / LLM Index (`llms.txt`):** [tvevents.org/llms.txt](https://tvevents.org/llms.txt) | [live2sport.com/llms.txt](https://live2sport.com/llms.txt)
+* **Official Channels:** [YouTube (@Live2Sport_com)](https://www.youtube.com/@Live2Sport_com) | [Telegram (@live2sport)](https://t.me/live2sport)
+
+```bash
+curl -s https://live2sport.com/api/v1/matches
+```
+
+---
+
 ## 📄 License & Attribution
 
 This project is licensed under the **GNU General Public License v2.0 (GPLv2)**.  
