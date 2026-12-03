@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "org.tvevents/sports-data",
+  "description": "Global multi-sport MCP server for TV broadcast schedules, live scores, market odds consensus, and algorithmic match forecasts across 27+ sports via TVEvents.org.",
+  "websiteUrl": "https://tvevents.org/sports-api.php",
+  "repository": {
+    "url": "https://github.com/nazarini18/live2sport-sports-widget",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://tvevents.org/api/v1/mcp.php"
+    }
+  ]
+}
