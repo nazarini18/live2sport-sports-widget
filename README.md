@@ -147,6 +147,7 @@ Developers and AI agents can also access structured match schedules, live scores
 
 * **API Documentation:** [tvevents.org/sports-api.php](https://tvevents.org/sports-api.php) | [live2sport.com/sports-api.php](https://live2sport.com/sports-api.php)
 * **OpenAPI 3.0 Spec:** [tvevents.org/api/v1/openapi.json](https://tvevents.org/api/v1/openapi.json) | [live2sport.com/api/v1/openapi.json](https://live2sport.com/api/v1/openapi.json)
+* **MCP Server (JSON-RPC 2.0):** [tvevents.org/api/v1/mcp.php](https://tvevents.org/api/v1/mcp.php) (`list_sports`, `list_matches`)
 * **AI / LLM Index (`llms.txt`):** [tvevents.org/llms.txt](https://tvevents.org/llms.txt) | [live2sport.com/llms.txt](https://live2sport.com/llms.txt)
 * **RapidAPI & Dev.to:** [RapidAPI Hub](https://rapidapi.com/NazarKusyi/api/tvevents-sports-tv-schedule-live-scores-api) | [Dev.to (@live2sport)](https://dev.to/live2sport)
 * **Official Channels:** [YouTube (@Live2Sport_com)](https://www.youtube.com/@Live2Sport_com) | [Telegram (@live2sport)](https://t.me/live2sport)
