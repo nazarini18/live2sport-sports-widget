@@ -1,161 +1,161 @@
 {
   "provider": "TVEvents.org",
   "provider_url": "https://tvevents.org",
-  "updated_at": "2026-12-01 23:21:58 UTC",
+  "updated_at": "2026-12-03 04:30:43 UTC",
   "total_fixtures": 17,
   "fixtures": [
     {
-      "title": "Thailand W vs Malawi W",
+      "title": "Ufalya Simba vs Vita Club",
       "sport": "Soccer",
-      "league": "Friendly International Women",
-      "time": "December 01, 2026 02:00:00",
-      "url": "https://tvevents.org/Soccer.php/Thailand-W---Malawi-W/3934932/",
+      "league": "DR Congo Ligue 1",
+      "time": "December 03, 2026 03:00:00",
+      "url": "https://tvevents.org/Soccer.php/Ufalya-Simba---Vita-Club/3936844/",
       "has_tv": false,
       "has_pred": false
     },
     {
-      "title": "Huế vs PVF-CAND",
+      "title": "Wales U19 W vs Spain U19 W",
       "sport": "Soccer",
-      "league": "Vietnamese V League 2",
-      "time": "December 01, 2026 03:30:00",
-      "url": "https://tvevents.org/Soccer.php/HuE1BABF---PVF-CAND/3930554/",
+      "league": "UEFA Euro U19 Women",
+      "time": "December 03, 2026 03:30:00",
+      "url": "https://tvevents.org/Soccer.php/Wales-U19-W---Spain-U19-W/3937525/",
+      "has_tv": false,
+      "has_pred": false
+    },
+    {
+      "title": "Dynamo U19 Kyiv vs Obolon U19",
+      "sport": "Soccer",
+      "league": "Ukrainian U19 League",
+      "time": "December 03, 2026 04:00:00",
+      "url": "https://tvevents.org/Soccer.php/Dynamo-U19-Kyiv---Obolon-U19/3933623/",
+      "has_tv": false,
+      "has_pred": false
+    },
+    {
+      "title": "LNZ U19 vs Shakhtar Donetsk U19",
+      "sport": "Soccer",
+      "league": "Ukrainian U19 League",
+      "time": "December 03, 2026 04:00:00",
+      "url": "https://tvevents.org/Soccer.php/LNZ-U19---Shakhtar-Donetsk-U19/3933624/",
+      "has_tv": false,
+      "has_pred": false
+    },
+    {
+      "title": "ISPE vs Shan United",
+      "sport": "Soccer",
+      "league": "Myanmar M League",
+      "time": "December 03, 2026 04:00:00",
+      "url": "https://tvevents.org/Soccer.php/ISPE---Shan-United/3937158/",
       "has_tv": true,
       "has_pred": false
     },
     {
-      "title": "Đồng Tâm Long An vs Lâm Đồng",
+      "title": "Pakhtakor vs Sogdiana Jizzakh",
       "sport": "Soccer",
-      "league": "Vietnamese V League 2",
-      "time": "December 01, 2026 03:30:00",
-      "url": "https://tvevents.org/Soccer.php/C490E1BB93ng-TC3A2m-Long-An---LC3A2m-C490E1BB93ng/3930555/",
-      "has_tv": true,
-      "has_pred": false
-    },
-    {
-      "title": "Bangladesh Police vs Mohammedan",
-      "sport": "Soccer",
-      "league": "Bangladesh Federation Cup",
-      "time": "December 01, 2026 03:30:00",
-      "url": "https://tvevents.org/Soccer.php/Bangladesh-Police---Mohammedan/3935083/",
+      "league": "Uzbek League",
+      "time": "December 03, 2026 04:00:00",
+      "url": "https://tvevents.org/Soccer.php/Pakhtakor---Sogdiana-Jizzakh/3937379/",
       "has_tv": false,
       "has_pred": false
     },
     {
-      "title": "PWD SC vs Dhaka Wanderers",
-      "sport": "Soccer",
-      "league": "Bangladesh Federation Cup",
-      "time": "December 01, 2026 03:30:00",
-      "url": "https://tvevents.org/Soccer.php/PWD-SC---Dhaka-Wanderers/3935084/",
-      "has_tv": false,
-      "has_pred": true
-    },
-    {
-      "title": "Bashundhara Kings vs Arambagh Krira Sangha",
-      "sport": "Soccer",
-      "league": "Bangladesh Federation Cup",
-      "time": "December 01, 2026 03:30:00",
-      "url": "https://tvevents.org/Soccer.php/Bashundhara-Kings---Arambagh-Krira-Sangha/3935389/",
-      "has_tv": false,
-      "has_pred": false
-    },
-    {
-      "title": "Geelong Venom vs Townsville Fire",
+      "title": "Adelaide Lightning vs Southside Flyers",
       "sport": "Basketball",
       "league": "Australian WNBL",
-      "time": "December 01, 2026 03:00:00",
-      "url": "https://tvevents.org/Basketball.php/Geelong-Venom---Townsville-Fire/3933615/",
+      "time": "December 03, 2026 03:00:00",
+      "url": "https://tvevents.org/Basketball.php/Adelaide-Lightning---Southside-Flyers/3935904/",
       "has_tv": true,
+      "has_pred": false
+    },
+    {
+      "title": "Brisbane Bullets vs Perth Wildcats",
+      "sport": "Basketball",
+      "league": "Australian NBL",
+      "time": "December 03, 2026 04:00:00",
+      "url": "https://tvevents.org/Basketball.php/Brisbane-Bullets---Perth-Wildcats/3934641/",
+      "has_tv": true,
+      "has_pred": false
+    },
+    {
+      "title": "Goyang Sono Skygunners vs Seoul SK Knights",
+      "sport": "Basketball",
+      "league": "KBL",
+      "time": "December 03, 2026 05:00:00",
+      "url": "https://tvevents.org/Basketball.php/Goyang-Sono-Skygunners---Seoul-SK-Knights/3937314/",
+      "has_tv": false,
       "has_pred": true
     },
     {
-      "title": "ICIM Arad vs Agronomia București",
+      "title": "Changwon LG Sakers vs Anyang",
       "sport": "Basketball",
-      "league": "Romanian Liga National Basketball Women",
-      "time": "December 01, 2026 06:00:00",
-      "url": "https://tvevents.org/Basketball.php/ICIM-Arad---Agronomia-BucureC899ti/3856375/",
+      "league": "KBL",
+      "time": "December 03, 2026 05:00:00",
+      "url": "https://tvevents.org/Basketball.php/Changwon-LG-Sakers---Anyang/3937315/",
       "has_tv": false,
-      "has_pred": false
+      "has_pred": true
     },
     {
-      "title": "Shandong Sports Lottery vs Shanghai Baoshan Dahua",
-      "sport": "Basketball",
-      "league": "WCBA",
-      "time": "December 01, 2026 06:30:00",
-      "url": "https://tvevents.org/Basketball.php/Shandong-Sports-Lottery---Shanghai-Baoshan-Dahua/3934948/",
-      "has_tv": false,
-      "has_pred": false
-    },
-    {
-      "title": "Jiangsu Phoenix vs Wuhan Shengfan",
-      "sport": "Basketball",
-      "league": "WCBA",
-      "time": "December 01, 2026 06:30:00",
-      "url": "https://tvevents.org/Basketball.php/Jiangsu-Phoenix---Wuhan-Shengfan/3934949/",
-      "has_tv": false,
-      "has_pred": false
-    },
-    {
-      "title": "Kristjan Tamm vs Jan Wygona",
+      "title": "Essa Qabazard vs Dominik Palan",
       "sport": "Tennis",
       "league": "ITF Men Singles M15 Islamabad 3",
-      "time": "December 01, 2026 00:00:00",
-      "url": "https://tvevents.org/Tennis.php/Kristjan-Tamm---Jan-Wygona/3934996/",
+      "time": "December 03, 2026 00:00:00",
+      "url": "https://tvevents.org/Tennis.php/Essa-Qabazard---Dominik-Palan/3937673/",
       "has_tv": false,
       "has_pred": false
     },
     {
-      "title": "Essa Qabazard vs Bogdan Seleznev",
+      "title": "Sena Okabe vs Muhammad Shoaib",
       "sport": "Tennis",
       "league": "ITF Men Singles M15 Islamabad 3",
-      "time": "December 01, 2026 00:00:00",
-      "url": "https://tvevents.org/Tennis.php/Essa-Qabazard---Bogdan-Seleznev/3935047/",
+      "time": "December 03, 2026 00:00:00",
+      "url": "https://tvevents.org/Tennis.php/Sena-Okabe---Muhammad-Shoaib/3937710/",
       "has_tv": false,
       "has_pred": false
     },
     {
-      "title": "Debasis Sahoo vs Arjun Rathi",
+      "title": "Radimir Lutkovskii vs Nikita Ianin",
       "sport": "Tennis",
-      "league": "ITF Men Singles M15 Gwalior",
-      "time": "December 01, 2026 00:00:00",
-      "url": "https://tvevents.org/Tennis.php/Debasis-Sahoo---Arjun-Rathi/3935177/",
+      "league": "ITF Men Singles M15 Islamabad 3",
+      "time": "December 03, 2026 00:00:00",
+      "url": "https://tvevents.org/Tennis.php/Radimir-Lutkovskii---Nikita-Ianin/3938081/",
       "has_tv": false,
       "has_pred": false
     },
     {
-      "title": "Hitesh Chauhan vs Yash Chaurasia",
+      "title": "Dmytro Shirokyi vs Saveliy Ivanov",
       "sport": "Tennis",
-      "league": "ITF Men Singles M15 Gwalior",
-      "time": "December 01, 2026 00:00:00",
-      "url": "https://tvevents.org/Tennis.php/Hitesh-Chauhan---Yash-Chaurasia/3935217/",
+      "league": "ITF Men Singles M15 Islamabad 3",
+      "time": "December 03, 2026 00:00:00",
+      "url": "https://tvevents.org/Tennis.php/Dmytro-Shirokyi---Saveliy-Ivanov/3938082/",
       "has_tv": false,
       "has_pred": false
     },
     {
-      "title": "Nomad vs Beibarys Atyrau",
-      "sport": "Ice Hockey",
-      "league": "Kazakh Ice Hockey Championship",
-      "time": "December 01, 2026 04:00:00",
-      "url": "https://tvevents.org/Hockey.php/Nomad---Beibarys-Atyrau/3933995/",
-      "has_tv": false,
-      "has_pred": false
-    },
-    {
-      "title": "Ermak Angarsk vs Proton Novovoronezh",
+      "title": "Dinamo-576 vs Arktika Murmansk",
       "sport": "Ice Hockey",
       "league": "RHL",
-      "time": "December 01, 2026 06:00:00",
-      "url": "https://tvevents.org/Hockey.php/Ermak-Angarsk---Proton-Novovoronezh/3935078/",
+      "time": "December 03, 2026 05:00:00",
+      "url": "https://tvevents.org/Hockey.php/Dinamo-576---Arktika-Murmansk/3937584/",
       "has_tv": false,
       "has_pred": false
     },
     {
-      "title": "Kristall Saratov vs Progress Glazov",
+      "title": "Avtomobilist Yekaterinburg vs Traktor Chelyabinsk",
       "sport": "Ice Hockey",
-      "league": "RHL",
-      "time": "December 01, 2026 08:00:00",
-      "url": "https://tvevents.org/Hockey.php/Kristall-Saratov---Progress-Glazov/3934916/",
-      "has_tv": false,
+      "league": "KHL",
+      "time": "December 03, 2026 09:00:00",
+      "url": "https://tvevents.org/Hockey.php/Avtomobilist-Yekaterinburg---Traktor-Chelyabinsk/3934867/",
+      "has_tv": true,
       "has_pred": false
+    },
+    {
+      "title": "Metallurg Magnitogorsk vs SKA Saint Petersburg",
+      "sport": "Ice Hockey",
+      "league": "KHL",
+      "time": "December 03, 2026 09:00:00",
+      "url": "https://tvevents.org/Hockey.php/Metallurg-Magnitogorsk---SKA-Saint-Petersburg/3934868/",
+      "has_tv": true,
+      "has_pred": true
     }
   ]
 }
