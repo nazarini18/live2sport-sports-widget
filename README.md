@@ -36,27 +36,27 @@ Try the interactive widget directly in your browser:
 ## 📅 Today's Featured Match Center (Live Broadcast Directory)
 
 <!-- DAILY_MATCHES_START -->
-*Daily schedule snapshot curated from the [TVEvents.org](https://tvevents.org) broadcast engine. Last updated: 2026-12-03 04:30 UTC.*
+*Daily schedule snapshot curated from the [TVEvents.org](https://tvevents.org) broadcast engine. Last updated: 2026-12-04 05:40 UTC.*
 
 | Sport | Match | Competition | Kick-off | Live TV Broadcast & Channels |
 | :--- | :--- | :--- | :---: | :--- |
-| **Soccer** | Ufalya Simba vs Vita Club | DR Congo Ligue 1 | December 03, 2026 03:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Ufalya-Simba---Vita-Club/3936844/) |
-| **Soccer** | Wales U19 W vs Spain U19 W | UEFA Euro U19 Women | December 03, 2026 03:30:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Wales-U19-W---Spain-U19-W/3937525/) |
-| **Soccer** | Dynamo U19 Kyiv vs Obolon U19 | Ukrainian U19 League | December 03, 2026 04:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Dynamo-U19-Kyiv---Obolon-U19/3933623/) |
-| **Soccer** | LNZ U19 vs Shakhtar Donetsk U19 | Ukrainian U19 League | December 03, 2026 04:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/LNZ-U19---Shakhtar-Donetsk-U19/3933624/) |
-| **Soccer** | ISPE vs Shan United | Myanmar M League | December 03, 2026 04:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/ISPE---Shan-United/3937158/) |
-| **Soccer** | Pakhtakor vs Sogdiana Jizzakh | Uzbek League | December 03, 2026 04:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Pakhtakor---Sogdiana-Jizzakh/3937379/) |
-| **Basketball** | Adelaide Lightning vs Southside Flyers | Australian WNBL | December 03, 2026 03:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Basketball.php/Adelaide-Lightning---Southside-Flyers/3935904/) |
-| **Basketball** | Brisbane Bullets vs Perth Wildcats | Australian NBL | December 03, 2026 04:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Basketball.php/Brisbane-Bullets---Perth-Wildcats/3934641/) |
-| **Basketball** | Goyang Sono Skygunners vs Seoul SK Knights | KBL | December 03, 2026 05:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Basketball.php/Goyang-Sono-Skygunners---Seoul-SK-Knights/3937314/) |
-| **Basketball** | Changwon LG Sakers vs Anyang | KBL | December 03, 2026 05:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Basketball.php/Changwon-LG-Sakers---Anyang/3937315/) |
-| **Tennis** | Essa Qabazard vs Dominik Palan | ITF Men Singles M15 Islamabad 3 | December 03, 2026 00:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Tennis.php/Essa-Qabazard---Dominik-Palan/3937673/) |
-| **Tennis** | Sena Okabe vs Muhammad Shoaib | ITF Men Singles M15 Islamabad 3 | December 03, 2026 00:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Tennis.php/Sena-Okabe---Muhammad-Shoaib/3937710/) |
-| **Tennis** | Radimir Lutkovskii vs Nikita Ianin | ITF Men Singles M15 Islamabad 3 | December 03, 2026 00:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Tennis.php/Radimir-Lutkovskii---Nikita-Ianin/3938081/) |
-| **Tennis** | Dmytro Shirokyi vs Saveliy Ivanov | ITF Men Singles M15 Islamabad 3 | December 03, 2026 00:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Tennis.php/Dmytro-Shirokyi---Saveliy-Ivanov/3938082/) |
-| **Ice Hockey** | Dinamo-576 vs Arktika Murmansk | RHL | December 03, 2026 05:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Hockey.php/Dinamo-576---Arktika-Murmansk/3937584/) |
-| **Ice Hockey** | Avtomobilist Yekaterinburg vs Traktor Chelyabinsk | KHL | December 03, 2026 09:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Hockey.php/Avtomobilist-Yekaterinburg---Traktor-Chelyabinsk/3934867/) |
-| **Ice Hockey** | Metallurg Magnitogorsk vs SKA Saint Petersburg | KHL | December 03, 2026 09:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Hockey.php/Metallurg-Magnitogorsk---SKA-Saint-Petersburg/3934868/) |
+| **Soccer** | Albania W vs Thailand W | Friendly International Women | December 04, 2026 02:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Albania-W---Thailand-W/3937298/) |
+| **Soccer** | Bali United Pusam vs PSM Makassar | Indonesian Super League | December 04, 2026 03:30:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Bali-United-Pusam---PSM-Makassar/3932905/) |
+| **Soccer** | Persik Kediri vs Isenmulang Kalteng | Indonesian Super League | December 04, 2026 03:30:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Persik-Kediri---Isenmulang-Kalteng/3934227/) |
+| **Soccer** | Preston Lions vs Sydney United | Australian Championship | December 04, 2026 03:30:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Preston-Lions---Sydney-United/3935538/) |
+| **Soccer** | Mohammedan vs Bangladesh Police | Bangladesh BFL | December 04, 2026 03:30:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Mohammedan---Bangladesh-Police/3937591/) |
+| **Soccer** | Tokyo vs Kawasaki Frontale | Japan J1 League | December 04, 2026 04:30:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Tokyo---Kawasaki-Frontale/3934228/) |
+| **Basketball** | New Zealand Breakers vs Melbourne United | Australian NBL | December 04, 2026 01:30:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Basketball.php/New-Zealand-Breakers---Melbourne-United/3934643/) |
+| **Basketball** | Canberra Capitals vs Bendigo Spirit | Australian WNBL | December 04, 2026 03:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Basketball.php/Canberra-Capitals---Bendigo-Spirit/3936837/) |
+| **Basketball** | Illawarra Hawks vs Sydney Kings | Australian NBL | December 04, 2026 03:30:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Basketball.php/Illawarra-Hawks---Sydney-Kings/3934644/) |
+| **Basketball** | Barangay Ginebra San Miguel vs TNT Tropang 5G | Philippines - Governors Cup | December 04, 2026 04:15:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Basketball.php/Barangay-Ginebra-San-Miguel---TNT-Tropang-5G/3937421/) |
+| **Tennis** | Nikola Djosic vs Pranav Karthik | ITF Men Singles M15 Gwalior | December 04, 2026 00:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Tennis.php/Nikola-Djosic---Pranav-Karthik/3938737/) |
+| **Tennis** | Madhwin Kamath vs Saheb Sodhi | ITF Men Singles M15 Gwalior | December 04, 2026 00:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Tennis.php/Madhwin-Kamath---Saheb-Sodhi/3938823/) |
+| **Tennis** | Priska Madelyn Nugroho vs Shruti Ahlawat | ITF Women Singles W15 Gurugram 2 | December 04, 2026 00:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Tennis.php/Priska-Madelyn-Nugroho---Shruti-Ahlawat/3938824/) |
+| **Tennis** | Maayan Laron vs Kamonwan Yodpetch | ITF Women Singles W15 Gurugram 2 | December 04, 2026 00:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Tennis.php/Maayan-Laron---Kamonwan-Yodpetch/3938825/) |
+| **Ice Hockey** | Beibarys Atyrau vs Nomad | Kazakh Ice Hockey Championship | December 04, 2026 04:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Hockey.php/Beibarys-Atyrau---Nomad/3881503/) |
+| **Ice Hockey** | Dynamo-Altay vs Ryazan | VHL | December 04, 2026 07:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Hockey.php/Dynamo-Altay---Ryazan/3937360/) |
+| **Ice Hockey** | Sibir Novosibirsk vs Spartak Moscow | KHL | December 04, 2026 07:30:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Hockey.php/Sibir-Novosibirsk---Spartak-Moscow/3935886/) |
 
 <!-- DAILY_MATCHES_END -->
 
