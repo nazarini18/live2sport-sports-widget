@@ -1,161 +1,161 @@
 {
   "provider": "TVEvents.org",
   "provider_url": "https://tvevents.org",
-  "updated_at": "2026-12-04 05:40:34 UTC",
+  "updated_at": "2026-12-05 13:56:38 UTC",
   "total_fixtures": 17,
   "fixtures": [
     {
-      "title": "Albania W vs Thailand W",
+      "title": "Anyang vs Gwangju",
       "sport": "Soccer",
-      "league": "Friendly International Women",
-      "time": "December 04, 2026 02:00:00",
-      "url": "https://tvevents.org/Soccer.php/Albania-W---Thailand-W/3937298/",
-      "has_tv": false,
-      "has_pred": false
-    },
-    {
-      "title": "Bali United Pusam vs PSM Makassar",
-      "sport": "Soccer",
-      "league": "Indonesian Super League",
-      "time": "December 04, 2026 03:30:00",
-      "url": "https://tvevents.org/Soccer.php/Bali-United-Pusam---PSM-Makassar/3932905/",
+      "league": "South Korean K-League 1",
+      "time": "December 05, 2026 00:00:00",
+      "url": "https://tvevents.org/Soccer.php/Anyang---Gwangju/3932874/",
       "has_tv": true,
-      "has_pred": false
+      "has_pred": true
     },
     {
-      "title": "Persik Kediri vs Isenmulang Kalteng",
+      "title": "Gimcheon Sangmu vs Pohang Steelers",
       "sport": "Soccer",
-      "league": "Indonesian Super League",
-      "time": "December 04, 2026 03:30:00",
-      "url": "https://tvevents.org/Soccer.php/Persik-Kediri---Isenmulang-Kalteng/3934227/",
+      "league": "South Korean K-League 1",
+      "time": "December 05, 2026 00:00:00",
+      "url": "https://tvevents.org/Soccer.php/Gimcheon-Sangmu---Pohang-Steelers/3932875/",
       "has_tv": true,
-      "has_pred": false
+      "has_pred": true
     },
     {
-      "title": "Preston Lions vs Sydney United",
+      "title": "Jeju vs Bucheon",
       "sport": "Soccer",
-      "league": "Australian Championship",
-      "time": "December 04, 2026 03:30:00",
-      "url": "https://tvevents.org/Soccer.php/Preston-Lions---Sydney-United/3935538/",
+      "league": "South Korean K-League 1",
+      "time": "December 05, 2026 00:00:00",
+      "url": "https://tvevents.org/Soccer.php/Jeju---Bucheon/3932876/",
       "has_tv": true,
-      "has_pred": false
+      "has_pred": true
     },
     {
-      "title": "Mohammedan vs Bangladesh Police",
-      "sport": "Soccer",
-      "league": "Bangladesh BFL",
-      "time": "December 04, 2026 03:30:00",
-      "url": "https://tvevents.org/Soccer.php/Mohammedan---Bangladesh-Police/3937591/",
-      "has_tv": false,
-      "has_pred": false
-    },
-    {
-      "title": "Tokyo vs Kawasaki Frontale",
+      "title": "Urawa Red Diamonds vs Nagoya Grampus",
       "sport": "Soccer",
       "league": "Japan J1 League",
-      "time": "December 04, 2026 04:30:00",
-      "url": "https://tvevents.org/Soccer.php/Tokyo---Kawasaki-Frontale/3934228/",
+      "time": "December 05, 2026 00:00:00",
+      "url": "https://tvevents.org/Soccer.php/Urawa-Red-Diamonds---Nagoya-Grampus/3934170/",
       "has_tv": true,
       "has_pred": true
     },
     {
-      "title": "New Zealand Breakers vs Melbourne United",
-      "sport": "Basketball",
-      "league": "Australian NBL",
-      "time": "December 04, 2026 01:30:00",
-      "url": "https://tvevents.org/Basketball.php/New-Zealand-Breakers---Melbourne-United/3934643/",
+      "title": "Tokyo Verdy vs Kyoto Sanga",
+      "sport": "Soccer",
+      "league": "Japan J1 League",
+      "time": "December 05, 2026 00:00:00",
+      "url": "https://tvevents.org/Soccer.php/Tokyo-Verdy---Kyoto-Sanga/3934171/",
       "has_tv": true,
-      "has_pred": false
-    },
-    {
-      "title": "Canberra Capitals vs Bendigo Spirit",
-      "sport": "Basketball",
-      "league": "Australian WNBL",
-      "time": "December 04, 2026 03:00:00",
-      "url": "https://tvevents.org/Basketball.php/Canberra-Capitals---Bendigo-Spirit/3936837/",
-      "has_tv": true,
-      "has_pred": false
-    },
-    {
-      "title": "Illawarra Hawks vs Sydney Kings",
-      "sport": "Basketball",
-      "league": "Australian NBL",
-      "time": "December 04, 2026 03:30:00",
-      "url": "https://tvevents.org/Basketball.php/Illawarra-Hawks---Sydney-Kings/3934644/",
-      "has_tv": true,
-      "has_pred": false
-    },
-    {
-      "title": "Barangay Ginebra San Miguel vs TNT Tropang 5G",
-      "sport": "Basketball",
-      "league": "Philippines - Governors Cup",
-      "time": "December 04, 2026 04:15:00",
-      "url": "https://tvevents.org/Basketball.php/Barangay-Ginebra-San-Miguel---TNT-Tropang-5G/3937421/",
-      "has_tv": false,
       "has_pred": true
     },
     {
-      "title": "Nikola Djosic vs Pranav Karthik",
-      "sport": "Tennis",
-      "league": "ITF Men Singles M15 Gwalior",
-      "time": "December 04, 2026 00:00:00",
-      "url": "https://tvevents.org/Tennis.php/Nikola-Djosic---Pranav-Karthik/3938737/",
+      "title": "Consadole Sapporo vs Albirex Niigata",
+      "sport": "Soccer",
+      "league": "Japan J2 League",
+      "time": "December 05, 2026 00:00:00",
+      "url": "https://tvevents.org/Soccer.php/Consadole-Sapporo---Albirex-Niigata/3934174/",
+      "has_tv": true,
+      "has_pred": true
+    },
+    {
+      "title": "Goyang Sono Skygunners vs Anyang",
+      "sport": "Basketball",
+      "league": "KBL",
+      "time": "December 05, 2026 00:00:00",
+      "url": "https://tvevents.org/Basketball.php/Goyang-Sono-Skygunners---Anyang/3939947/",
       "has_tv": false,
       "has_pred": false
     },
     {
-      "title": "Madhwin Kamath vs Saheb Sodhi",
-      "sport": "Tennis",
-      "league": "ITF Men Singles M15 Gwalior",
-      "time": "December 04, 2026 00:00:00",
-      "url": "https://tvevents.org/Tennis.php/Madhwin-Kamath---Saheb-Sodhi/3938823/",
+      "title": "Changwon LG Sakers vs Daegu KOGAS",
+      "sport": "Basketball",
+      "league": "KBL",
+      "time": "December 05, 2026 00:00:00",
+      "url": "https://tvevents.org/Basketball.php/Changwon-LG-Sakers---Daegu-KOGAS/3939948/",
       "has_tv": false,
       "has_pred": false
     },
     {
-      "title": "Priska Madelyn Nugroho vs Shruti Ahlawat",
+      "title": "Incheon Shinhan Bank S-Birds vs Busan BNK Sum",
+      "sport": "Basketball",
+      "league": "WKBL",
+      "time": "December 05, 2026 00:00:00",
+      "url": "https://tvevents.org/Basketball.php/Incheon-Shinhan-Bank-S-Birds---Busan-BNK-Sum/3939950/",
+      "has_tv": false,
+      "has_pred": false
+    },
+    {
+      "title": "Gifu Swoops vs Kumamoto Volters",
+      "sport": "Basketball",
+      "league": "Japan B League One",
+      "time": "December 05, 2026 00:05:00",
+      "url": "https://tvevents.org/Basketball.php/Gifu-Swoops---Kumamoto-Volters/3938250/",
+      "has_tv": false,
+      "has_pred": false
+    },
+    {
+      "title": "Kamonwan Yodpetch vs Jensi Dipakbhai Kanabar",
       "sport": "Tennis",
       "league": "ITF Women Singles W15 Gurugram 2",
-      "time": "December 04, 2026 00:00:00",
-      "url": "https://tvevents.org/Tennis.php/Priska-Madelyn-Nugroho---Shruti-Ahlawat/3938824/",
+      "time": "December 05, 2026 00:00:00",
+      "url": "https://tvevents.org/Tennis.php/Kamonwan-Yodpetch---Jensi-Dipakbhai-Kanabar/3940112/",
       "has_tv": false,
       "has_pred": false
     },
     {
-      "title": "Maayan Laron vs Kamonwan Yodpetch",
+      "title": "Priska Madelyn Nugroho vs Sonal Patil",
       "sport": "Tennis",
       "league": "ITF Women Singles W15 Gurugram 2",
-      "time": "December 04, 2026 00:00:00",
-      "url": "https://tvevents.org/Tennis.php/Maayan-Laron---Kamonwan-Yodpetch/3938825/",
+      "time": "December 05, 2026 00:00:00",
+      "url": "https://tvevents.org/Tennis.php/Priska-Madelyn-Nugroho---Sonal-Patil/3940113/",
       "has_tv": false,
       "has_pred": false
     },
     {
-      "title": "Beibarys Atyrau vs Nomad",
-      "sport": "Ice Hockey",
-      "league": "Kazakh Ice Hockey Championship",
-      "time": "December 04, 2026 04:00:00",
-      "url": "https://tvevents.org/Hockey.php/Beibarys-Atyrau---Nomad/3881503/",
+      "title": "Pranav Karthik vs Madhwin Kamath",
+      "sport": "Tennis",
+      "league": "ITF Men Singles M15 Gwalior",
+      "time": "December 05, 2026 00:30:00",
+      "url": "https://tvevents.org/Tennis.php/Pranav-Karthik---Madhwin-Kamath/3940422/",
       "has_tv": false,
       "has_pred": false
     },
     {
-      "title": "Dynamo-Altay vs Ryazan",
-      "sport": "Ice Hockey",
-      "league": "VHL",
-      "time": "December 04, 2026 07:00:00",
-      "url": "https://tvevents.org/Hockey.php/Dynamo-Altay---Ryazan/3937360/",
+      "title": "Thilo Behrmann vs Alessio Basile",
+      "sport": "Tennis",
+      "league": "ITF Men Singles M15 Antalya 10",
+      "time": "December 05, 2026 02:30:00",
+      "url": "https://tvevents.org/Tennis.php/Thilo-Behrmann---Alessio-Basile/3940115/",
       "has_tv": false,
       "has_pred": false
     },
     {
-      "title": "Sibir Novosibirsk vs Spartak Moscow",
+      "title": "Tohoku Free Blades vs Nikkō Ice Bucks",
       "sport": "Ice Hockey",
-      "league": "KHL",
-      "time": "December 04, 2026 07:30:00",
-      "url": "https://tvevents.org/Hockey.php/Sibir-Novosibirsk---Spartak-Moscow/3935886/",
-      "has_tv": true,
-      "has_pred": true
+      "league": "Asia League Ice Hockey",
+      "time": "December 05, 2026 00:00:00",
+      "url": "https://tvevents.org/Hockey.php/Tohoku-Free-Blades---NikkC58D-Ice-Bucks/3937265/",
+      "has_tv": false,
+      "has_pred": false
+    },
+    {
+      "title": "Red Eagles Hokkaido vs Anyang Halla",
+      "sport": "Ice Hockey",
+      "league": "Asia League Ice Hockey",
+      "time": "December 05, 2026 01:00:00",
+      "url": "https://tvevents.org/Hockey.php/Red-Eagles-Hokkaido---Anyang-Halla/3937289/",
+      "has_tv": false,
+      "has_pred": false
+    },
+    {
+      "title": "Yokohama GRITS vs Stars Kobe",
+      "sport": "Ice Hockey",
+      "league": "Asia League Ice Hockey",
+      "time": "December 05, 2026 01:00:00",
+      "url": "https://tvevents.org/Hockey.php/Yokohama-GRITS---Stars-Kobe/3937290/",
+      "has_tv": false,
+      "has_pred": false
     }
   ]
 }
