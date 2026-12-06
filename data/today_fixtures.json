@@ -1,141 +1,132 @@
 {
   "provider": "TVEvents.org",
   "provider_url": "https://tvevents.org",
-  "updated_at": "2026-12-05 13:56:38 UTC",
+  "updated_at": "2026-12-06 14:06:01 UTC",
   "total_fixtures": 17,
   "fixtures": [
     {
-      "title": "Anyang vs Gwangju",
-      "sport": "Soccer",
-      "league": "South Korean K-League 1",
-      "time": "December 05, 2026 00:00:00",
-      "url": "https://tvevents.org/Soccer.php/Anyang---Gwangju/3932874/",
-      "has_tv": true,
-      "has_pred": true
-    },
-    {
-      "title": "Gimcheon Sangmu vs Pohang Steelers",
-      "sport": "Soccer",
-      "league": "South Korean K-League 1",
-      "time": "December 05, 2026 00:00:00",
-      "url": "https://tvevents.org/Soccer.php/Gimcheon-Sangmu---Pohang-Steelers/3932875/",
-      "has_tv": true,
-      "has_pred": true
-    },
-    {
-      "title": "Jeju vs Bucheon",
-      "sport": "Soccer",
-      "league": "South Korean K-League 1",
-      "time": "December 05, 2026 00:00:00",
-      "url": "https://tvevents.org/Soccer.php/Jeju---Bucheon/3932876/",
-      "has_tv": true,
-      "has_pred": true
-    },
-    {
-      "title": "Urawa Red Diamonds vs Nagoya Grampus",
+      "title": "Sanfrecce Hiroshima vs Vissel Kobe",
       "sport": "Soccer",
       "league": "Japan J1 League",
-      "time": "December 05, 2026 00:00:00",
-      "url": "https://tvevents.org/Soccer.php/Urawa-Red-Diamonds---Nagoya-Grampus/3934170/",
+      "time": "December 06, 2026 00:00:00",
+      "url": "https://tvevents.org/Soccer.php/Sanfrecce-Hiroshima---Vissel-Kobe/3934089/",
       "has_tv": true,
       "has_pred": true
     },
     {
-      "title": "Tokyo Verdy vs Kyoto Sanga",
-      "sport": "Soccer",
-      "league": "Japan J1 League",
-      "time": "December 05, 2026 00:00:00",
-      "url": "https://tvevents.org/Soccer.php/Tokyo-Verdy---Kyoto-Sanga/3934171/",
-      "has_tv": true,
-      "has_pred": true
-    },
-    {
-      "title": "Consadole Sapporo vs Albirex Niigata",
+      "title": "Vegalta Sendai vs Shonan Bellmare",
       "sport": "Soccer",
       "league": "Japan J2 League",
-      "time": "December 05, 2026 00:00:00",
-      "url": "https://tvevents.org/Soccer.php/Consadole-Sapporo---Albirex-Niigata/3934174/",
+      "time": "December 06, 2026 00:00:00",
+      "url": "https://tvevents.org/Soccer.php/Vegalta-Sendai---Shonan-Bellmare/3934094/",
       "has_tv": true,
       "has_pred": true
     },
     {
-      "title": "Goyang Sono Skygunners vs Anyang",
+      "title": "Kataller Toyama vs Omiya Ardija",
+      "sport": "Soccer",
+      "league": "Japan J2 League",
+      "time": "December 06, 2026 00:00:00",
+      "url": "https://tvevents.org/Soccer.php/Kataller-Toyama---Omiya-Ardija/3934095/",
+      "has_tv": true,
+      "has_pred": true
+    },
+    {
+      "title": "Gangwon vs FC Seoul",
+      "sport": "Soccer",
+      "league": "South Korean K-League 1",
+      "time": "December 06, 2026 00:00:00",
+      "url": "https://tvevents.org/Soccer.php/Gangwon---FC-Seoul/3934111/",
+      "has_tv": true,
+      "has_pred": true
+    },
+    {
+      "title": "Daejeon Citizen vs Ulsan HD",
+      "sport": "Soccer",
+      "league": "South Korean K-League 1",
+      "time": "December 06, 2026 00:00:00",
+      "url": "https://tvevents.org/Soccer.php/Daejeon-Citizen---Ulsan-HD/3934112/",
+      "has_tv": true,
+      "has_pred": true
+    },
+    {
+      "title": "Jeonbuk Hyundai Motors vs Incheon United",
+      "sport": "Soccer",
+      "league": "South Korean K-League 1",
+      "time": "December 06, 2026 00:00:00",
+      "url": "https://tvevents.org/Soccer.php/Jeonbuk-Hyundai-Motors---Incheon-United/3934113/",
+      "has_tv": true,
+      "has_pred": true
+    },
+    {
+      "title": "Southern Hoiho vs Tauranga Whai",
+      "sport": "Basketball",
+      "league": "New Zealand Tauihi Basketball Women",
+      "time": "December 06, 2026 00:00:00",
+      "url": "https://tvevents.org/Basketball.php/Southern-Hoiho---Tauranga-Whai/3939474/",
+      "has_tv": false,
+      "has_pred": false
+    },
+    {
+      "title": "Suwon KT Sonicboom vs Jeonju KCC Egis",
       "sport": "Basketball",
       "league": "KBL",
-      "time": "December 05, 2026 00:00:00",
-      "url": "https://tvevents.org/Basketball.php/Goyang-Sono-Skygunners---Anyang/3939947/",
+      "time": "December 06, 2026 00:00:00",
+      "url": "https://tvevents.org/Basketball.php/Suwon-KT-Sonicboom---Jeonju-KCC-Egis/3941609/",
       "has_tv": false,
       "has_pred": false
     },
     {
-      "title": "Changwon LG Sakers vs Daegu KOGAS",
+      "title": "Daegu KOGAS vs Seoul Samsung Thunders",
       "sport": "Basketball",
       "league": "KBL",
-      "time": "December 05, 2026 00:00:00",
-      "url": "https://tvevents.org/Basketball.php/Changwon-LG-Sakers---Daegu-KOGAS/3939948/",
+      "time": "December 06, 2026 00:00:00",
+      "url": "https://tvevents.org/Basketball.php/Daegu-KOGAS---Seoul-Samsung-Thunders/3941610/",
       "has_tv": false,
       "has_pred": false
     },
     {
-      "title": "Incheon Shinhan Bank S-Birds vs Busan BNK Sum",
+      "title": "Chanson V-Magic vs Aisin Wings",
       "sport": "Basketball",
-      "league": "WKBL",
-      "time": "December 05, 2026 00:00:00",
-      "url": "https://tvevents.org/Basketball.php/Incheon-Shinhan-Bank-S-Birds---Busan-BNK-Sum/3939950/",
+      "league": "Japan W League Basketball",
+      "time": "December 06, 2026 00:00:00",
+      "url": "https://tvevents.org/Basketball.php/Chanson-V-Magic---Aisin-Wings/3941762/",
       "has_tv": false,
       "has_pred": false
     },
     {
-      "title": "Gifu Swoops vs Kumamoto Volters",
-      "sport": "Basketball",
-      "league": "Japan B League One",
-      "time": "December 05, 2026 00:05:00",
-      "url": "https://tvevents.org/Basketball.php/Gifu-Swoops---Kumamoto-Volters/3938250/",
+      "title": "Ergi Kirkin vs Edoardo Cherie Ligniere",
+      "sport": "Tennis",
+      "league": "ITF Men Singles M15 Islamabad 3",
+      "time": "December 06, 2026 00:00:00",
+      "url": "https://tvevents.org/Tennis.php/Ergi-Kirkin---Edoardo-Cherie-Ligniere/3940376/",
       "has_tv": false,
       "has_pred": false
     },
     {
-      "title": "Kamonwan Yodpetch vs Jensi Dipakbhai Kanabar",
+      "title": "Muhammad Shoaib vs Dominik Palan",
+      "sport": "Tennis",
+      "league": "ITF Men Singles M15 Islamabad 3",
+      "time": "December 06, 2026 00:00:00",
+      "url": "https://tvevents.org/Tennis.php/Muhammad-Shoaib---Dominik-Palan/3940384/",
+      "has_tv": false,
+      "has_pred": false
+    },
+    {
+      "title": "Priska Madelyn Nugroho vs Kamonwan Yodpetch",
       "sport": "Tennis",
       "league": "ITF Women Singles W15 Gurugram 2",
-      "time": "December 05, 2026 00:00:00",
-      "url": "https://tvevents.org/Tennis.php/Kamonwan-Yodpetch---Jensi-Dipakbhai-Kanabar/3940112/",
+      "time": "December 06, 2026 00:00:00",
+      "url": "https://tvevents.org/Tennis.php/Priska-Madelyn-Nugroho---Kamonwan-Yodpetch/3941637/",
       "has_tv": false,
       "has_pred": false
     },
     {
-      "title": "Priska Madelyn Nugroho vs Sonal Patil",
+      "title": "Filip Peliwo vs Ali Habib",
       "sport": "Tennis",
-      "league": "ITF Women Singles W15 Gurugram 2",
-      "time": "December 05, 2026 00:00:00",
-      "url": "https://tvevents.org/Tennis.php/Priska-Madelyn-Nugroho---Sonal-Patil/3940113/",
-      "has_tv": false,
-      "has_pred": false
-    },
-    {
-      "title": "Pranav Karthik vs Madhwin Kamath",
-      "sport": "Tennis",
-      "league": "ITF Men Singles M15 Gwalior",
-      "time": "December 05, 2026 00:30:00",
-      "url": "https://tvevents.org/Tennis.php/Pranav-Karthik---Madhwin-Kamath/3940422/",
-      "has_tv": false,
-      "has_pred": false
-    },
-    {
-      "title": "Thilo Behrmann vs Alessio Basile",
-      "sport": "Tennis",
-      "league": "ITF Men Singles M15 Antalya 10",
-      "time": "December 05, 2026 02:30:00",
-      "url": "https://tvevents.org/Tennis.php/Thilo-Behrmann---Alessio-Basile/3940115/",
-      "has_tv": false,
-      "has_pred": false
-    },
-    {
-      "title": "Tohoku Free Blades vs Nikkō Ice Bucks",
-      "sport": "Ice Hockey",
-      "league": "Asia League Ice Hockey",
-      "time": "December 05, 2026 00:00:00",
-      "url": "https://tvevents.org/Hockey.php/Tohoku-Free-Blades---NikkC58D-Ice-Bucks/3937265/",
+      "league": "Challenger Men Singles Nonthaburi 3",
+      "time": "December 06, 2026 01:00:00",
+      "url": "https://tvevents.org/Tennis.php/Filip-Peliwo---Ali-Habib/3941741/",
       "has_tv": false,
       "has_pred": false
     },
@@ -143,8 +134,8 @@
       "title": "Red Eagles Hokkaido vs Anyang Halla",
       "sport": "Ice Hockey",
       "league": "Asia League Ice Hockey",
-      "time": "December 05, 2026 01:00:00",
-      "url": "https://tvevents.org/Hockey.php/Red-Eagles-Hokkaido---Anyang-Halla/3937289/",
+      "time": "December 06, 2026 00:00:00",
+      "url": "https://tvevents.org/Hockey.php/Red-Eagles-Hokkaido---Anyang-Halla/3941494/",
       "has_tv": false,
       "has_pred": false
     },
@@ -152,8 +143,17 @@
       "title": "Yokohama GRITS vs Stars Kobe",
       "sport": "Ice Hockey",
       "league": "Asia League Ice Hockey",
-      "time": "December 05, 2026 01:00:00",
-      "url": "https://tvevents.org/Hockey.php/Yokohama-GRITS---Stars-Kobe/3937290/",
+      "time": "December 06, 2026 00:00:00",
+      "url": "https://tvevents.org/Hockey.php/Yokohama-GRITS---Stars-Kobe/3941495/",
+      "has_tv": false,
+      "has_pred": false
+    },
+    {
+      "title": "Tohoku Free Blades vs Nikkō Ice Bucks",
+      "sport": "Ice Hockey",
+      "league": "Asia League Ice Hockey",
+      "time": "December 06, 2026 00:00:00",
+      "url": "https://tvevents.org/Hockey.php/Tohoku-Free-Blades---NikkC58D-Ice-Bucks/3941507/",
       "has_tv": false,
       "has_pred": false
     }
