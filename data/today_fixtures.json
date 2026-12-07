@@ -1,159 +1,159 @@
 {
   "provider": "TVEvents.org",
   "provider_url": "https://tvevents.org",
-  "updated_at": "2026-12-06 14:06:01 UTC",
+  "updated_at": "2026-12-07 16:32:37 UTC",
   "total_fixtures": 17,
   "fixtures": [
     {
-      "title": "Sanfrecce Hiroshima vs Vissel Kobe",
+      "title": "Persatuan Kota Pasuruan vs Sumsel United",
       "sport": "Soccer",
-      "league": "Japan J1 League",
-      "time": "December 06, 2026 00:00:00",
-      "url": "https://tvevents.org/Soccer.php/Sanfrecce-Hiroshima---Vissel-Kobe/3934089/",
+      "league": "Indonesian Championship",
+      "time": "December 07, 2026 03:30:00",
+      "url": "https://tvevents.org/Soccer.php/Persatuan-Kota-Pasuruan---Sumsel-United/3942300/",
       "has_tv": true,
-      "has_pred": true
+      "has_pred": false
     },
     {
-      "title": "Vegalta Sendai vs Shonan Bellmare",
+      "title": "RANS Nusantara vs Barito Putera",
       "sport": "Soccer",
-      "league": "Japan J2 League",
-      "time": "December 06, 2026 00:00:00",
-      "url": "https://tvevents.org/Soccer.php/Vegalta-Sendai---Shonan-Bellmare/3934094/",
+      "league": "Indonesian Championship",
+      "time": "December 07, 2026 03:30:00",
+      "url": "https://tvevents.org/Soccer.php/RANS-Nusantara---Barito-Putera/3942301/",
       "has_tv": true,
-      "has_pred": true
+      "has_pred": false
     },
     {
-      "title": "Kataller Toyama vs Omiya Ardija",
+      "title": "Dagon vs Chinland",
       "sport": "Soccer",
-      "league": "Japan J2 League",
-      "time": "December 06, 2026 00:00:00",
-      "url": "https://tvevents.org/Soccer.php/Kataller-Toyama---Omiya-Ardija/3934095/",
+      "league": "Myanmar M League",
+      "time": "December 07, 2026 04:00:00",
+      "url": "https://tvevents.org/Soccer.php/Dagon---Chinland/3942031/",
       "has_tv": true,
-      "has_pred": true
+      "has_pred": false
     },
     {
-      "title": "Gangwon vs FC Seoul",
+      "title": "Yangon City vs ISPE",
       "sport": "Soccer",
-      "league": "South Korean K-League 1",
-      "time": "December 06, 2026 00:00:00",
-      "url": "https://tvevents.org/Soccer.php/Gangwon---FC-Seoul/3934111/",
+      "league": "Myanmar M League",
+      "time": "December 07, 2026 04:00:00",
+      "url": "https://tvevents.org/Soccer.php/Yangon-City---ISPE/3942032/",
       "has_tv": true,
-      "has_pred": true
+      "has_pred": false
     },
     {
-      "title": "Daejeon Citizen vs Ulsan HD",
+      "title": "Dynamo U21 Kyiv vs Kharkiv U21",
       "sport": "Soccer",
-      "league": "South Korean K-League 1",
-      "time": "December 06, 2026 00:00:00",
-      "url": "https://tvevents.org/Soccer.php/Daejeon-Citizen---Ulsan-HD/3934112/",
-      "has_tv": true,
-      "has_pred": true
-    },
-    {
-      "title": "Jeonbuk Hyundai Motors vs Incheon United",
-      "sport": "Soccer",
-      "league": "South Korean K-League 1",
-      "time": "December 06, 2026 00:00:00",
-      "url": "https://tvevents.org/Soccer.php/Jeonbuk-Hyundai-Motors---Incheon-United/3934113/",
-      "has_tv": true,
-      "has_pred": true
-    },
-    {
-      "title": "Southern Hoiho vs Tauranga Whai",
-      "sport": "Basketball",
-      "league": "New Zealand Tauihi Basketball Women",
-      "time": "December 06, 2026 00:00:00",
-      "url": "https://tvevents.org/Basketball.php/Southern-Hoiho---Tauranga-Whai/3939474/",
+      "league": "Ukranian Premier League 2",
+      "time": "December 07, 2026 05:00:00",
+      "url": "https://tvevents.org/Soccer.php/Dynamo-U21-Kyiv---Kharkiv-U21/3942033/",
       "has_tv": false,
       "has_pred": false
     },
     {
-      "title": "Suwon KT Sonicboom vs Jeonju KCC Egis",
+      "title": "Bukovyna U21 vs Chornomorets U21 Odesa",
+      "sport": "Soccer",
+      "league": "Ukranian Premier League 2",
+      "time": "December 07, 2026 05:00:00",
+      "url": "https://tvevents.org/Soccer.php/Bukovyna-U21---Chornomorets-U21-Odesa/3942034/",
+      "has_tv": false,
+      "has_pred": false
+    },
+    {
+      "title": "Tigers-KazATU vs Bars Petropavlovsk",
+      "sport": "Basketball",
+      "league": "Kazakh Higher League Basketball",
+      "time": "December 07, 2026 01:00:00",
+      "url": "https://tvevents.org/Basketball.php/Tigers-KazATU---Bars-Petropavlovsk/3942963/",
+      "has_tv": false,
+      "has_pred": false
+    },
+    {
+      "title": "Tokyo United vs Tokyo Hachioji Bee Trains",
+      "sport": "Basketball",
+      "league": "Japan B League One",
+      "time": "December 07, 2026 02:05:00",
+      "url": "https://tvevents.org/Basketball.php/Tokyo-United---Tokyo-Hachioji-Bee-Trains/3942692/",
+      "has_tv": false,
+      "has_pred": false
+    },
+    {
+      "title": "Turan vs Shymkent",
+      "sport": "Basketball",
+      "league": "Kazakh Higher League Basketball",
+      "time": "December 07, 2026 03:00:00",
+      "url": "https://tvevents.org/Basketball.php/Turan---Shymkent/3942964/",
+      "has_tv": false,
+      "has_pred": false
+    },
+    {
+      "title": "Changwon LG Sakers vs Seoul SK Knights",
       "sport": "Basketball",
       "league": "KBL",
-      "time": "December 06, 2026 00:00:00",
-      "url": "https://tvevents.org/Basketball.php/Suwon-KT-Sonicboom---Jeonju-KCC-Egis/3941609/",
+      "time": "December 07, 2026 05:00:00",
+      "url": "https://tvevents.org/Basketball.php/Changwon-LG-Sakers---Seoul-SK-Knights/3942941/",
       "has_tv": false,
-      "has_pred": false
+      "has_pred": true
     },
     {
-      "title": "Daegu KOGAS vs Seoul Samsung Thunders",
-      "sport": "Basketball",
-      "league": "KBL",
-      "time": "December 06, 2026 00:00:00",
-      "url": "https://tvevents.org/Basketball.php/Daegu-KOGAS---Seoul-Samsung-Thunders/3941610/",
-      "has_tv": false,
-      "has_pred": false
-    },
-    {
-      "title": "Chanson V-Magic vs Aisin Wings",
-      "sport": "Basketball",
-      "league": "Japan W League Basketball",
-      "time": "December 06, 2026 00:00:00",
-      "url": "https://tvevents.org/Basketball.php/Chanson-V-Magic---Aisin-Wings/3941762/",
-      "has_tv": false,
-      "has_pred": false
-    },
-    {
-      "title": "Ergi Kirkin vs Edoardo Cherie Ligniere",
-      "sport": "Tennis",
-      "league": "ITF Men Singles M15 Islamabad 3",
-      "time": "December 06, 2026 00:00:00",
-      "url": "https://tvevents.org/Tennis.php/Ergi-Kirkin---Edoardo-Cherie-Ligniere/3940376/",
-      "has_tv": false,
-      "has_pred": false
-    },
-    {
-      "title": "Muhammad Shoaib vs Dominik Palan",
-      "sport": "Tennis",
-      "league": "ITF Men Singles M15 Islamabad 3",
-      "time": "December 06, 2026 00:00:00",
-      "url": "https://tvevents.org/Tennis.php/Muhammad-Shoaib---Dominik-Palan/3940384/",
-      "has_tv": false,
-      "has_pred": false
-    },
-    {
-      "title": "Priska Madelyn Nugroho vs Kamonwan Yodpetch",
-      "sport": "Tennis",
-      "league": "ITF Women Singles W15 Gurugram 2",
-      "time": "December 06, 2026 00:00:00",
-      "url": "https://tvevents.org/Tennis.php/Priska-Madelyn-Nugroho---Kamonwan-Yodpetch/3941637/",
-      "has_tv": false,
-      "has_pred": false
-    },
-    {
-      "title": "Filip Peliwo vs Ali Habib",
+      "title": "Filip Peliwo vs Baoluo Zheng",
       "sport": "Tennis",
       "league": "Challenger Men Singles Nonthaburi 3",
-      "time": "December 06, 2026 01:00:00",
-      "url": "https://tvevents.org/Tennis.php/Filip-Peliwo---Ali-Habib/3941741/",
+      "time": "December 07, 2026 00:35:00",
+      "url": "https://tvevents.org/Tennis.php/Filip-Peliwo---Baoluo-Zheng/3942713/",
       "has_tv": false,
       "has_pred": false
     },
     {
-      "title": "Red Eagles Hokkaido vs Anyang Halla",
+      "title": "Ognjen Milic vs Robert Strombachs",
+      "sport": "Tennis",
+      "league": "Challenger Men Singles Nonthaburi 3",
+      "time": "December 07, 2026 01:30:00",
+      "url": "https://tvevents.org/Tennis.php/Ognjen-Milic---Robert-Strombachs/3941884/",
+      "has_tv": false,
+      "has_pred": true
+    },
+    {
+      "title": "Markus Malaszszak vs Yasutaka Uchiyama",
+      "sport": "Tennis",
+      "league": "Challenger Men Singles Nonthaburi 3",
+      "time": "December 07, 2026 01:45:00",
+      "url": "https://tvevents.org/Tennis.php/Markus-Malaszszak---Yasutaka-Uchiyama/3941883/",
+      "has_tv": false,
+      "has_pred": true
+    },
+    {
+      "title": "Karan Singh vs Moerani Bouzige",
+      "sport": "Tennis",
+      "league": "Challenger Men Singles Nonthaburi 3",
+      "time": "December 07, 2026 02:00:00",
+      "url": "https://tvevents.org/Tennis.php/Karan-Singh---Moerani-Bouzige/3941887/",
+      "has_tv": false,
+      "has_pred": true
+    },
+    {
+      "title": "Dynamo-Neva vs Belye Medveditsy Chelyabinsk",
       "sport": "Ice Hockey",
-      "league": "Asia League Ice Hockey",
-      "time": "December 06, 2026 00:00:00",
-      "url": "https://tvevents.org/Hockey.php/Red-Eagles-Hokkaido---Anyang-Halla/3941494/",
+      "league": "Russian WHL",
+      "time": "December 07, 2026 05:00:00",
+      "url": "https://tvevents.org/Hockey.php/Dynamo-Neva---Belye-Medveditsy-Chelyabinsk/3942946/",
       "has_tv": false,
       "has_pred": false
     },
     {
-      "title": "Yokohama GRITS vs Stars Kobe",
+      "title": "Kazakhstan U20 vs Ukraine U20",
       "sport": "Ice Hockey",
-      "league": "Asia League Ice Hockey",
-      "time": "December 06, 2026 00:00:00",
-      "url": "https://tvevents.org/Hockey.php/Yokohama-GRITS---Stars-Kobe/3941495/",
+      "league": "IIHF World U20 Championship IA",
+      "time": "December 07, 2026 06:30:00",
+      "url": "https://tvevents.org/Hockey.php/Kazakhstan-U20---Ukraine-U20/3943357/",
       "has_tv": false,
       "has_pred": false
     },
     {
-      "title": "Tohoku Free Blades vs Nikkō Ice Bucks",
+      "title": "Dinamo-576 vs Dinamo-Karelia",
       "sport": "Ice Hockey",
-      "league": "Asia League Ice Hockey",
-      "time": "December 06, 2026 00:00:00",
-      "url": "https://tvevents.org/Hockey.php/Tohoku-Free-Blades---NikkC58D-Ice-Bucks/3941507/",
+      "league": "RHL",
+      "time": "December 07, 2026 09:00:00",
+      "url": "https://tvevents.org/Hockey.php/Dinamo-576---Dinamo-Karelia/3942945/",
       "has_tv": false,
       "has_pred": false
     }
