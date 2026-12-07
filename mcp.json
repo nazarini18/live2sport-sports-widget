@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "tvevents-sports-data": {
+      "type": "streamable-http",
+      "url": "https://tvevents.org/api/v1/mcp.php"
+    }
+  }
+}
