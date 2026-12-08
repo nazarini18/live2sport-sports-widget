@@ -1,159 +1,159 @@
 {
   "provider": "TVEvents.org",
   "provider_url": "https://tvevents.org",
-  "updated_at": "2026-12-07 16:32:37 UTC",
+  "updated_at": "2026-12-08 16:07:19 UTC",
   "total_fixtures": 17,
   "fixtures": [
     {
-      "title": "Persatuan Kota Pasuruan vs Sumsel United",
+      "title": "PSM Makassar vs Persik Kediri",
+      "sport": "Soccer",
+      "league": "Indonesian Super League",
+      "time": "December 08, 2026 03:30:00",
+      "url": "https://tvevents.org/Soccer.php/PSM-Makassar---Persik-Kediri/3939865/",
+      "has_tv": true,
+      "has_pred": true
+    },
+    {
+      "title": "Persiba Balikpapan vs Persis Solo",
       "sport": "Soccer",
       "league": "Indonesian Championship",
-      "time": "December 07, 2026 03:30:00",
-      "url": "https://tvevents.org/Soccer.php/Persatuan-Kota-Pasuruan---Sumsel-United/3942300/",
+      "time": "December 08, 2026 03:30:00",
+      "url": "https://tvevents.org/Soccer.php/Persiba-Balikpapan---Persis-Solo/3943575/",
       "has_tv": true,
       "has_pred": false
     },
     {
-      "title": "RANS Nusantara vs Barito Putera",
+      "title": "Godavari vs Salgaocar",
       "sport": "Soccer",
-      "league": "Indonesian Championship",
-      "time": "December 07, 2026 03:30:00",
-      "url": "https://tvevents.org/Soccer.php/RANS-Nusantara---Barito-Putera/3942301/",
-      "has_tv": true,
-      "has_pred": false
-    },
-    {
-      "title": "Dagon vs Chinland",
-      "sport": "Soccer",
-      "league": "Myanmar M League",
-      "time": "December 07, 2026 04:00:00",
-      "url": "https://tvevents.org/Soccer.php/Dagon---Chinland/3942031/",
-      "has_tv": true,
-      "has_pred": false
-    },
-    {
-      "title": "Yangon City vs ISPE",
-      "sport": "Soccer",
-      "league": "Myanmar M League",
-      "time": "December 07, 2026 04:00:00",
-      "url": "https://tvevents.org/Soccer.php/Yangon-City---ISPE/3942032/",
-      "has_tv": true,
-      "has_pred": false
-    },
-    {
-      "title": "Dynamo U21 Kyiv vs Kharkiv U21",
-      "sport": "Soccer",
-      "league": "Ukranian Premier League 2",
-      "time": "December 07, 2026 05:00:00",
-      "url": "https://tvevents.org/Soccer.php/Dynamo-U21-Kyiv---Kharkiv-U21/3942033/",
+      "league": "Indian I-League 3",
+      "time": "December 08, 2026 03:30:00",
+      "url": "https://tvevents.org/Soccer.php/Godavari---Salgaocar/3943642/",
       "has_tv": false,
       "has_pred": false
     },
     {
-      "title": "Bukovyna U21 vs Chornomorets U21 Odesa",
+      "title": "Fakirerpool YMC vs Rahmatganj",
       "sport": "Soccer",
-      "league": "Ukranian Premier League 2",
-      "time": "December 07, 2026 05:00:00",
-      "url": "https://tvevents.org/Soccer.php/Bukovyna-U21---Chornomorets-U21-Odesa/3942034/",
+      "league": "Bangladesh Federation Cup",
+      "time": "December 08, 2026 03:30:00",
+      "url": "https://tvevents.org/Soccer.php/Fakirerpool-YMC---Rahmatganj/3943947/",
       "has_tv": false,
       "has_pred": false
     },
     {
-      "title": "Tigers-KazATU vs Bars Petropavlovsk",
+      "title": "Brothers Union vs Abahani Limited",
+      "sport": "Soccer",
+      "league": "Bangladesh Federation Cup",
+      "time": "December 08, 2026 03:30:00",
+      "url": "https://tvevents.org/Soccer.php/Brothers-Union---Abahani-Limited/3943948/",
+      "has_tv": false,
+      "has_pred": false
+    },
+    {
+      "title": "Chattogram City vs Fortis",
+      "sport": "Soccer",
+      "league": "Bangladesh Federation Cup",
+      "time": "December 08, 2026 03:30:00",
+      "url": "https://tvevents.org/Soccer.php/Chattogram-City---Fortis/3943949/",
+      "has_tv": false,
+      "has_pred": false
+    },
+    {
+      "title": "Bendigo Spirit vs Perth Lynx",
       "sport": "Basketball",
-      "league": "Kazakh Higher League Basketball",
-      "time": "December 07, 2026 01:00:00",
-      "url": "https://tvevents.org/Basketball.php/Tigers-KazATU---Bars-Petropavlovsk/3942963/",
-      "has_tv": false,
+      "league": "Australian WNBL",
+      "time": "December 08, 2026 03:00:00",
+      "url": "https://tvevents.org/Basketball.php/Bendigo-Spirit---Perth-Lynx/3942693/",
+      "has_tv": true,
       "has_pred": false
     },
     {
-      "title": "Tokyo United vs Tokyo Hachioji Bee Trains",
-      "sport": "Basketball",
-      "league": "Japan B League One",
-      "time": "December 07, 2026 02:05:00",
-      "url": "https://tvevents.org/Basketball.php/Tokyo-United---Tokyo-Hachioji-Bee-Trains/3942692/",
-      "has_tv": false,
-      "has_pred": false
-    },
-    {
-      "title": "Turan vs Shymkent",
-      "sport": "Basketball",
-      "league": "Kazakh Higher League Basketball",
-      "time": "December 07, 2026 03:00:00",
-      "url": "https://tvevents.org/Basketball.php/Turan---Shymkent/3942964/",
-      "has_tv": false,
-      "has_pred": false
-    },
-    {
-      "title": "Changwon LG Sakers vs Seoul SK Knights",
+      "title": "Anyang vs Ulsan Mobis Phoebus",
       "sport": "Basketball",
       "league": "KBL",
-      "time": "December 07, 2026 05:00:00",
-      "url": "https://tvevents.org/Basketball.php/Changwon-LG-Sakers---Seoul-SK-Knights/3942941/",
-      "has_tv": false,
-      "has_pred": true
-    },
-    {
-      "title": "Filip Peliwo vs Baoluo Zheng",
-      "sport": "Tennis",
-      "league": "Challenger Men Singles Nonthaburi 3",
-      "time": "December 07, 2026 00:35:00",
-      "url": "https://tvevents.org/Tennis.php/Filip-Peliwo---Baoluo-Zheng/3942713/",
+      "time": "December 08, 2026 05:00:00",
+      "url": "https://tvevents.org/Basketball.php/Anyang---Ulsan-Mobis-Phoebus/3943557/",
       "has_tv": false,
       "has_pred": false
     },
     {
-      "title": "Ognjen Milic vs Robert Strombachs",
-      "sport": "Tennis",
-      "league": "Challenger Men Singles Nonthaburi 3",
-      "time": "December 07, 2026 01:30:00",
-      "url": "https://tvevents.org/Tennis.php/Ognjen-Milic---Robert-Strombachs/3941884/",
+      "title": "Chun Lung vs Hong Kong Eastern Long Lions",
+      "sport": "Basketball",
+      "league": "Hong Kong A1 Basketball",
+      "time": "December 08, 2026 06:00:00",
+      "url": "https://tvevents.org/Basketball.php/Chun-Lung---Hong-Kong-Eastern-Long-Lions/3943388/",
       "has_tv": false,
+      "has_pred": false
+    },
+    {
+      "title": "Barcelona vs Força Lleida CE",
+      "sport": "Basketball",
+      "league": "Spanish ACB League",
+      "time": "December 08, 2026 06:00:00",
+      "url": "https://tvevents.org/Basketball.php/Barcelona---ForC3A7a-Lleida-CE/3943635/",
+      "has_tv": true,
       "has_pred": true
     },
     {
-      "title": "Markus Malaszszak vs Yasutaka Uchiyama",
+      "title": "Muzammil Murtaza vs Boris Butulija",
       "sport": "Tennis",
-      "league": "Challenger Men Singles Nonthaburi 3",
-      "time": "December 07, 2026 01:45:00",
-      "url": "https://tvevents.org/Tennis.php/Markus-Malaszszak---Yasutaka-Uchiyama/3941883/",
+      "league": "ITF Men Singles M25 Islamabad",
+      "time": "December 08, 2026 00:00:00",
+      "url": "https://tvevents.org/Tennis.php/Muzammil-Murtaza---Boris-Butulija/3943823/",
       "has_tv": false,
-      "has_pred": true
+      "has_pred": false
     },
     {
-      "title": "Karan Singh vs Moerani Bouzige",
+      "title": "Andrei Kunitsyn vs Barkat Ullah",
       "sport": "Tennis",
-      "league": "Challenger Men Singles Nonthaburi 3",
-      "time": "December 07, 2026 02:00:00",
-      "url": "https://tvevents.org/Tennis.php/Karan-Singh---Moerani-Bouzige/3941887/",
+      "league": "ITF Men Singles M25 Islamabad",
+      "time": "December 08, 2026 00:00:00",
+      "url": "https://tvevents.org/Tennis.php/Andrei-Kunitsyn---Barkat-Ullah/3943824/",
       "has_tv": false,
-      "has_pred": true
+      "has_pred": false
     },
     {
-      "title": "Dynamo-Neva vs Belye Medveditsy Chelyabinsk",
+      "title": "Nikita Ianin vs Kristjan Tamm",
+      "sport": "Tennis",
+      "league": "ITF Men Singles M25 Islamabad",
+      "time": "December 08, 2026 00:00:00",
+      "url": "https://tvevents.org/Tennis.php/Nikita-Ianin---Kristjan-Tamm/3943825/",
+      "has_tv": false,
+      "has_pred": false
+    },
+    {
+      "title": "Dmytro Shirokyi vs Essa Qabazard",
+      "sport": "Tennis",
+      "league": "ITF Men Singles M25 Islamabad",
+      "time": "December 08, 2026 00:00:00",
+      "url": "https://tvevents.org/Tennis.php/Dmytro-Shirokyi---Essa-Qabazard/3943826/",
+      "has_tv": false,
+      "has_pred": false
+    },
+    {
+      "title": "Sakhalin vs Sverdlovsk Region",
       "sport": "Ice Hockey",
       "league": "Russian WHL",
-      "time": "December 07, 2026 05:00:00",
-      "url": "https://tvevents.org/Hockey.php/Dynamo-Neva---Belye-Medveditsy-Chelyabinsk/3942946/",
+      "time": "December 08, 2026 02:30:00",
+      "url": "https://tvevents.org/Hockey.php/Sakhalin---Sverdlovsk-Region/3943401/",
       "has_tv": false,
       "has_pred": false
     },
     {
-      "title": "Kazakhstan U20 vs Ukraine U20",
+      "title": "AKM-Junior vs Sibirskie Snaypery",
       "sport": "Ice Hockey",
-      "league": "IIHF World U20 Championship IA",
-      "time": "December 07, 2026 06:30:00",
-      "url": "https://tvevents.org/Hockey.php/Kazakhstan-U20---Ukraine-U20/3943357/",
+      "league": "MHL",
+      "time": "December 08, 2026 05:00:00",
+      "url": "https://tvevents.org/Hockey.php/AKM-Junior---Sibirskie-Snaypery/3938171/",
       "has_tv": false,
-      "has_pred": false
+      "has_pred": true
     },
     {
-      "title": "Dinamo-576 vs Dinamo-Karelia",
+      "title": "France U20 vs Estonia U20",
       "sport": "Ice Hockey",
-      "league": "RHL",
-      "time": "December 07, 2026 09:00:00",
-      "url": "https://tvevents.org/Hockey.php/Dinamo-576---Dinamo-Karelia/3942945/",
+      "league": "IIHF World U20 Championship IB",
+      "time": "December 08, 2026 06:30:00",
+      "url": "https://tvevents.org/Hockey.php/France-U20---Estonia-U20/3944082/",
       "has_tv": false,
       "has_pred": false
     }

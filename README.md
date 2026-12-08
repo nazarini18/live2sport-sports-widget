@@ -36,27 +36,27 @@ Try the interactive widget directly in your browser:
 ## 📅 Today's Featured Match Center (Live Broadcast Directory)
 
 <!-- DAILY_MATCHES_START -->
-*Daily schedule snapshot curated from the [TVEvents.org](https://tvevents.org) broadcast engine. Last updated: 2026-12-07 16:32 UTC.*
+*Daily schedule snapshot curated from the [TVEvents.org](https://tvevents.org) broadcast engine. Last updated: 2026-12-08 16:07 UTC.*
 
 | Sport | Match | Competition | Kick-off | Live TV Broadcast & Channels |
 | :--- | :--- | :--- | :---: | :--- |
-| **Soccer** | Persatuan Kota Pasuruan vs Sumsel United | Indonesian Championship | December 07, 2026 03:30:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Persatuan-Kota-Pasuruan---Sumsel-United/3942300/) |
-| **Soccer** | RANS Nusantara vs Barito Putera | Indonesian Championship | December 07, 2026 03:30:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/RANS-Nusantara---Barito-Putera/3942301/) |
-| **Soccer** | Dagon vs Chinland | Myanmar M League | December 07, 2026 04:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Dagon---Chinland/3942031/) |
-| **Soccer** | Yangon City vs ISPE | Myanmar M League | December 07, 2026 04:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Yangon-City---ISPE/3942032/) |
-| **Soccer** | Dynamo U21 Kyiv vs Kharkiv U21 | Ukranian Premier League 2 | December 07, 2026 05:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Dynamo-U21-Kyiv---Kharkiv-U21/3942033/) |
-| **Soccer** | Bukovyna U21 vs Chornomorets U21 Odesa | Ukranian Premier League 2 | December 07, 2026 05:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Bukovyna-U21---Chornomorets-U21-Odesa/3942034/) |
-| **Basketball** | Tigers-KazATU vs Bars Petropavlovsk | Kazakh Higher League Basketball | December 07, 2026 01:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Basketball.php/Tigers-KazATU---Bars-Petropavlovsk/3942963/) |
-| **Basketball** | Tokyo United vs Tokyo Hachioji Bee Trains | Japan B League One | December 07, 2026 02:05:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Basketball.php/Tokyo-United---Tokyo-Hachioji-Bee-Trains/3942692/) |
-| **Basketball** | Turan vs Shymkent | Kazakh Higher League Basketball | December 07, 2026 03:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Basketball.php/Turan---Shymkent/3942964/) |
-| **Basketball** | Changwon LG Sakers vs Seoul SK Knights | KBL | December 07, 2026 05:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Basketball.php/Changwon-LG-Sakers---Seoul-SK-Knights/3942941/) |
-| **Tennis** | Filip Peliwo vs Baoluo Zheng | Challenger Men Singles Nonthaburi 3 | December 07, 2026 00:35:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Tennis.php/Filip-Peliwo---Baoluo-Zheng/3942713/) |
-| **Tennis** | Ognjen Milic vs Robert Strombachs | Challenger Men Singles Nonthaburi 3 | December 07, 2026 01:30:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Tennis.php/Ognjen-Milic---Robert-Strombachs/3941884/) |
-| **Tennis** | Markus Malaszszak vs Yasutaka Uchiyama | Challenger Men Singles Nonthaburi 3 | December 07, 2026 01:45:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Tennis.php/Markus-Malaszszak---Yasutaka-Uchiyama/3941883/) |
-| **Tennis** | Karan Singh vs Moerani Bouzige | Challenger Men Singles Nonthaburi 3 | December 07, 2026 02:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Tennis.php/Karan-Singh---Moerani-Bouzige/3941887/) |
-| **Ice Hockey** | Dynamo-Neva vs Belye Medveditsy Chelyabinsk | Russian WHL | December 07, 2026 05:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Hockey.php/Dynamo-Neva---Belye-Medveditsy-Chelyabinsk/3942946/) |
-| **Ice Hockey** | Kazakhstan U20 vs Ukraine U20 | IIHF World U20 Championship IA | December 07, 2026 06:30:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Hockey.php/Kazakhstan-U20---Ukraine-U20/3943357/) |
-| **Ice Hockey** | Dinamo-576 vs Dinamo-Karelia | RHL | December 07, 2026 09:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Hockey.php/Dinamo-576---Dinamo-Karelia/3942945/) |
+| **Soccer** | PSM Makassar vs Persik Kediri | Indonesian Super League | December 08, 2026 03:30:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/PSM-Makassar---Persik-Kediri/3939865/) |
+| **Soccer** | Persiba Balikpapan vs Persis Solo | Indonesian Championship | December 08, 2026 03:30:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Persiba-Balikpapan---Persis-Solo/3943575/) |
+| **Soccer** | Godavari vs Salgaocar | Indian I-League 3 | December 08, 2026 03:30:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Godavari---Salgaocar/3943642/) |
+| **Soccer** | Fakirerpool YMC vs Rahmatganj | Bangladesh Federation Cup | December 08, 2026 03:30:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Fakirerpool-YMC---Rahmatganj/3943947/) |
+| **Soccer** | Brothers Union vs Abahani Limited | Bangladesh Federation Cup | December 08, 2026 03:30:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Brothers-Union---Abahani-Limited/3943948/) |
+| **Soccer** | Chattogram City vs Fortis | Bangladesh Federation Cup | December 08, 2026 03:30:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Chattogram-City---Fortis/3943949/) |
+| **Basketball** | Bendigo Spirit vs Perth Lynx | Australian WNBL | December 08, 2026 03:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Basketball.php/Bendigo-Spirit---Perth-Lynx/3942693/) |
+| **Basketball** | Anyang vs Ulsan Mobis Phoebus | KBL | December 08, 2026 05:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Basketball.php/Anyang---Ulsan-Mobis-Phoebus/3943557/) |
+| **Basketball** | Chun Lung vs Hong Kong Eastern Long Lions | Hong Kong A1 Basketball | December 08, 2026 06:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Basketball.php/Chun-Lung---Hong-Kong-Eastern-Long-Lions/3943388/) |
+| **Basketball** | Barcelona vs Força Lleida CE | Spanish ACB League | December 08, 2026 06:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Basketball.php/Barcelona---ForC3A7a-Lleida-CE/3943635/) |
+| **Tennis** | Muzammil Murtaza vs Boris Butulija | ITF Men Singles M25 Islamabad | December 08, 2026 00:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Tennis.php/Muzammil-Murtaza---Boris-Butulija/3943823/) |
+| **Tennis** | Andrei Kunitsyn vs Barkat Ullah | ITF Men Singles M25 Islamabad | December 08, 2026 00:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Tennis.php/Andrei-Kunitsyn---Barkat-Ullah/3943824/) |
+| **Tennis** | Nikita Ianin vs Kristjan Tamm | ITF Men Singles M25 Islamabad | December 08, 2026 00:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Tennis.php/Nikita-Ianin---Kristjan-Tamm/3943825/) |
+| **Tennis** | Dmytro Shirokyi vs Essa Qabazard | ITF Men Singles M25 Islamabad | December 08, 2026 00:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Tennis.php/Dmytro-Shirokyi---Essa-Qabazard/3943826/) |
+| **Ice Hockey** | Sakhalin vs Sverdlovsk Region | Russian WHL | December 08, 2026 02:30:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Hockey.php/Sakhalin---Sverdlovsk-Region/3943401/) |
+| **Ice Hockey** | AKM-Junior vs Sibirskie Snaypery | MHL | December 08, 2026 05:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Hockey.php/AKM-Junior---Sibirskie-Snaypery/3938171/) |
+| **Ice Hockey** | France U20 vs Estonia U20 | IIHF World U20 Championship IB | December 08, 2026 06:30:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Hockey.php/France-U20---Estonia-U20/3944082/) |
 
 <!-- DAILY_MATCHES_END -->
 
