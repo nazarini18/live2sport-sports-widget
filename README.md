@@ -4,6 +4,7 @@
 [![License: GPL v2](https://img.shields.io/badge/License-GPL%20v2-green.svg)](https://www.gnu.org/licenses/old-licenses/gpl-2.0.html)
 [![Data Engine](https://img.shields.io/badge/Data%20Engine-TVEvents.org-orange.svg)](https://tvevents.org)
 [![Live Demo](https://img.shields.io/badge/Interactive-Live%20Demo-success.svg)](https://nazarini18.github.io/live2sport-sports-widget/)
+[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/nazarini18/live2sport-sports-widget)
 
 An adaptive, responsive, and lightweight Sports Schedule, Live Scores, Odds & TV Broadcast Guide widget for websites, web apps, and WordPress. 
 
