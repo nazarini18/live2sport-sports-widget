@@ -1,150 +1,141 @@
 {
   "provider": "TVEvents.org",
   "provider_url": "https://tvevents.org",
-  "updated_at": "2026-12-09 18:36:45 UTC",
+  "updated_at": "2026-12-10 20:28:09 UTC",
   "total_fixtures": 17,
   "fixtures": [
     {
-      "title": "Hang Yuen vs Taiwan Power Company",
+      "title": "Udon Banjan United vs Rayong FC",
       "sport": "Soccer",
-      "league": "Taiwan Premier League",
-      "time": "December 09, 2026 02:00:00",
-      "url": "https://tvevents.org/Soccer.php/Hang-Yuen---Taiwan-Power-Company/3878244/",
+      "league": "Thai League Cup",
+      "time": "December 10, 2026 03:00:00",
+      "url": "https://tvevents.org/Soccer.php/Udon-Banjan-United---Rayong-FC/3945972/",
       "has_tv": false,
       "has_pred": false
     },
     {
-      "title": "Arema vs Java United",
+      "title": "Godavari vs Garhwal Heroes",
       "sport": "Soccer",
-      "league": "Indonesian Super League",
-      "time": "December 09, 2026 03:30:00",
-      "url": "https://tvevents.org/Soccer.php/Arema---Java-United/3940035/",
-      "has_tv": true,
-      "has_pred": true
-    },
-    {
-      "title": "PSIM Yogyakarta vs PSS Sleman",
-      "sport": "Soccer",
-      "league": "Indonesian Super League",
-      "time": "December 09, 2026 03:30:00",
-      "url": "https://tvevents.org/Soccer.php/PSIM-Yogyakarta---PSS-Sleman/3942872/",
-      "has_tv": true,
-      "has_pred": true
-    },
-    {
-      "title": "Hanthawaddy United vs Yangon United",
-      "sport": "Soccer",
-      "league": "Myanmar M League",
-      "time": "December 09, 2026 04:00:00",
-      "url": "https://tvevents.org/Soccer.php/Hanthawaddy-United---Yangon-United/3887494/",
+      "league": "Indian I-League 3",
+      "time": "December 10, 2026 03:30:00",
+      "url": "https://tvevents.org/Soccer.php/Godavari---Garhwal-Heroes/3945401/",
       "has_tv": false,
       "has_pred": false
     },
     {
-      "title": "Renofa Yamaguchi vs Roasso Kumamoto",
+      "title": "Kharkiv U21 vs Karpaty U21",
       "sport": "Soccer",
-      "league": "Japan J3 League",
-      "time": "December 09, 2026 04:00:00",
-      "url": "https://tvevents.org/Soccer.php/Renofa-Yamaguchi---Roasso-Kumamoto/3936086/",
-      "has_tv": true,
+      "league": "Ukranian Premier League 2",
+      "time": "December 10, 2026 05:00:00",
+      "url": "https://tvevents.org/Soccer.php/Kharkiv-U21---Karpaty-U21/3946222/",
+      "has_tv": false,
       "has_pred": false
     },
     {
-      "title": "Gamba Osaka vs Urawa Red Diamonds",
+      "title": "Wologizi vs LISCR",
       "sport": "Soccer",
-      "league": "Japan Emperors Cup",
-      "time": "December 09, 2026 04:00:00",
-      "url": "https://tvevents.org/Soccer.php/Gamba-Osaka---Urawa-Red-Diamonds/3943813/",
+      "league": "Liberian First Division",
+      "time": "December 10, 2026 05:00:00",
+      "url": "https://tvevents.org/Soccer.php/Wologizi---LISCR/3946731/",
       "has_tv": false,
-      "has_pred": true
+      "has_pred": false
     },
     {
-      "title": "Cairns Taipans vs Adelaide 36ers",
+      "title": "Shimal vs MOIK Baku",
+      "sport": "Soccer",
+      "league": "Azerbaijan First Division",
+      "time": "December 10, 2026 06:00:00",
+      "url": "https://tvevents.org/Soccer.php/Shimal---MOIK-Baku/3944326/",
+      "has_tv": false,
+      "has_pred": false
+    },
+    {
+      "title": "Al-Jaish Damascus vs Damascus Al-Ahli",
+      "sport": "Soccer",
+      "league": "Syrian Premier League",
+      "time": "December 10, 2026 06:00:00",
+      "url": "https://tvevents.org/Soccer.php/Al-Jaish-Damascus---Damascus-Al-Ahli/3946220/",
+      "has_tv": false,
+      "has_pred": false
+    },
+    {
+      "title": "Illawarra Hawks vs Tasmania JackJumpers",
       "sport": "Basketball",
       "league": "Australian NBL",
-      "time": "December 09, 2026 03:30:00",
-      "url": "https://tvevents.org/Basketball.php/Cairns-Taipans---Adelaide-36ers/3943263/",
+      "time": "December 10, 2026 03:30:00",
+      "url": "https://tvevents.org/Basketball.php/Illawarra-Hawks---Tasmania-JackJumpers/3943289/",
       "has_tv": true,
       "has_pred": false
     },
     {
-      "title": "Barangay Ginebra San Miguel vs TNT Tropang 5G",
+      "title": "Daegu KOGAS vs Wonju Dongbu Promy",
       "sport": "Basketball",
-      "league": "Philippines - Governors Cup",
-      "time": "December 09, 2026 04:15:00",
-      "url": "https://tvevents.org/Basketball.php/Barangay-Ginebra-San-Miguel---TNT-Tropang-5G/3943452/",
+      "league": "KBL",
+      "time": "December 10, 2026 05:00:00",
+      "url": "https://tvevents.org/Basketball.php/Daegu-KOGAS---Wonju-Dongbu-Promy/3945762/",
       "has_tv": false,
       "has_pred": true
     },
     {
-      "title": "Dynamo Vladivostok vs MBA Moscow",
+      "title": "Tycoon vs South China AA",
       "sport": "Basketball",
-      "league": "VTB United League",
-      "time": "December 09, 2026 04:30:00",
-      "url": "https://tvevents.org/Basketball.php/Dynamo-Vladivostok---MBA-Moscow/3941670/",
+      "league": "Hong Kong A1 Basketball",
+      "time": "December 10, 2026 06:00:00",
+      "url": "https://tvevents.org/Basketball.php/Tycoon---South-China-AA/3944632/",
       "has_tv": false,
       "has_pred": false
     },
     {
-      "title": "Earth Friends Tokyo Z vs Iwate Big Bulls",
+      "title": "Barsy Atyrau 2 vs Astana",
       "sport": "Basketball",
-      "league": "Japan B League One",
-      "time": "December 09, 2026 04:35:00",
-      "url": "https://tvevents.org/Basketball.php/Earth-Friends-Tokyo-Z---Iwate-Big-Bulls/3943453/",
+      "league": "Kazakh National League Basketball",
+      "time": "December 10, 2026 06:00:00",
+      "url": "https://tvevents.org/Basketball.php/Barsy-Atyrau-2---Astana/3946677/",
       "has_tv": false,
       "has_pred": false
     },
     {
-      "title": "Moerani Bouzige vs Ognjen Milic",
+      "title": "Violet Apisah vs Aoi Ito",
+      "sport": "Tennis",
+      "league": "ITF Women Singles W35 Singapore",
+      "time": "December 10, 2026 00:40:00",
+      "url": "https://tvevents.org/Tennis.php/Violet-Apisah---Aoi-Ito/3944819/",
+      "has_tv": false,
+      "has_pred": false
+    },
+    {
+      "title": "Cheuk Ying Shek vs Haruna Arakawa",
+      "sport": "Tennis",
+      "league": "ITF Women Singles W35 Singapore",
+      "time": "December 10, 2026 00:40:00",
+      "url": "https://tvevents.org/Tennis.php/Cheuk-Ying-Shek---Haruna-Arakawa/3945755/",
+      "has_tv": false,
+      "has_pred": false
+    },
+    {
+      "title": "Yushan Shao vs Rada Zolotareva",
+      "sport": "Tennis",
+      "league": "ITF Women Singles W35 Singapore",
+      "time": "December 10, 2026 00:40:00",
+      "url": "https://tvevents.org/Tennis.php/Yushan-Shao---Rada-Zolotareva/3945864/",
+      "has_tv": false,
+      "has_pred": false
+    },
+    {
+      "title": "Naoya Honda vs Jie Cui",
       "sport": "Tennis",
       "league": "Challenger Men Singles Nonthaburi 3",
-      "time": "December 09, 2026 00:00:00",
-      "url": "https://tvevents.org/Tennis.php/Moerani-Bouzige---Ognjen-Milic/3943407/",
-      "has_tv": false,
-      "has_pred": true
-    },
-    {
-      "title": "Ivan Iutkin vs Muhammad Shoaib",
-      "sport": "Tennis",
-      "league": "ITF Men Singles M25 Islamabad",
-      "time": "December 09, 2026 00:00:00",
-      "url": "https://tvevents.org/Tennis.php/Ivan-Iutkin---Muhammad-Shoaib/3943836/",
+      "time": "December 10, 2026 00:45:00",
+      "url": "https://tvevents.org/Tennis.php/Naoya-Honda---Jie-Cui/3944733/",
       "has_tv": false,
       "has_pred": false
     },
     {
-      "title": "Denis Vishenchuk Vishenko vs Samir Hamza Reguig",
-      "sport": "Tennis",
-      "league": "ITF Men Singles M25 Islamabad",
-      "time": "December 09, 2026 00:00:00",
-      "url": "https://tvevents.org/Tennis.php/Denis-Vishenchuk-Vishenko---Samir-Hamza-Reguig/3943839/",
-      "has_tv": false,
-      "has_pred": false
-    },
-    {
-      "title": "Issah Ali vs Kerem Yilmaz",
-      "sport": "Tennis",
-      "league": "ITF Men Singles M25 Islamabad",
-      "time": "December 09, 2026 00:00:00",
-      "url": "https://tvevents.org/Tennis.php/Issah-Ali---Kerem-Yilmaz/3943900/",
-      "has_tv": false,
-      "has_pred": false
-    },
-    {
-      "title": "Sakhalin vs Sverdlovsk Region",
+      "title": "Anyang Halla vs Stars Kobe",
       "sport": "Ice Hockey",
-      "league": "Russian WHL",
-      "time": "December 09, 2026 02:30:00",
-      "url": "https://tvevents.org/Hockey.php/Sakhalin---Sverdlovsk-Region/3944581/",
-      "has_tv": false,
-      "has_pred": false
-    },
-    {
-      "title": "Dynamo-Neva vs Belye Medveditsy Chelyabinsk",
-      "sport": "Ice Hockey",
-      "league": "Russian WHL",
-      "time": "December 09, 2026 05:00:00",
-      "url": "https://tvevents.org/Hockey.php/Dynamo-Neva---Belye-Medveditsy-Chelyabinsk/3943640/",
+      "league": "Asia League Ice Hockey",
+      "time": "December 10, 2026 05:00:00",
+      "url": "https://tvevents.org/Hockey.php/Anyang-Halla---Stars-Kobe/3943469/",
       "has_tv": false,
       "has_pred": false
     },
@@ -152,8 +143,17 @@
       "title": "Ermak Angarsk vs Bobrov",
       "sport": "Ice Hockey",
       "league": "RHL",
-      "time": "December 09, 2026 06:00:00",
-      "url": "https://tvevents.org/Hockey.php/Ermak-Angarsk---Bobrov/3944578/",
+      "time": "December 10, 2026 06:00:00",
+      "url": "https://tvevents.org/Hockey.php/Ermak-Angarsk---Bobrov/3946216/",
+      "has_tv": false,
+      "has_pred": false
+    },
+    {
+      "title": "Slovakia U18 vs Czech Republic U18",
+      "sport": "Ice Hockey",
+      "league": "Friendly International Ice Hockey",
+      "time": "December 10, 2026 06:00:00",
+      "url": "https://tvevents.org/Hockey.php/Slovakia-U18---Czech-Republic-U18/3946724/",
       "has_tv": false,
       "has_pred": false
     }
