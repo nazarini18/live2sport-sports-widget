@@ -37,27 +37,27 @@ Try the interactive widget directly in your browser:
 ## 📅 Today's Featured Match Center (Live Broadcast Directory)
 
 <!-- DAILY_MATCHES_START -->
-*Daily schedule snapshot curated from the [TVEvents.org](https://tvevents.org) broadcast engine. Last updated: 2026-12-10 20:28 UTC.*
+*Daily schedule snapshot curated from the [TVEvents.org](https://tvevents.org) broadcast engine. Last updated: 2026-12-11 21:37 UTC.*
 
 | Sport | Match | Competition | Kick-off | Live TV Broadcast & Channels |
 | :--- | :--- | :--- | :---: | :--- |
-| **Soccer** | Udon Banjan United vs Rayong FC | Thai League Cup | December 10, 2026 03:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Udon-Banjan-United---Rayong-FC/3945972/) |
-| **Soccer** | Godavari vs Garhwal Heroes | Indian I-League 3 | December 10, 2026 03:30:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Godavari---Garhwal-Heroes/3945401/) |
-| **Soccer** | Kharkiv U21 vs Karpaty U21 | Ukranian Premier League 2 | December 10, 2026 05:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Kharkiv-U21---Karpaty-U21/3946222/) |
-| **Soccer** | Wologizi vs LISCR | Liberian First Division | December 10, 2026 05:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Wologizi---LISCR/3946731/) |
-| **Soccer** | Shimal vs MOIK Baku | Azerbaijan First Division | December 10, 2026 06:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Shimal---MOIK-Baku/3944326/) |
-| **Soccer** | Al-Jaish Damascus vs Damascus Al-Ahli | Syrian Premier League | December 10, 2026 06:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Al-Jaish-Damascus---Damascus-Al-Ahli/3946220/) |
-| **Basketball** | Illawarra Hawks vs Tasmania JackJumpers | Australian NBL | December 10, 2026 03:30:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Basketball.php/Illawarra-Hawks---Tasmania-JackJumpers/3943289/) |
-| **Basketball** | Daegu KOGAS vs Wonju Dongbu Promy | KBL | December 10, 2026 05:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Basketball.php/Daegu-KOGAS---Wonju-Dongbu-Promy/3945762/) |
-| **Basketball** | Tycoon vs South China AA | Hong Kong A1 Basketball | December 10, 2026 06:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Basketball.php/Tycoon---South-China-AA/3944632/) |
-| **Basketball** | Barsy Atyrau 2 vs Astana | Kazakh National League Basketball | December 10, 2026 06:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Basketball.php/Barsy-Atyrau-2---Astana/3946677/) |
-| **Tennis** | Violet Apisah vs Aoi Ito | ITF Women Singles W35 Singapore | December 10, 2026 00:40:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Tennis.php/Violet-Apisah---Aoi-Ito/3944819/) |
-| **Tennis** | Cheuk Ying Shek vs Haruna Arakawa | ITF Women Singles W35 Singapore | December 10, 2026 00:40:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Tennis.php/Cheuk-Ying-Shek---Haruna-Arakawa/3945755/) |
-| **Tennis** | Yushan Shao vs Rada Zolotareva | ITF Women Singles W35 Singapore | December 10, 2026 00:40:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Tennis.php/Yushan-Shao---Rada-Zolotareva/3945864/) |
-| **Tennis** | Naoya Honda vs Jie Cui | Challenger Men Singles Nonthaburi 3 | December 10, 2026 00:45:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Tennis.php/Naoya-Honda---Jie-Cui/3944733/) |
-| **Ice Hockey** | Anyang Halla vs Stars Kobe | Asia League Ice Hockey | December 10, 2026 05:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Hockey.php/Anyang-Halla---Stars-Kobe/3943469/) |
-| **Ice Hockey** | Ermak Angarsk vs Bobrov | RHL | December 10, 2026 06:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Hockey.php/Ermak-Angarsk---Bobrov/3946216/) |
-| **Ice Hockey** | Slovakia U18 vs Czech Republic U18 | Friendly International Ice Hockey | December 10, 2026 06:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Hockey.php/Slovakia-U18---Czech-Republic-U18/3946724/) |
+| **Soccer** | Adelaide United vs Sydney FC | Australian A-League Women | December 11, 2026 00:50:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Adelaide-United---Sydney-FC/3939912/) |
+| **Soccer** | Western Sydney Wanderers vs Newcastle Jets | Australian A-League Women | December 11, 2026 03:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Western-Sydney-Wanderers---Newcastle-Jets/3939913/) |
+| **Soccer** | Preston Lions vs South Melbourne | Australian Championship | December 11, 2026 03:30:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Preston-Lions---South-Melbourne/3943137/) |
+| **Soccer** | Bangladesh Police vs Brothers Union | Bangladesh BFL | December 11, 2026 03:30:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Bangladesh-Police---Brothers-Union/3946608/) |
+| **Soccer** | Mohammedan vs City Club | Bangladesh BFL | December 11, 2026 03:30:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Mohammedan---City-Club/3946609/) |
+| **Soccer** | PSGC Ciamis vs Persiraja Banda Aceh | Indonesian Championship | December 11, 2026 03:30:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/PSGC-Ciamis---Persiraja-Banda-Aceh/3946806/) |
+| **Basketball** | Canberra Capitals vs Adelaide Lightning | Australian WNBL | December 11, 2026 01:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Basketball.php/Canberra-Capitals---Adelaide-Lightning/3945312/) |
+| **Basketball** | New Zealand Breakers vs Sydney Kings | Australian NBL | December 11, 2026 01:30:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Basketball.php/New-Zealand-Breakers---Sydney-Kings/3943319/) |
+| **Basketball** | Townsville Fire vs Southside Flyers | Australian WNBL | December 11, 2026 03:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Basketball.php/Townsville-Fire---Southside-Flyers/3945313/) |
+| **Basketball** | Seoul SK Knights vs Jeonju KCC Egis | KBL | December 11, 2026 05:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Basketball.php/Seoul-SK-Knights---Jeonju-KCC-Egis/3946903/) |
+| **Tennis** | Max Purcell vs Filip Peliwo | Challenger Men Singles Nonthaburi 3 | December 11, 2026 00:45:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Tennis.php/Max-Purcell---Filip-Peliwo/3946838/) |
+| **Tennis** | Maximus Jones vs Yasutaka Uchiyama | Challenger Men Singles Nonthaburi 3 | December 11, 2026 01:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Tennis.php/Maximus-Jones---Yasutaka-Uchiyama/3945790/) |
+| **Tennis** | Samuel Nicholson vs Samir Hamza Reguig | ITF Men Singles M25 Islamabad | December 11, 2026 02:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Tennis.php/Samuel-Nicholson---Samir-Hamza-Reguig/3945940/) |
+| **Tennis** | Essa Qabazard vs Kerem Yilmaz | ITF Men Singles M25 Islamabad | December 11, 2026 02:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Tennis.php/Essa-Qabazard---Kerem-Yilmaz/3946194/) |
+| **Ice Hockey** | Sakhalin vs Sverdlovsk Region | Russian WHL | December 11, 2026 02:30:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Hockey.php/Sakhalin---Sverdlovsk-Region/3945824/) |
+| **Ice Hockey** | Slovenia U20 vs Austria U20 | IIHF World U20 Championship IA | December 11, 2026 06:30:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Hockey.php/Slovenia-U20---Austria-U20/3946964/) |
+| **Ice Hockey** | France U20 vs South Korea U20 | IIHF World U20 Championship IB | December 11, 2026 06:30:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Hockey.php/France-U20---South-Korea-U20/3947832/) |
 
 <!-- DAILY_MATCHES_END -->
 
