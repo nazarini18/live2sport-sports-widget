@@ -37,27 +37,27 @@ Try the interactive widget directly in your browser:
 ## 📅 Today's Featured Match Center (Live Broadcast Directory)
 
 <!-- DAILY_MATCHES_START -->
-*Daily schedule snapshot curated from the [TVEvents.org](https://tvevents.org) broadcast engine. Last updated: 2026-12-12 20:18 UTC.*
+*Daily schedule snapshot curated from the [TVEvents.org](https://tvevents.org) broadcast engine. Last updated: 2026-12-13 19:39 UTC.*
 
 | Sport | Match | Competition | Kick-off | Live TV Broadcast & Channels |
 | :--- | :--- | :--- | :---: | :--- |
-| **Soccer** | Fujieda MYFC vs Tochigi City | Japan J2 League | December 12, 2026 00:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Fujieda-MYFC---Tochigi-City/3941587/) |
-| **Soccer** | Sagan Tosu vs Yokohama FC | Japan J2 League | December 12, 2026 00:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Sagan-Tosu---Yokohama-FC/3941588/) |
-| **Soccer** | Shimizu S-Pulse vs Vissel Kobe | Japan J1 League | December 12, 2026 00:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Shimizu-S-Pulse---Vissel-Kobe/3942816/) |
-| **Soccer** | Cerezo Osaka vs Machida Zelvia | Japan J1 League | December 12, 2026 00:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Cerezo-Osaka---Machida-Zelvia/3942817/) |
-| **Soccer** | Omiya Ardija vs Vegalta Sendai | Japan J2 League | December 12, 2026 00:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Omiya-Ardija---Vegalta-Sendai/3942820/) |
-| **Soccer** | Oita Trinita vs Tegevajaro Miyazaki | Japan J2 League | December 12, 2026 00:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Oita-Trinita---Tegevajaro-Miyazaki/3942821/) |
-| **Basketball** | Tokushima Gambarous vs Toyotsu Fighting Eagles Nagoya | Japan B League One | December 12, 2026 00:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Basketball.php/Tokushima-Gambarous---Toyotsu-Fighting-Eagles-Nagoya/3946670/) |
-| **Basketball** | Fujitsu Red Wave vs Chanson V-Magic | Japan W League Basketball | December 12, 2026 00:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Basketball.php/Fujitsu-Red-Wave---Chanson-V-Magic/3946676/) |
-| **Basketball** | Changwon LG Sakers vs Ulsan Mobis Phoebus | KBL | December 12, 2026 00:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Basketball.php/Changwon-LG-Sakers---Ulsan-Mobis-Phoebus/3948283/) |
-| **Basketball** | Anyang vs Goyang Sono Skygunners | KBL | December 12, 2026 00:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Basketball.php/Anyang---Goyang-Sono-Skygunners/3948284/) |
-| **Tennis** | Ergi Kirkin vs Edoardo Cherie Ligniere | ITF Men Singles M25 Islamabad | December 12, 2026 00:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Tennis.php/Ergi-Kirkin---Edoardo-Cherie-Ligniere/3948669/) |
-| **Tennis** | Kristjan Tamm vs Mohammad Alkotop | ITF Men Singles M25 Islamabad | December 12, 2026 00:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Tennis.php/Kristjan-Tamm---Mohammad-Alkotop/3948670/) |
-| **Tennis** | Katarina Kuzmova vs Victoria Milovanova | ITF Women Singles W35 Sharm Elsheikh 3 | December 12, 2026 03:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Tennis.php/Katarina-Kuzmova---Victoria-Milovanova/3948373/) |
-| **Tennis** | Abdel Aziz Lamis Alhussein vs Connie Ma | ITF Women Singles W35 Sharm Elsheikh 3 | December 12, 2026 03:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Tennis.php/Abdel-Aziz-Lamis-Alhussein---Connie-Ma/3948374/) |
-| **Ice Hockey** | Nikkō Ice Bucks vs Yokohama GRITS | Asia League Ice Hockey | December 12, 2026 00:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Hockey.php/NikkC58D-Ice-Bucks---Yokohama-GRITS/3945713/) |
-| **Ice Hockey** | Red Eagles Hokkaido vs Tohoku Free Blades | Asia League Ice Hockey | December 12, 2026 01:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Hockey.php/Red-Eagles-Hokkaido---Tohoku-Free-Blades/3945749/) |
-| **Ice Hockey** | Metallurg Novokuznetsk vs Norilsk | VHL | December 12, 2026 01:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Hockey.php/Metallurg-Novokuznetsk---Norilsk/3946923/) |
+| **Soccer** | Kyoto Sanga vs JEF United Chiba | Japan J1 League | December 13, 2026 00:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Kyoto-Sanga---JEF-United-Chiba/3942774/) |
+| **Soccer** | Fagiano Okayama vs Kashiwa Reysol | Japan J1 League | December 13, 2026 00:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Fagiano-Okayama---Kashiwa-Reysol/3942775/) |
+| **Soccer** | Sanfrecce Hiroshima vs Kashima Antlers | Japan J1 League | December 13, 2026 00:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Sanfrecce-Hiroshima---Kashima-Antlers/3942776/) |
+| **Soccer** | Shonan Bellmare vs Imabari | Japan J2 League | December 13, 2026 00:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Shonan-Bellmare---Imabari/3942781/) |
+| **Soccer** | Júbilo Iwata vs Albirex Niigata | Japan J2 League | December 13, 2026 00:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/JC3BAbilo-Iwata---Albirex-Niigata/3942782/) |
+| **Soccer** | Tochigi vs Gifu | Japan J3 League | December 13, 2026 00:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Tochigi---Gifu/3944707/) |
+| **Basketball** | Fujitsu Red Wave vs Chanson V-Magic | Japan W League Basketball | December 13, 2026 00:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Basketball.php/Fujitsu-Red-Wave---Chanson-V-Magic/3949703/) |
+| **Basketball** | Denso Iris vs Toyota Antelopes | Japan W League Basketball | December 13, 2026 00:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Basketball.php/Denso-Iris---Toyota-Antelopes/3949704/) |
+| **Basketball** | Seoul SK Knights vs Anyang | KBL | December 13, 2026 00:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Basketball.php/Seoul-SK-Knights---Anyang/3949765/) |
+| **Basketball** | Ulsan Mobis Phoebus vs Suwon KT Sonicboom | KBL | December 13, 2026 00:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Basketball.php/Ulsan-Mobis-Phoebus---Suwon-KT-Sonicboom/3949766/) |
+| **Tennis** | Kunanan Pantaratorn vs Denis Klok | Challenger Men Singles Nonthaburi 4 2026 | December 13, 2026 00:45:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Tennis.php/Kunanan-Pantaratorn---Denis-Klok/3949895/) |
+| **Tennis** | Naoya Honda vs Ali Habib | Challenger Men Singles Nonthaburi 4 2026 | December 13, 2026 01:35:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Tennis.php/Naoya-Honda---Ali-Habib/3949888/) |
+| **Tennis** | Christopher Papa vs Josip Simundza | Challenger Men Singles Nonthaburi 4 2026 | December 13, 2026 01:40:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Tennis.php/Christopher-Papa---Josip-Simundza/3949897/) |
+| **Tennis** | Edoardo Cherie Ligniere vs Mohammad Alkotop | ITF Men Singles M25 Islamabad | December 13, 2026 02:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Tennis.php/Edoardo-Cherie-Ligniere---Mohammad-Alkotop/3949726/) |
+| **Ice Hockey** | Red Eagles Hokkaido vs Tohoku Free Blades | Asia League Ice Hockey | December 13, 2026 00:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Hockey.php/Red-Eagles-Hokkaido---Tohoku-Free-Blades/3949707/) |
+| **Ice Hockey** | Nikkō Ice Bucks vs Yokohama GRITS | Asia League Ice Hockey | December 13, 2026 00:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Hockey.php/NikkC58D-Ice-Bucks---Yokohama-GRITS/3949708/) |
+| **Ice Hockey** | Anyang Halla vs Stars Kobe | Asia League Ice Hockey | December 13, 2026 00:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Hockey.php/Anyang-Halla---Stars-Kobe/3949769/) |
 
 <!-- DAILY_MATCHES_END -->
 
