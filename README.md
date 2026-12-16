@@ -37,7 +37,7 @@ Try the interactive widget directly in your browser:
 ## 📅 Today's Featured Match Center (Live Broadcast Directory)
 
 <!-- DAILY_MATCHES_START -->
-*Daily schedule snapshot curated from the [TVEvents.org](https://tvevents.org) broadcast engine. Last updated: 2026-12-16 00:51 UTC.*
+*Daily schedule snapshot curated from the [TVEvents.org](https://tvevents.org) broadcast engine. Last updated: 2026-12-16 15:43 UTC.*
 
 | Sport | Match | Competition | Kick-off | Live TV Broadcast & Channels |
 | :--- | :--- | :--- | :---: | :--- |
@@ -51,7 +51,7 @@ Try the interactive widget directly in your browser:
 | **Basketball** | Asan Woori Bank Wibee vs Incheon Shinhan Bank S-Birds | WKBL | December 16, 2026 05:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Basketball.php/Asan-Woori-Bank-Wibee---Incheon-Shinhan-Bank-S-Birds/3952602/) |
 | **Basketball** | Sendai 89ers vs Levanga Hokkaido | Japan B League Premier | December 16, 2026 05:05:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Basketball.php/Sendai-89ers---Levanga-Hokkaido/3952744/) |
 | **Basketball** | Chiba Jets vs Diamond Dolphins Nagoya | Japan B League Premier | December 16, 2026 05:05:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Basketball.php/Chiba-Jets---Diamond-Dolphins-Nagoya/3952745/) |
-| **Tennis** | Robert Strombachs vs M Rifqi Fitriadi | Challenger Men Singles Nonthaburi 4 | December 16, 2026 00:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Tennis.php/Robert-Strombachs---M-Rifqi-Fitriadi/3952367/) |
+| **Tennis** | Robert Strombachs vs M Rifqi Fitriadi | Challenger Men Singles Nonthaburi 4 | December 16, 2026 00:10:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Tennis.php/Robert-Strombachs---M-Rifqi-Fitriadi/3952367/) |
 | **Tennis** | Elina Nepliy vs Yuhan Liu | ITF Women Singles W15 Hua Hin 2 | December 16, 2026 00:30:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Tennis.php/Elina-Nepliy---Yuhan-Liu/3952476/) |
 | **Tennis** | Ying Zhang vs Jiaqi Wang | ITF Women Singles W15 Hua Hin 2 | December 16, 2026 00:30:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Tennis.php/Ying-Zhang---Jiaqi-Wang/3952477/) |
 | **Tennis** | Yuka Matsumoto vs Zeel Desai | ITF Women Singles W15 Hua Hin 2 | December 16, 2026 00:30:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Tennis.php/Yuka-Matsumoto---Zeel-Desai/3952478/) |

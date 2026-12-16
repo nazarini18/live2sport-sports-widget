@@ -1,7 +1,7 @@
 {
   "provider": "TVEvents.org",
   "provider_url": "https://tvevents.org",
-  "updated_at": "2026-12-16 00:51:38 UTC",
+  "updated_at": "2026-12-16 15:43:29 UTC",
   "total_fixtures": 17,
   "fixtures": [
     {
@@ -11,7 +11,7 @@
       "time": "December 16, 2026 03:30:00",
       "url": "https://tvevents.org/Soccer.php/Persija-Jakarta---Madura-United/3948315/",
       "has_tv": true,
-      "has_pred": false
+      "has_pred": true
     },
     {
       "title": "Gamba Osaka vs Kashiwa Reysol",
@@ -20,7 +20,7 @@
       "time": "December 16, 2026 05:00:00",
       "url": "https://tvevents.org/Soccer.php/Gamba-Osaka---Kashiwa-Reysol/3948316/",
       "has_tv": true,
-      "has_pred": false
+      "has_pred": true
     },
     {
       "title": "Kashima Antlers vs Machida Zelvia",
@@ -47,7 +47,7 @@
       "time": "December 16, 2026 05:00:00",
       "url": "https://tvevents.org/Soccer.php/Shahdag-Qusar---Shimal/3952249/",
       "has_tv": false,
-      "has_pred": false
+      "has_pred": true
     },
     {
       "title": "Mathare United vs Mombasa United",
@@ -65,7 +65,7 @@
       "time": "December 16, 2026 05:00:00",
       "url": "https://tvevents.org/Basketball.php/Jeonju-KCC-Egis---Anyang/3952601/",
       "has_tv": false,
-      "has_pred": false
+      "has_pred": true
     },
     {
       "title": "Asan Woori Bank Wibee vs Incheon Shinhan Bank S-Birds",
@@ -98,7 +98,7 @@
       "title": "Robert Strombachs vs M Rifqi Fitriadi",
       "sport": "Tennis",
       "league": "Challenger Men Singles Nonthaburi 4",
-      "time": "December 16, 2026 00:00:00",
+      "time": "December 16, 2026 00:10:00",
       "url": "https://tvevents.org/Tennis.php/Robert-Strombachs---M-Rifqi-Fitriadi/3952367/",
       "has_tv": false,
       "has_pred": false
