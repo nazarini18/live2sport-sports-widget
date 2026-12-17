@@ -1,161 +1,161 @@
 {
   "provider": "TVEvents.org",
   "provider_url": "https://tvevents.org",
-  "updated_at": "2026-12-16 15:43:29 UTC",
+  "updated_at": "2026-12-17 11:22:30 UTC",
   "total_fixtures": 17,
   "fixtures": [
     {
-      "title": "Persija Jakarta vs Madura United",
+      "title": "Salavan United vs Oudomxay Entremets",
       "sport": "Soccer",
-      "league": "Indonesian Super League",
-      "time": "December 16, 2026 03:30:00",
-      "url": "https://tvevents.org/Soccer.php/Persija-Jakarta---Madura-United/3948315/",
-      "has_tv": true,
-      "has_pred": true
-    },
-    {
-      "title": "Gamba Osaka vs Kashiwa Reysol",
-      "sport": "Soccer",
-      "league": "Japan J1 League",
-      "time": "December 16, 2026 05:00:00",
-      "url": "https://tvevents.org/Soccer.php/Gamba-Osaka---Kashiwa-Reysol/3948316/",
-      "has_tv": true,
-      "has_pred": true
-    },
-    {
-      "title": "Kashima Antlers vs Machida Zelvia",
-      "sport": "Soccer",
-      "league": "Japan J1 League",
-      "time": "December 16, 2026 05:00:00",
-      "url": "https://tvevents.org/Soccer.php/Kashima-Antlers---Machida-Zelvia/3948317/",
-      "has_tv": true,
-      "has_pred": true
-    },
-    {
-      "title": "Lecce U20 vs Como U20",
-      "sport": "Soccer",
-      "league": "Italian Primavera 1",
-      "time": "December 16, 2026 05:00:00",
-      "url": "https://tvevents.org/Soccer.php/Lecce-U20---Como-U20/3951963/",
-      "has_tv": true,
+      "league": "Lao League",
+      "time": "December 17, 2026 03:00:00",
+      "url": "https://tvevents.org/Soccer.php/Salavan-United---Oudomxay-Entremets/3952349/",
+      "has_tv": false,
       "has_pred": false
     },
     {
-      "title": "Shahdag Qusar vs Shimal",
+      "title": "Namtha United vs BIS",
       "sport": "Soccer",
-      "league": "Azerbaijan First Division",
-      "time": "December 16, 2026 05:00:00",
-      "url": "https://tvevents.org/Soccer.php/Shahdag-Qusar---Shimal/3952249/",
+      "league": "Lao League",
+      "time": "December 17, 2026 03:00:00",
+      "url": "https://tvevents.org/Soccer.php/Namtha-United---BIS/3952350/",
+      "has_tv": false,
+      "has_pred": false
+    },
+    {
+      "title": "Chanthabouly vs Lao Army",
+      "sport": "Soccer",
+      "league": "Lao League",
+      "time": "December 17, 2026 03:00:00",
+      "url": "https://tvevents.org/Soccer.php/Chanthabouly---Lao-Army/3952351/",
+      "has_tv": false,
+      "has_pred": false
+    },
+    {
+      "title": "Luang Prabang vs Savannakhet Zelos",
+      "sport": "Soccer",
+      "league": "Lao League",
+      "time": "December 17, 2026 03:00:00",
+      "url": "https://tvevents.org/Soccer.php/Luang-Prabang---Savannakhet-Zelos/3952352/",
+      "has_tv": false,
+      "has_pred": false
+    },
+    {
+      "title": "Ezra vs Champasak Avenir",
+      "sport": "Soccer",
+      "league": "Lao League",
+      "time": "December 17, 2026 03:00:00",
+      "url": "https://tvevents.org/Soccer.php/Ezra---Champasak-Avenir/3952353/",
+      "has_tv": false,
+      "has_pred": false
+    },
+    {
+      "title": "Kasem Bundit vs Police Tero",
+      "sport": "Soccer",
+      "league": "Thai FA Cup",
+      "time": "December 17, 2026 03:00:00",
+      "url": "https://tvevents.org/Soccer.php/Kasem-Bundit---Police-Tero/3953530/",
       "has_tv": false,
       "has_pred": true
     },
     {
-      "title": "Mathare United vs Mombasa United",
-      "sport": "Soccer",
-      "league": "Kenyan Premier League",
-      "time": "December 16, 2026 05:00:00",
-      "url": "https://tvevents.org/Soccer.php/Mathare-United---Mombasa-United/3952761/",
+      "title": "Sydney Kings vs Cairns Taipans",
+      "sport": "Basketball",
+      "league": "Australian NBL",
+      "time": "December 17, 2026 03:30:00",
+      "url": "https://tvevents.org/Basketball.php/Sydney-Kings---Cairns-Taipans/3951346/",
       "has_tv": true,
       "has_pred": false
     },
     {
-      "title": "Jeonju KCC Egis vs Anyang",
+      "title": "Perth Lynx vs Southside Flyers",
+      "sport": "Basketball",
+      "league": "Australian WNBL",
+      "time": "December 17, 2026 05:00:00",
+      "url": "https://tvevents.org/Basketball.php/Perth-Lynx---Southside-Flyers/3952275/",
+      "has_tv": true,
+      "has_pred": false
+    },
+    {
+      "title": "Ulsan Mobis Phoebus vs Wonju Dongbu Promy",
       "sport": "Basketball",
       "league": "KBL",
-      "time": "December 16, 2026 05:00:00",
-      "url": "https://tvevents.org/Basketball.php/Jeonju-KCC-Egis---Anyang/3952601/",
+      "time": "December 17, 2026 05:00:00",
+      "url": "https://tvevents.org/Basketball.php/Ulsan-Mobis-Phoebus---Wonju-Dongbu-Promy/3953594/",
       "has_tv": false,
       "has_pred": true
     },
     {
-      "title": "Asan Woori Bank Wibee vs Incheon Shinhan Bank S-Birds",
+      "title": "New Taipei CTBC DEA vs Taipei Taishin Mars",
       "sport": "Basketball",
-      "league": "WKBL",
-      "time": "December 16, 2026 05:00:00",
-      "url": "https://tvevents.org/Basketball.php/Asan-Woori-Bank-Wibee---Incheon-Shinhan-Bank-S-Birds/3952602/",
+      "league": "Taiwan TPBL",
+      "time": "December 17, 2026 06:00:00",
+      "url": "https://tvevents.org/Basketball.php/New-Taipei-CTBC-DEA---Taipei-Taishin-Mars/3885233/",
       "has_tv": false,
-      "has_pred": false
+      "has_pred": true
     },
     {
-      "title": "Sendai 89ers vs Levanga Hokkaido",
-      "sport": "Basketball",
-      "league": "Japan B League Premier",
-      "time": "December 16, 2026 05:05:00",
-      "url": "https://tvevents.org/Basketball.php/Sendai-89ers---Levanga-Hokkaido/3952744/",
-      "has_tv": true,
-      "has_pred": false
-    },
-    {
-      "title": "Chiba Jets vs Diamond Dolphins Nagoya",
-      "sport": "Basketball",
-      "league": "Japan B League Premier",
-      "time": "December 16, 2026 05:05:00",
-      "url": "https://tvevents.org/Basketball.php/Chiba-Jets---Diamond-Dolphins-Nagoya/3952745/",
-      "has_tv": false,
-      "has_pred": false
-    },
-    {
-      "title": "Robert Strombachs vs M Rifqi Fitriadi",
+      "title": "Billy Harris vs Ognjen Milic",
       "sport": "Tennis",
       "league": "Challenger Men Singles Nonthaburi 4",
-      "time": "December 16, 2026 00:10:00",
-      "url": "https://tvevents.org/Tennis.php/Robert-Strombachs---M-Rifqi-Fitriadi/3952367/",
-      "has_tv": false,
-      "has_pred": false
-    },
-    {
-      "title": "Elina Nepliy vs Yuhan Liu",
-      "sport": "Tennis",
-      "league": "ITF Women Singles W15 Hua Hin 2",
-      "time": "December 16, 2026 00:30:00",
-      "url": "https://tvevents.org/Tennis.php/Elina-Nepliy---Yuhan-Liu/3952476/",
-      "has_tv": false,
-      "has_pred": false
-    },
-    {
-      "title": "Ying Zhang vs Jiaqi Wang",
-      "sport": "Tennis",
-      "league": "ITF Women Singles W15 Hua Hin 2",
-      "time": "December 16, 2026 00:30:00",
-      "url": "https://tvevents.org/Tennis.php/Ying-Zhang---Jiaqi-Wang/3952477/",
-      "has_tv": false,
-      "has_pred": false
-    },
-    {
-      "title": "Yuka Matsumoto vs Zeel Desai",
-      "sport": "Tennis",
-      "league": "ITF Women Singles W15 Hua Hin 2",
-      "time": "December 16, 2026 00:30:00",
-      "url": "https://tvevents.org/Tennis.php/Yuka-Matsumoto---Zeel-Desai/3952478/",
+      "time": "December 17, 2026 00:45:00",
+      "url": "https://tvevents.org/Tennis.php/Billy-Harris---Ognjen-Milic/3952876/",
       "has_tv": false,
       "has_pred": true
     },
     {
-      "title": "Beibarys Atyrau vs Almaty",
-      "sport": "Ice Hockey",
-      "league": "Kazakh Ice Hockey Championship",
-      "time": "December 16, 2026 07:00:00",
-      "url": "https://tvevents.org/Hockey.php/Beibarys-Atyrau---Almaty/3951518/",
+      "title": "Vuk Radjenovic vs Roberto Perez Socas",
+      "sport": "Tennis",
+      "league": "ITF Men Singles M15 Antalya 12",
+      "time": "December 17, 2026 01:30:00",
+      "url": "https://tvevents.org/Tennis.php/Vuk-Radjenovic---Roberto-Perez-Socas/3951943/",
       "has_tv": false,
       "has_pred": false
     },
     {
-      "title": "Biryusa Krasnoyarsk vs Dynamo-Neva",
+      "title": "Heorhii Shylov vs Dragos Nicolae Madaras",
+      "sport": "Tennis",
+      "league": "ITF Men Singles M15 Antalya 12",
+      "time": "December 17, 2026 01:30:00",
+      "url": "https://tvevents.org/Tennis.php/Heorhii-Shylov---Dragos-Nicolae-Madaras/3952170/",
+      "has_tv": false,
+      "has_pred": false
+    },
+    {
+      "title": "Filip Cristian Jianu vs Cagan Efe Tufekci",
+      "sport": "Tennis",
+      "league": "ITF Men Singles M15 Antalya 12",
+      "time": "December 17, 2026 01:30:00",
+      "url": "https://tvevents.org/Tennis.php/Filip-Cristian-Jianu---Cagan-Efe-Tufekci/3952790/",
+      "has_tv": false,
+      "has_pred": false
+    },
+    {
+      "title": "Sverdlovsk Region vs Agidel Ufa",
       "sport": "Ice Hockey",
       "league": "Russian WHL",
-      "time": "December 16, 2026 07:00:00",
-      "url": "https://tvevents.org/Hockey.php/Biryusa-Krasnoyarsk---Dynamo-Neva/3951519/",
+      "time": "December 17, 2026 03:00:00",
+      "url": "https://tvevents.org/Hockey.php/Sverdlovsk-Region---Agidel-Ufa/3952458/",
       "has_tv": false,
       "has_pred": false
     },
     {
-      "title": "Omskie Krylia vs Dynamo-Altay",
+      "title": "Nomad vs Saryarka",
       "sport": "Ice Hockey",
-      "league": "VHL",
-      "time": "December 16, 2026 08:00:00",
-      "url": "https://tvevents.org/Hockey.php/Omskie-Krylia---Dynamo-Altay/3951019/",
+      "league": "Kazakh Ice Hockey Championship",
+      "time": "December 17, 2026 03:00:00",
+      "url": "https://tvevents.org/Hockey.php/Nomad---Saryarka/3952817/",
       "has_tv": false,
-      "has_pred": true
+      "has_pred": false
+    },
+    {
+      "title": "Frýdek-Místek vs Stadion Litoměřice",
+      "sport": "Ice Hockey",
+      "league": "Czech Maxa Liga",
+      "time": "December 17, 2026 04:00:00",
+      "url": "https://tvevents.org/Hockey.php/FrC3BDdek-MC3ADstek---Stadion-LitomC49BC599ice/3953595/",
+      "has_tv": true,
+      "has_pred": false
     }
   ]
 }
