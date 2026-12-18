@@ -37,27 +37,27 @@ Try the interactive widget directly in your browser:
 ## 📅 Today's Featured Match Center (Live Broadcast Directory)
 
 <!-- DAILY_MATCHES_START -->
-*Daily schedule snapshot curated from the [TVEvents.org](https://tvevents.org) broadcast engine. Last updated: 2026-12-17 11:22 UTC.*
+*Daily schedule snapshot curated from the [TVEvents.org](https://tvevents.org) broadcast engine. Last updated: 2026-12-18 10:54 UTC.*
 
 | Sport | Match | Competition | Kick-off | Live TV Broadcast & Channels |
 | :--- | :--- | :--- | :---: | :--- |
-| **Soccer** | Salavan United vs Oudomxay Entremets | Lao League | December 17, 2026 03:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Salavan-United---Oudomxay-Entremets/3952349/) |
-| **Soccer** | Namtha United vs BIS | Lao League | December 17, 2026 03:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Namtha-United---BIS/3952350/) |
-| **Soccer** | Chanthabouly vs Lao Army | Lao League | December 17, 2026 03:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Chanthabouly---Lao-Army/3952351/) |
-| **Soccer** | Luang Prabang vs Savannakhet Zelos | Lao League | December 17, 2026 03:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Luang-Prabang---Savannakhet-Zelos/3952352/) |
-| **Soccer** | Ezra vs Champasak Avenir | Lao League | December 17, 2026 03:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Ezra---Champasak-Avenir/3952353/) |
-| **Soccer** | Kasem Bundit vs Police Tero | Thai FA Cup | December 17, 2026 03:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Kasem-Bundit---Police-Tero/3953530/) |
-| **Basketball** | Sydney Kings vs Cairns Taipans | Australian NBL | December 17, 2026 03:30:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Basketball.php/Sydney-Kings---Cairns-Taipans/3951346/) |
-| **Basketball** | Perth Lynx vs Southside Flyers | Australian WNBL | December 17, 2026 05:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Basketball.php/Perth-Lynx---Southside-Flyers/3952275/) |
-| **Basketball** | Ulsan Mobis Phoebus vs Wonju Dongbu Promy | KBL | December 17, 2026 05:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Basketball.php/Ulsan-Mobis-Phoebus---Wonju-Dongbu-Promy/3953594/) |
-| **Basketball** | New Taipei CTBC DEA vs Taipei Taishin Mars | Taiwan TPBL | December 17, 2026 06:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Basketball.php/New-Taipei-CTBC-DEA---Taipei-Taishin-Mars/3885233/) |
-| **Tennis** | Billy Harris vs Ognjen Milic | Challenger Men Singles Nonthaburi 4 | December 17, 2026 00:45:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Tennis.php/Billy-Harris---Ognjen-Milic/3952876/) |
-| **Tennis** | Vuk Radjenovic vs Roberto Perez Socas | ITF Men Singles M15 Antalya 12 | December 17, 2026 01:30:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Tennis.php/Vuk-Radjenovic---Roberto-Perez-Socas/3951943/) |
-| **Tennis** | Heorhii Shylov vs Dragos Nicolae Madaras | ITF Men Singles M15 Antalya 12 | December 17, 2026 01:30:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Tennis.php/Heorhii-Shylov---Dragos-Nicolae-Madaras/3952170/) |
-| **Tennis** | Filip Cristian Jianu vs Cagan Efe Tufekci | ITF Men Singles M15 Antalya 12 | December 17, 2026 01:30:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Tennis.php/Filip-Cristian-Jianu---Cagan-Efe-Tufekci/3952790/) |
-| **Ice Hockey** | Sverdlovsk Region vs Agidel Ufa | Russian WHL | December 17, 2026 03:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Hockey.php/Sverdlovsk-Region---Agidel-Ufa/3952458/) |
-| **Ice Hockey** | Nomad vs Saryarka | Kazakh Ice Hockey Championship | December 17, 2026 03:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Hockey.php/Nomad---Saryarka/3952817/) |
-| **Ice Hockey** | Frýdek-Místek vs Stadion Litoměřice | Czech Maxa Liga | December 17, 2026 04:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Hockey.php/FrC3BDdek-MC3ADstek---Stadion-LitomC49BC599ice/3953595/) |
+| **Soccer** | Persik Kediri vs Java United | Indonesian Super League | December 18, 2026 03:30:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Persik-Kediri---Java-United/3950988/) |
+| **Soccer** | PSS Sleman vs Persijap Jepara | Indonesian Super League | December 18, 2026 03:30:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/PSS-Sleman---Persijap-Jepara/3951814/) |
+| **Soccer** | Fortis vs PWD SC | Bangladesh BFL | December 18, 2026 03:30:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Fortis---PWD-SC/3954276/) |
+| **Soccer** | Brothers Union vs Bashundhara Kings | Bangladesh BFL | December 18, 2026 03:30:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Brothers-Union---Bashundhara-Kings/3954277/) |
+| **Soccer** | RANS Nusantara vs Persis Solo | Indonesian Championship | December 18, 2026 03:30:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/RANS-Nusantara---Persis-Solo/3954436/) |
+| **Soccer** | Lâm Đồng vs Thái Nguyên | Vietnamese V League 2 | December 18, 2026 03:30:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/LC3A2m-C490E1BB93ng---ThC3A1i-NguyC3AAn/3954683/) |
+| **Basketball** | New Zealand Breakers vs Tasmania JackJumpers | Australian NBL | December 18, 2026 01:30:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Basketball.php/New-Zealand-Breakers---Tasmania-JackJumpers/3951323/) |
+| **Basketball** | Bendigo Spirit vs Sydney Flames | Australian WNBL | December 18, 2026 03:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Basketball.php/Bendigo-Spirit---Sydney-Flames/3953229/) |
+| **Basketball** | Yongin Samsung Blueminx vs Bucheon KEB Hana Bank | WKBL | December 18, 2026 05:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Basketball.php/Yongin-Samsung-Blueminx---Bucheon-KEB-Hana-Bank/3954619/) |
+| **Basketball** | Seoul Samsung Thunders vs Goyang Sono Skygunners | KBL | December 18, 2026 05:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Basketball.php/Seoul-Samsung-Thunders---Goyang-Sono-Skygunners/3954664/) |
+| **Tennis** | Luca Castelnuovo vs Marat Sharipov | Challenger Men Singles Nonthaburi 4 | December 18, 2026 00:45:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Tennis.php/Luca-Castelnuovo---Marat-Sharipov/3953549/) |
+| **Tennis** | Ognjen Milic vs Jie Cui | Challenger Men Singles Nonthaburi 4 | December 18, 2026 00:45:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Tennis.php/Ognjen-Milic---Jie-Cui/3954566/) |
+| **Tennis** | Enrico Baldisserri vs Giannicola Misasi | ITF Men Singles M15 Antalya 12 | December 18, 2026 01:30:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Tennis.php/Enrico-Baldisserri---Giannicola-Misasi/3955019/) |
+| **Tennis** | Darius Florin Pop vs Gabriele Maria Noce | ITF Men Singles M15 Antalya 12 | December 18, 2026 01:30:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Tennis.php/Darius-Florin-Pop---Gabriele-Maria-Noce/3955020/) |
+| **Ice Hockey** | Nomad vs Saryarka | Kazakh Ice Hockey Championship | December 18, 2026 03:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Hockey.php/Nomad---Saryarka/3952816/) |
+| **Ice Hockey** | Sverdlovsk Region vs Agidel Ufa | Russian WHL | December 18, 2026 03:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Hockey.php/Sverdlovsk-Region---Agidel-Ufa/3954629/) |
+| **Ice Hockey** | Belye Medveditsy Chelyabinsk vs Khimik Voskresensk | Russian WHL | December 18, 2026 04:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Hockey.php/Belye-Medveditsy-Chelyabinsk---Khimik-Voskresensk/3953868/) |
 
 <!-- DAILY_MATCHES_END -->
 
