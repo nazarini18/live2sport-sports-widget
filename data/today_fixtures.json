@@ -1,60 +1,60 @@
 {
   "provider": "TVEvents.org",
   "provider_url": "https://tvevents.org",
-  "updated_at": "2026-12-19 10:25:19 UTC",
+  "updated_at": "2026-12-20 10:31:17 UTC",
   "total_fixtures": 17,
   "fixtures": [
     {
-      "title": "Mito HollyHock vs Tokyo",
-      "sport": "Soccer",
-      "league": "Japan J1 League",
-      "time": "December 19, 2026 00:00:00",
-      "url": "https://tvevents.org/Soccer.php/Mito-HollyHock---Tokyo/3950966/",
-      "has_tv": true,
-      "has_pred": true
-    },
-    {
-      "title": "Nagoya Grampus vs Sanfrecce Hiroshima",
-      "sport": "Soccer",
-      "league": "Japan J1 League",
-      "time": "December 19, 2026 00:00:00",
-      "url": "https://tvevents.org/Soccer.php/Nagoya-Grampus---Sanfrecce-Hiroshima/3950967/",
-      "has_tv": true,
-      "has_pred": false
-    },
-    {
-      "title": "Avispa Fukuoka vs Shimizu S-Pulse",
-      "sport": "Soccer",
-      "league": "Japan J1 League",
-      "time": "December 19, 2026 00:30:00",
-      "url": "https://tvevents.org/Soccer.php/Avispa-Fukuoka---Shimizu-S-Pulse/3950968/",
-      "has_tv": true,
-      "has_pred": true
-    },
-    {
-      "title": "V-Varen Nagasaki vs Urawa Red Diamonds",
-      "sport": "Soccer",
-      "league": "Japan J1 League",
-      "time": "December 19, 2026 00:30:00",
-      "url": "https://tvevents.org/Soccer.php/V-Varen-Nagasaki---Urawa-Red-Diamonds/3950969/",
-      "has_tv": true,
-      "has_pred": true
-    },
-    {
-      "title": "Melbourne City vs Melbourne Victory",
+      "title": "Sydney FC vs Central Coast Mariners",
       "sport": "Soccer",
       "league": "Australian A-League Women",
-      "time": "December 19, 2026 00:55:00",
-      "url": "https://tvevents.org/Soccer.php/Melbourne-City---Melbourne-Victory/3949777/",
+      "time": "December 20, 2026 01:00:00",
+      "url": "https://tvevents.org/Soccer.php/Sydney-FC---Central-Coast-Mariners/3950880/",
       "has_tv": true,
       "has_pred": false
     },
     {
-      "title": "Brisbane Roar vs Western Sydney Wanderers",
+      "title": "Albirex Niigata vs Nojima Stella Kanagawa Sagamihara",
+      "sport": "Soccer",
+      "league": "Japan Empress Cup Women",
+      "time": "December 20, 2026 01:00:00",
+      "url": "https://tvevents.org/Soccer.php/Albirex-Niigata---Nojima-Stella-Kanagawa-Sagamihara/3957065/",
+      "has_tv": false,
+      "has_pred": false
+    },
+    {
+      "title": "Hong Kong Rangers vs Wofoo Tai Po",
+      "sport": "Soccer",
+      "league": "Hong Kong Premier League",
+      "time": "December 20, 2026 02:00:00",
+      "url": "https://tvevents.org/Soccer.php/Hong-Kong-Rangers---Wofoo-Tai-Po/3952665/",
+      "has_tv": true,
+      "has_pred": true
+    },
+    {
+      "title": "Adelaide United vs Newcastle Jets",
       "sport": "Soccer",
       "league": "Australian A-League",
-      "time": "December 19, 2026 01:00:00",
-      "url": "https://tvevents.org/Soccer.php/Brisbane-Roar---Western-Sydney-Wanderers/3949776/",
+      "time": "December 20, 2026 03:00:00",
+      "url": "https://tvevents.org/Soccer.php/Adelaide-United---Newcastle-Jets/3950878/",
+      "has_tv": true,
+      "has_pred": true
+    },
+    {
+      "title": "Bhayangkara vs Borneo Samarinda",
+      "sport": "Soccer",
+      "league": "Indonesian Super League",
+      "time": "December 20, 2026 03:30:00",
+      "url": "https://tvevents.org/Soccer.php/Bhayangkara---Borneo-Samarinda/3951669/",
+      "has_tv": true,
+      "has_pred": true
+    },
+    {
+      "title": "Arema vs Persib Bandung",
+      "sport": "Soccer",
+      "league": "Indonesian Super League",
+      "time": "December 20, 2026 03:30:00",
+      "url": "https://tvevents.org/Soccer.php/Arema---Persib-Bandung/3951973/",
       "has_tv": true,
       "has_pred": true
     },
@@ -62,98 +62,98 @@
       "title": "Chanson V-Magic vs JX Eneos Sunflowers",
       "sport": "Basketball",
       "league": "Japan W League Basketball",
-      "time": "December 19, 2026 00:00:00",
-      "url": "https://tvevents.org/Basketball.php/Chanson-V-Magic---JX-Eneos-Sunflowers/3954307/",
+      "time": "December 20, 2026 00:00:00",
+      "url": "https://tvevents.org/Basketball.php/Chanson-V-Magic---JX-Eneos-Sunflowers/3957084/",
       "has_tv": false,
       "has_pred": false
     },
     {
-      "title": "Jeonju KCC Egis vs Ulsan Mobis Phoebus",
+      "title": "Aisin Wings vs Hitachi High-Technologies Cougars",
+      "sport": "Basketball",
+      "league": "Japan W League Basketball",
+      "time": "December 20, 2026 00:00:00",
+      "url": "https://tvevents.org/Basketball.php/Aisin-Wings---Hitachi-High-Technologies-Cougars/3957272/",
+      "has_tv": false,
+      "has_pred": false
+    },
+    {
+      "title": "Anyang vs Daegu KOGAS",
       "sport": "Basketball",
       "league": "KBL",
-      "time": "December 19, 2026 00:00:00",
-      "url": "https://tvevents.org/Basketball.php/Jeonju-KCC-Egis---Ulsan-Mobis-Phoebus/3955911/",
+      "time": "December 20, 2026 00:00:00",
+      "url": "https://tvevents.org/Basketball.php/Anyang---Daegu-KOGAS/3957273/",
       "has_tv": false,
       "has_pred": false
     },
     {
-      "title": "Seoul SK Knights vs Wonju Dongbu Promy",
+      "title": "Levanga Hokkaido vs Kawasaki Brave Thunders",
       "sport": "Basketball",
-      "league": "KBL",
-      "time": "December 19, 2026 00:00:00",
-      "url": "https://tvevents.org/Basketball.php/Seoul-SK-Knights---Wonju-Dongbu-Promy/3955912/",
+      "league": "Japan B League Premier",
+      "time": "December 20, 2026 00:05:00",
+      "url": "https://tvevents.org/Basketball.php/Levanga-Hokkaido---Kawasaki-Brave-Thunders/3956754/",
       "has_tv": false,
       "has_pred": false
     },
     {
-      "title": "Asan Woori Bank Wibee vs Busan BNK Sum",
-      "sport": "Basketball",
-      "league": "WKBL",
-      "time": "December 19, 2026 00:00:00",
-      "url": "https://tvevents.org/Basketball.php/Asan-Woori-Bank-Wibee---Busan-BNK-Sum/3955914/",
-      "has_tv": false,
-      "has_pred": false
-    },
-    {
-      "title": "Ognjen Milic vs Hiroki Moriya",
-      "sport": "Tennis",
-      "league": "Challenger Men Singles Nonthaburi 4",
-      "time": "December 19, 2026 01:00:00",
-      "url": "https://tvevents.org/Tennis.php/Ognjen-Milic---Hiroki-Moriya/3955715/",
-      "has_tv": false,
-      "has_pred": true
-    },
-    {
-      "title": "Marat Sharipov vs James Kent Trotter",
-      "sport": "Tennis",
-      "league": "Challenger Men Singles Nonthaburi 4",
-      "time": "December 19, 2026 01:45:00",
-      "url": "https://tvevents.org/Tennis.php/Marat-Sharipov---James-Kent-Trotter/3955819/",
-      "has_tv": false,
-      "has_pred": true
-    },
-    {
-      "title": "Oceane Babel vs Emily Victoria Eigelsbach",
+      "title": "Maria Sara Popa vs Oceane Babel",
       "sport": "Tennis",
       "league": "ITF Women Singles W15 Antalya 12",
-      "time": "December 19, 2026 02:30:00",
-      "url": "https://tvevents.org/Tennis.php/Oceane-Babel---Emily-Victoria-Eigelsbach/3956060/",
+      "time": "December 20, 2026 03:00:00",
+      "url": "https://tvevents.org/Tennis.php/Maria-Sara-Popa---Oceane-Babel/3957346/",
       "has_tv": false,
       "has_pred": false
     },
     {
-      "title": "Nikita Belozertsev vs Iannis Miletich",
+      "title": "Filip Cristian Jianu vs Iannis Miletich",
       "sport": "Tennis",
       "league": "ITF Men Singles M15 Antalya 12",
-      "time": "December 19, 2026 02:30:00",
-      "url": "https://tvevents.org/Tennis.php/Nikita-Belozertsev---Iannis-Miletich/3956118/",
+      "time": "December 20, 2026 03:00:00",
+      "url": "https://tvevents.org/Tennis.php/Filip-Cristian-Jianu---Iannis-Miletich/3957512/",
       "has_tv": false,
       "has_pred": false
     },
     {
-      "title": "Kuznetskie Medvedi vs Krylya Sovetov",
+      "title": "Lorenzo Carboni vs Cesar Bouchelaghem",
+      "sport": "Tennis",
+      "league": "ITF Men Singles M25 Monastir 9",
+      "time": "December 20, 2026 04:00:00",
+      "url": "https://tvevents.org/Tennis.php/Lorenzo-Carboni---Cesar-Bouchelaghem/3957217/",
+      "has_tv": false,
+      "has_pred": false
+    },
+    {
+      "title": "Matilde Paoletti vs Gala Ivanovic",
+      "sport": "Tennis",
+      "league": "ITF Women Singles W15 Monastir 36",
+      "time": "December 20, 2026 04:00:00",
+      "url": "https://tvevents.org/Tennis.php/Matilde-Paoletti---Gala-Ivanovic/3957376/",
+      "has_tv": false,
+      "has_pred": false
+    },
+    {
+      "title": "Omskye Yastreby vs Krasnoyarskie Rysi",
       "sport": "Ice Hockey",
       "league": "MHL",
-      "time": "December 19, 2026 01:00:00",
-      "url": "https://tvevents.org/Hockey.php/Kuznetskie-Medvedi---Krylya-Sovetov/3953519/",
+      "time": "December 20, 2026 02:00:00",
+      "url": "https://tvevents.org/Hockey.php/Omskye-Yastreby---Krasnoyarskie-Rysi/3953617/",
+      "has_tv": false,
+      "has_pred": true
+    },
+    {
+      "title": "Sverdlovsk Region vs Agidel Ufa",
+      "sport": "Ice Hockey",
+      "league": "Russian WHL",
+      "time": "December 20, 2026 03:00:00",
+      "url": "https://tvevents.org/Hockey.php/Sverdlovsk-Region---Agidel-Ufa/3955698/",
       "has_tv": false,
       "has_pred": false
     },
     {
-      "title": "Omskie Krylia vs Metallurg Novokuznetsk",
+      "title": "Belye Medveditsy Chelyabinsk vs Khimik Voskresensk",
       "sport": "Ice Hockey",
-      "league": "VHL",
-      "time": "December 19, 2026 02:00:00",
-      "url": "https://tvevents.org/Hockey.php/Omskie-Krylia---Metallurg-Novokuznetsk/3953937/",
-      "has_tv": false,
-      "has_pred": false
-    },
-    {
-      "title": "Gornyak-UGMK vs Zvezda Moscow",
-      "sport": "Ice Hockey",
-      "league": "VHL",
-      "time": "December 19, 2026 03:00:00",
-      "url": "https://tvevents.org/Hockey.php/Gornyak-UGMK---Zvezda-Moscow/3954524/",
+      "league": "Russian WHL",
+      "time": "December 20, 2026 04:00:00",
+      "url": "https://tvevents.org/Hockey.php/Belye-Medveditsy-Chelyabinsk---Khimik-Voskresensk/3955799/",
       "has_tv": false,
       "has_pred": false
     }
