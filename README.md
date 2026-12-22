@@ -37,23 +37,27 @@ Try the interactive widget directly in your browser:
 ## 📅 Today's Featured Match Center (Live Broadcast Directory)
 
 <!-- DAILY_MATCHES_START -->
-*Daily schedule snapshot curated from the [TVEvents.org](https://tvevents.org) broadcast engine. Last updated: 2026-12-21 12:30 UTC.*
+*Daily schedule snapshot curated from the [TVEvents.org](https://tvevents.org) broadcast engine. Last updated: 2026-12-22 12:20 UTC.*
 
 | Sport | Match | Competition | Kick-off | Live TV Broadcast & Channels |
 | :--- | :--- | :--- | :---: | :--- |
-| **Soccer** | Macarthur FC vs Central Coast Mariners | Australian A-League | December 21, 2026 03:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Macarthur-FC---Central-Coast-Mariners/3951574/) |
-| **Soccer** | Isenmulang Kalteng vs PSM Makassar | Indonesian Super League | December 21, 2026 03:30:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Isenmulang-Kalteng---PSM-Makassar/3953764/) |
-| **Soccer** | Chinland vs Shan United | Myanmar M League | December 21, 2026 04:30:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Chinland---Shan-United/3957297/) |
-| **Soccer** | Bengaluru United vs Chanmari | Indian I-League | December 21, 2026 05:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Bengaluru-United---Chanmari/3956151/) |
-| **Soccer** | Lazio U20 vs Verona U20 | Italian Primavera 1 | December 21, 2026 05:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Lazio-U20---Verona-U20/3958009/) |
-| **Soccer** | Ulinzi Stars vs APS Bomet | Kenyan Premier League | December 21, 2026 05:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Ulinzi-Stars---APS-Bomet/3958073/) |
-| **Basketball** | Southside Flyers vs Geelong Venom | Australian WNBL | December 21, 2026 03:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Basketball.php/Southside-Flyers---Geelong-Venom/3957085/) |
-| **Basketball** | Tasmania JackJumpers vs Adelaide 36ers | Australian NBL | December 21, 2026 03:30:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Basketball.php/Tasmania-JackJumpers---Adelaide-36ers/3957555/) |
-| **Basketball** | Jeonju KCC Egis vs Changwon LG Sakers | KBL | December 21, 2026 05:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Basketball.php/Jeonju-KCC-Egis---Changwon-LG-Sakers/3958006/) |
-| **Basketball** | Bucheon KEB Hana Bank vs Incheon Shinhan Bank S-Birds | WKBL | December 21, 2026 05:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Basketball.php/Bucheon-KEB-Hana-Bank---Incheon-Shinhan-Bank-S-Birds/3958007/) |
-| **Ice Hockey** | Beibarys Atyrau vs Ertis Pavlodar | Kazakh Ice Hockey Championship | December 21, 2026 03:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Hockey.php/Beibarys-Atyrau---Ertis-Pavlodar/3958546/) |
-| **Ice Hockey** | Belye Medveditsy Chelyabinsk vs Khimik Voskresensk | Russian WHL | December 21, 2026 04:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Hockey.php/Belye-Medveditsy-Chelyabinsk---Khimik-Voskresensk/3958029/) |
-| **Ice Hockey** | Sibir Novosibirsk vs Admiral Vladivostok | KHL | December 21, 2026 07:30:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Hockey.php/Sibir-Novosibirsk---Admiral-Vladivostok/3955603/) |
+| **Soccer** | Dewa United vs Bali United Pusam | Indonesian Super League | December 22, 2026 03:30:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Dewa-United---Bali-United-Pusam/3954635/) |
+| **Soccer** | Java United vs PSS Sleman | Indonesian Super League | December 22, 2026 03:30:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Java-United---PSS-Sleman/3955679/) |
+| **Soccer** | PSIM Yogyakarta vs Garudayaksa | Indonesian Super League | December 22, 2026 03:30:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/PSIM-Yogyakarta---Garudayaksa/3956010/) |
+| **Soccer** | Abahani Limited vs Rahmatganj | Bangladesh Federation Cup | December 22, 2026 03:30:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Abahani-Limited---Rahmatganj/3958826/) |
+| **Soccer** | Brothers Union vs Fortis | Bangladesh Federation Cup | December 22, 2026 03:30:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Brothers-Union---Fortis/3958827/) |
+| **Soccer** | Hoang Anh Gia Lai vs Hồng Lĩnh Hà Tĩnh | Vietnamese V League 1 | December 22, 2026 05:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Hoang-Anh-Gia-Lai---HE1BB93ng-LC4A9nh-HC3A0-TC4A9nh/3954639/) |
+| **Basketball** | New Zealand Breakers vs Brisbane Bullets | Australian NBL | December 22, 2026 01:30:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Basketball.php/New-Zealand-Breakers---Brisbane-Bullets/3957585/) |
+| **Basketball** | Adelaide Lightning vs Bendigo Spirit | Australian WNBL | December 22, 2026 03:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Basketball.php/Adelaide-Lightning---Bendigo-Spirit/3957618/) |
+| **Basketball** | Seoul Samsung Thunders vs Ulsan Mobis Phoebus | KBL | December 22, 2026 05:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Basketball.php/Seoul-Samsung-Thunders---Ulsan-Mobis-Phoebus/3958716/) |
+| **Basketball** | Sichuan Jin Qiang vs Wuhan Shengfan | WCBA | December 22, 2026 06:30:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Basketball.php/Sichuan-Jin-Qiang---Wuhan-Shengfan/3958667/) |
+| **Tennis** | Sonal Patil vs Dalila Jakupovic | ITF Women Singles W35 Pune 2026 | December 22, 2026 00:35:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Tennis.php/Sonal-Patil---Dalila-Jakupovic/3958743/) |
+| **Tennis** | Yuka Matsumoto vs Aishwarya Jadhav | ITF Women Singles W35 Pune 2026 | December 22, 2026 00:35:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Tennis.php/Yuka-Matsumoto---Aishwarya-Jadhav/3958744/) |
+| **Tennis** | Ella Seidel vs Polina Kuharenko | ITF Women Singles W35 Pune 2026 | December 22, 2026 01:35:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Tennis.php/Ella-Seidel---Polina-Kuharenko/3958742/) |
+| **Tennis** | Adelina Lachinova vs Pavla Sviglerova | ITF Women Singles W15 Antalya 13 | December 22, 2026 03:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Tennis.php/Adelina-Lachinova---Pavla-Sviglerova/3958856/) |
+| **Ice Hockey** | Tayfun vs Amurskie Tigry | MHL | December 22, 2026 04:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Hockey.php/Tayfun---Amurskie-Tigry/3957101/) |
+| **Ice Hockey** | Omskye Yastreby vs Molot Perm | MHL | December 22, 2026 07:30:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Hockey.php/Omskye-Yastreby---Molot-Perm/3957949/) |
+| **Ice Hockey** | Snezhnye Barsy vs Reaktor | MHL | December 22, 2026 08:30:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Hockey.php/Snezhnye-Barsy---Reaktor/3957950/) |
 
 <!-- DAILY_MATCHES_END -->
 

@@ -1,125 +1,161 @@
 {
   "provider": "TVEvents.org",
   "provider_url": "https://tvevents.org",
-  "updated_at": "2026-12-21 12:30:03 UTC",
-  "total_fixtures": 13,
+  "updated_at": "2026-12-22 12:20:29 UTC",
+  "total_fixtures": 17,
   "fixtures": [
     {
-      "title": "Macarthur FC vs Central Coast Mariners",
-      "sport": "Soccer",
-      "league": "Australian A-League",
-      "time": "December 21, 2026 03:00:00",
-      "url": "https://tvevents.org/Soccer.php/Macarthur-FC---Central-Coast-Mariners/3951574/",
-      "has_tv": true,
-      "has_pred": true
-    },
-    {
-      "title": "Isenmulang Kalteng vs PSM Makassar",
+      "title": "Dewa United vs Bali United Pusam",
       "sport": "Soccer",
       "league": "Indonesian Super League",
-      "time": "December 21, 2026 03:30:00",
-      "url": "https://tvevents.org/Soccer.php/Isenmulang-Kalteng---PSM-Makassar/3953764/",
+      "time": "December 22, 2026 03:30:00",
+      "url": "https://tvevents.org/Soccer.php/Dewa-United---Bali-United-Pusam/3954635/",
       "has_tv": true,
       "has_pred": true
     },
     {
-      "title": "Chinland vs Shan United",
+      "title": "Java United vs PSS Sleman",
       "sport": "Soccer",
-      "league": "Myanmar M League",
-      "time": "December 21, 2026 04:30:00",
-      "url": "https://tvevents.org/Soccer.php/Chinland---Shan-United/3957297/",
-      "has_tv": true,
-      "has_pred": false
-    },
-    {
-      "title": "Bengaluru United vs Chanmari",
-      "sport": "Soccer",
-      "league": "Indian I-League",
-      "time": "December 21, 2026 05:00:00",
-      "url": "https://tvevents.org/Soccer.php/Bengaluru-United---Chanmari/3956151/",
+      "league": "Indonesian Super League",
+      "time": "December 22, 2026 03:30:00",
+      "url": "https://tvevents.org/Soccer.php/Java-United---PSS-Sleman/3955679/",
       "has_tv": true,
       "has_pred": true
     },
     {
-      "title": "Lazio U20 vs Verona U20",
+      "title": "PSIM Yogyakarta vs Garudayaksa",
       "sport": "Soccer",
-      "league": "Italian Primavera 1",
-      "time": "December 21, 2026 05:00:00",
-      "url": "https://tvevents.org/Soccer.php/Lazio-U20---Verona-U20/3958009/",
-      "has_tv": false,
-      "has_pred": false
-    },
-    {
-      "title": "Ulinzi Stars vs APS Bomet",
-      "sport": "Soccer",
-      "league": "Kenyan Premier League",
-      "time": "December 21, 2026 05:00:00",
-      "url": "https://tvevents.org/Soccer.php/Ulinzi-Stars---APS-Bomet/3958073/",
-      "has_tv": false,
+      "league": "Indonesian Super League",
+      "time": "December 22, 2026 03:30:00",
+      "url": "https://tvevents.org/Soccer.php/PSIM-Yogyakarta---Garudayaksa/3956010/",
+      "has_tv": true,
       "has_pred": true
     },
     {
-      "title": "Southside Flyers vs Geelong Venom",
-      "sport": "Basketball",
-      "league": "Australian WNBL",
-      "time": "December 21, 2026 03:00:00",
-      "url": "https://tvevents.org/Basketball.php/Southside-Flyers---Geelong-Venom/3957085/",
-      "has_tv": false,
+      "title": "Abahani Limited vs Rahmatganj",
+      "sport": "Soccer",
+      "league": "Bangladesh Federation Cup",
+      "time": "December 22, 2026 03:30:00",
+      "url": "https://tvevents.org/Soccer.php/Abahani-Limited---Rahmatganj/3958826/",
+      "has_tv": true,
       "has_pred": false
     },
     {
-      "title": "Tasmania JackJumpers vs Adelaide 36ers",
+      "title": "Brothers Union vs Fortis",
+      "sport": "Soccer",
+      "league": "Bangladesh Federation Cup",
+      "time": "December 22, 2026 03:30:00",
+      "url": "https://tvevents.org/Soccer.php/Brothers-Union---Fortis/3958827/",
+      "has_tv": true,
+      "has_pred": false
+    },
+    {
+      "title": "Hoang Anh Gia Lai vs Hồng Lĩnh Hà Tĩnh",
+      "sport": "Soccer",
+      "league": "Vietnamese V League 1",
+      "time": "December 22, 2026 05:00:00",
+      "url": "https://tvevents.org/Soccer.php/Hoang-Anh-Gia-Lai---HE1BB93ng-LC4A9nh-HC3A0-TC4A9nh/3954639/",
+      "has_tv": true,
+      "has_pred": true
+    },
+    {
+      "title": "New Zealand Breakers vs Brisbane Bullets",
       "sport": "Basketball",
       "league": "Australian NBL",
-      "time": "December 21, 2026 03:30:00",
-      "url": "https://tvevents.org/Basketball.php/Tasmania-JackJumpers---Adelaide-36ers/3957555/",
+      "time": "December 22, 2026 01:30:00",
+      "url": "https://tvevents.org/Basketball.php/New-Zealand-Breakers---Brisbane-Bullets/3957585/",
       "has_tv": true,
       "has_pred": true
     },
     {
-      "title": "Jeonju KCC Egis vs Changwon LG Sakers",
+      "title": "Adelaide Lightning vs Bendigo Spirit",
+      "sport": "Basketball",
+      "league": "Australian WNBL",
+      "time": "December 22, 2026 03:00:00",
+      "url": "https://tvevents.org/Basketball.php/Adelaide-Lightning---Bendigo-Spirit/3957618/",
+      "has_tv": true,
+      "has_pred": false
+    },
+    {
+      "title": "Seoul Samsung Thunders vs Ulsan Mobis Phoebus",
       "sport": "Basketball",
       "league": "KBL",
-      "time": "December 21, 2026 05:00:00",
-      "url": "https://tvevents.org/Basketball.php/Jeonju-KCC-Egis---Changwon-LG-Sakers/3958006/",
+      "time": "December 22, 2026 05:00:00",
+      "url": "https://tvevents.org/Basketball.php/Seoul-Samsung-Thunders---Ulsan-Mobis-Phoebus/3958716/",
       "has_tv": false,
       "has_pred": true
     },
     {
-      "title": "Bucheon KEB Hana Bank vs Incheon Shinhan Bank S-Birds",
+      "title": "Sichuan Jin Qiang vs Wuhan Shengfan",
       "sport": "Basketball",
-      "league": "WKBL",
-      "time": "December 21, 2026 05:00:00",
-      "url": "https://tvevents.org/Basketball.php/Bucheon-KEB-Hana-Bank---Incheon-Shinhan-Bank-S-Birds/3958007/",
+      "league": "WCBA",
+      "time": "December 22, 2026 06:30:00",
+      "url": "https://tvevents.org/Basketball.php/Sichuan-Jin-Qiang---Wuhan-Shengfan/3958667/",
       "has_tv": false,
       "has_pred": false
     },
     {
-      "title": "Beibarys Atyrau vs Ertis Pavlodar",
-      "sport": "Ice Hockey",
-      "league": "Kazakh Ice Hockey Championship",
-      "time": "December 21, 2026 03:00:00",
-      "url": "https://tvevents.org/Hockey.php/Beibarys-Atyrau---Ertis-Pavlodar/3958546/",
+      "title": "Sonal Patil vs Dalila Jakupovic",
+      "sport": "Tennis",
+      "league": "ITF Women Singles W35 Pune 2026",
+      "time": "December 22, 2026 00:35:00",
+      "url": "https://tvevents.org/Tennis.php/Sonal-Patil---Dalila-Jakupovic/3958743/",
       "has_tv": false,
       "has_pred": false
     },
     {
-      "title": "Belye Medveditsy Chelyabinsk vs Khimik Voskresensk",
-      "sport": "Ice Hockey",
-      "league": "Russian WHL",
-      "time": "December 21, 2026 04:00:00",
-      "url": "https://tvevents.org/Hockey.php/Belye-Medveditsy-Chelyabinsk---Khimik-Voskresensk/3958029/",
+      "title": "Yuka Matsumoto vs Aishwarya Jadhav",
+      "sport": "Tennis",
+      "league": "ITF Women Singles W35 Pune 2026",
+      "time": "December 22, 2026 00:35:00",
+      "url": "https://tvevents.org/Tennis.php/Yuka-Matsumoto---Aishwarya-Jadhav/3958744/",
       "has_tv": false,
       "has_pred": false
     },
     {
-      "title": "Sibir Novosibirsk vs Admiral Vladivostok",
+      "title": "Ella Seidel vs Polina Kuharenko",
+      "sport": "Tennis",
+      "league": "ITF Women Singles W35 Pune 2026",
+      "time": "December 22, 2026 01:35:00",
+      "url": "https://tvevents.org/Tennis.php/Ella-Seidel---Polina-Kuharenko/3958742/",
+      "has_tv": false,
+      "has_pred": false
+    },
+    {
+      "title": "Adelina Lachinova vs Pavla Sviglerova",
+      "sport": "Tennis",
+      "league": "ITF Women Singles W15 Antalya 13",
+      "time": "December 22, 2026 03:00:00",
+      "url": "https://tvevents.org/Tennis.php/Adelina-Lachinova---Pavla-Sviglerova/3958856/",
+      "has_tv": false,
+      "has_pred": false
+    },
+    {
+      "title": "Tayfun vs Amurskie Tigry",
       "sport": "Ice Hockey",
-      "league": "KHL",
-      "time": "December 21, 2026 07:30:00",
-      "url": "https://tvevents.org/Hockey.php/Sibir-Novosibirsk---Admiral-Vladivostok/3955603/",
-      "has_tv": true,
+      "league": "MHL",
+      "time": "December 22, 2026 04:00:00",
+      "url": "https://tvevents.org/Hockey.php/Tayfun---Amurskie-Tigry/3957101/",
+      "has_tv": false,
       "has_pred": true
+    },
+    {
+      "title": "Omskye Yastreby vs Molot Perm",
+      "sport": "Ice Hockey",
+      "league": "MHL",
+      "time": "December 22, 2026 07:30:00",
+      "url": "https://tvevents.org/Hockey.php/Omskye-Yastreby---Molot-Perm/3957949/",
+      "has_tv": false,
+      "has_pred": false
+    },
+    {
+      "title": "Snezhnye Barsy vs Reaktor",
+      "sport": "Ice Hockey",
+      "league": "MHL",
+      "time": "December 22, 2026 08:30:00",
+      "url": "https://tvevents.org/Hockey.php/Snezhnye-Barsy---Reaktor/3957950/",
+      "has_tv": false,
+      "has_pred": false
     }
   ]
 }
