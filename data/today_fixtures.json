@@ -1,159 +1,159 @@
 {
   "provider": "TVEvents.org",
   "provider_url": "https://tvevents.org",
-  "updated_at": "2026-12-23 11:56:34 UTC",
+  "updated_at": "2026-12-24 12:01:46 UTC",
   "total_fixtures": 17,
   "fixtures": [
     {
-      "title": "Madura United vs Persita Tangerang",
+      "title": "Borneo Samarinda vs Arema",
       "sport": "Soccer",
       "league": "Indonesian Super League",
-      "time": "December 23, 2026 03:30:00",
-      "url": "https://tvevents.org/Soccer.php/Madura-United---Persita-Tangerang/3955815/",
+      "time": "December 24, 2026 03:30:00",
+      "url": "https://tvevents.org/Soccer.php/Borneo-Samarinda---Arema/3957176/",
       "has_tv": true,
       "has_pred": true
     },
     {
-      "title": "Sultanbeyli Gücü vs Fenerbahçe",
+      "title": "Karvan vs Səbail",
       "sport": "Soccer",
-      "league": "Turkish Super Lig Women",
-      "time": "December 23, 2026 04:00:00",
-      "url": "https://tvevents.org/Soccer.php/Sultanbeyli-GC3BCcC3BC---FenerbahC3A7e/3959438/",
+      "league": "Azerbaijan First Division",
+      "time": "December 24, 2026 05:00:00",
+      "url": "https://tvevents.org/Soccer.php/Karvan---SC999bail/3959340/",
+      "has_tv": false,
+      "has_pred": true
+    },
+    {
+      "title": "Baku Sporting vs Gəncəbasar",
+      "sport": "Soccer",
+      "league": "Azerbaijan First Division",
+      "time": "December 24, 2026 05:00:00",
+      "url": "https://tvevents.org/Soccer.php/Baku-Sporting---GC999ncC999basar/3959341/",
       "has_tv": false,
       "has_pred": false
     },
     {
-      "title": "Machida Zelvia vs Kashiwa Reysol",
+      "title": "Gaziantep vs Balikesirspor",
       "sport": "Soccer",
-      "league": "Japan Emperors Cup",
-      "time": "December 23, 2026 04:30:00",
-      "url": "https://tvevents.org/Soccer.php/Machida-Zelvia---Kashiwa-Reysol/3959251/",
-      "has_tv": false,
-      "has_pred": false
-    },
-    {
-      "title": "Sanfrecce Hiroshima vs Gamba Osaka",
-      "sport": "Soccer",
-      "league": "Japan Emperors Cup",
-      "time": "December 23, 2026 04:30:00",
-      "url": "https://tvevents.org/Soccer.php/Sanfrecce-Hiroshima---Gamba-Osaka/3959252/",
-      "has_tv": false,
+      "league": "Turkish Cup",
+      "time": "December 24, 2026 05:00:00",
+      "url": "https://tvevents.org/Soccer.php/Gaziantep---Balikesirspor/3959753/",
+      "has_tv": true,
       "has_pred": true
     },
     {
-      "title": "Yokohama FC vs Yokohama F. Marinos",
+      "title": "Pattani vs Chonburi",
       "sport": "Soccer",
-      "league": "Japan Emperors Cup",
-      "time": "December 23, 2026 05:00:00",
-      "url": "https://tvevents.org/Soccer.php/Yokohama-FC---Yokohama-F-Marinos/3959253/",
-      "has_tv": false,
-      "has_pred": true
-    },
-    {
-      "title": "Shimizu S-Pulse vs Kashima Antlers",
-      "sport": "Soccer",
-      "league": "Japan Emperors Cup",
-      "time": "December 23, 2026 05:00:00",
-      "url": "https://tvevents.org/Soccer.php/Shimizu-S-Pulse---Kashima-Antlers/3959254/",
-      "has_tv": false,
-      "has_pred": true
-    },
-    {
-      "title": "Townsville Fire vs Tasmania Jewels",
-      "sport": "Basketball",
-      "league": "Australian WNBL",
-      "time": "December 23, 2026 03:00:00",
-      "url": "https://tvevents.org/Basketball.php/Townsville-Fire---Tasmania-Jewels/3957625/",
+      "league": "Thai League 1",
+      "time": "December 24, 2026 06:00:00",
+      "url": "https://tvevents.org/Soccer.php/Pattani---Chonburi/3958766/",
       "has_tv": true,
       "has_pred": false
     },
     {
-      "title": "Melbourne United vs Cairns Taipans",
+      "title": "Zob Ahan vs Kheybar Khorramabad",
+      "sport": "Soccer",
+      "league": "Iran Pro League",
+      "time": "December 24, 2026 06:30:00",
+      "url": "https://tvevents.org/Soccer.php/Zob-Ahan---Kheybar-Khorramabad/3958138/",
+      "has_tv": true,
+      "has_pred": true
+    },
+    {
+      "title": "Adelaide 36ers vs Perth Wildcats",
       "sport": "Basketball",
       "league": "Australian NBL",
-      "time": "December 23, 2026 04:00:00",
-      "url": "https://tvevents.org/Basketball.php/Melbourne-United---Cairns-Taipans/3958370/",
+      "time": "December 24, 2026 03:00:00",
+      "url": "https://tvevents.org/Basketball.php/Adelaide-36ers---Perth-Wildcats/3958388/",
       "has_tv": true,
       "has_pred": false
     },
     {
-      "title": "Goyang Sono Skygunners vs Daegu KOGAS",
+      "title": "Jeonju KCC Egis vs Wonju Dongbu Promy",
       "sport": "Basketball",
       "league": "KBL",
-      "time": "December 23, 2026 05:00:00",
-      "url": "https://tvevents.org/Basketball.php/Goyang-Sono-Skygunners---Daegu-KOGAS/3959350/",
+      "time": "December 24, 2026 05:00:00",
+      "url": "https://tvevents.org/Basketball.php/Jeonju-KCC-Egis---Wonju-Dongbu-Promy/3959916/",
       "has_tv": false,
       "has_pred": false
     },
     {
-      "title": "Cheongju KB Stars vs Busan BNK Sum",
+      "title": "Suwon KT Sonicboom vs Anyang",
       "sport": "Basketball",
-      "league": "WKBL",
-      "time": "December 23, 2026 05:00:00",
-      "url": "https://tvevents.org/Basketball.php/Cheongju-KB-Stars---Busan-BNK-Sum/3959351/",
-      "has_tv": false,
-      "has_pred": false
-    },
-    {
-      "title": "Nathan Anthony Barki vs Robert Strombachs",
-      "sport": "Tennis",
-      "league": "ITF Men Singles M15 Bali 5",
-      "time": "December 23, 2026 00:00:00",
-      "url": "https://tvevents.org/Tennis.php/Nathan-Anthony-Barki---Robert-Strombachs/3959283/",
-      "has_tv": false,
-      "has_pred": false
-    },
-    {
-      "title": "Parthsarthi Arun Mundhe vs Elina Nepliy",
-      "sport": "Tennis",
-      "league": "ITF Women Singles W35 Pune",
-      "time": "December 23, 2026 00:20:00",
-      "url": "https://tvevents.org/Tennis.php/Parthsarthi-Arun-Mundhe---Elina-Nepliy/3958771/",
-      "has_tv": false,
-      "has_pred": false
-    },
-    {
-      "title": "Alyssa Reguer vs Zuzanna Bednarz",
-      "sport": "Tennis",
-      "league": "ITF Women Singles W35 Pune",
-      "time": "December 23, 2026 00:35:00",
-      "url": "https://tvevents.org/Tennis.php/Alyssa-Reguer---Zuzanna-Bednarz/3958774/",
+      "league": "KBL",
+      "time": "December 24, 2026 05:00:00",
+      "url": "https://tvevents.org/Basketball.php/Suwon-KT-Sonicboom---Anyang/3959917/",
       "has_tv": false,
       "has_pred": true
     },
     {
-      "title": "Arina Arifullina vs Zuzanna Pawlikowska",
-      "sport": "Tennis",
-      "league": "ITF Women Singles W35 Pune",
-      "time": "December 23, 2026 00:35:00",
-      "url": "https://tvevents.org/Tennis.php/Arina-Arifullina---Zuzanna-Pawlikowska/3958777/",
-      "has_tv": false,
-      "has_pred": true
-    },
-    {
-      "title": "Magnitka Magnitogorsk vs Zvezda Moscow",
-      "sport": "Ice Hockey",
-      "league": "VHL",
-      "time": "December 23, 2026 03:00:00",
-      "url": "https://tvevents.org/Hockey.php/Magnitka-Magnitogorsk---Zvezda-Moscow/3958615/",
+      "title": "Shahrdari Gorgan vs Kalleh Mazandaran",
+      "sport": "Basketball",
+      "league": "Iran Super League Basketball",
+      "time": "December 24, 2026 05:30:00",
+      "url": "https://tvevents.org/Basketball.php/Shahrdari-Gorgan---Kalleh-Mazandaran/3959105/",
       "has_tv": false,
       "has_pred": false
     },
     {
-      "title": "Kuznetskie Medvedi vs Sputnik Almetyevsk",
-      "sport": "Ice Hockey",
-      "league": "MHL",
-      "time": "December 23, 2026 06:30:00",
-      "url": "https://tvevents.org/Hockey.php/Kuznetskie-Medvedi---Sputnik-Almetyevsk/3958069/",
+      "title": "Yuka Matsumoto vs Arina Arifullina",
+      "sport": "Tennis",
+      "league": "ITF Women Singles W35 Pune",
+      "time": "December 24, 2026 00:50:00",
+      "url": "https://tvevents.org/Tennis.php/Yuka-Matsumoto---Arina-Arifullina/3959890/",
+      "has_tv": false,
+      "has_pred": false
+    },
+    {
+      "title": "Vaidehi Chaudhari vs Zuzanna Bednarz",
+      "sport": "Tennis",
+      "league": "ITF Women Singles W35 Pune",
+      "time": "December 24, 2026 00:50:00",
+      "url": "https://tvevents.org/Tennis.php/Vaidehi-Chaudhari---Zuzanna-Bednarz/3959909/",
+      "has_tv": false,
+      "has_pred": false
+    },
+    {
+      "title": "Franziska Sziedat vs Tzeng Mu-Jie",
+      "sport": "Tennis",
+      "league": "ITF Women Singles W35 Pune",
+      "time": "December 24, 2026 01:50:00",
+      "url": "https://tvevents.org/Tennis.php/Franziska-Sziedat---Tzeng-Mu-Jie/3959891/",
+      "has_tv": false,
+      "has_pred": false
+    },
+    {
+      "title": "Reina Goto vs Elina Nepliy",
+      "sport": "Tennis",
+      "league": "ITF Women Singles W35 Pune",
+      "time": "December 24, 2026 02:00:00",
+      "url": "https://tvevents.org/Tennis.php/Reina-Goto---Elina-Nepliy/3959847/",
       "has_tv": false,
       "has_pred": true
     },
     {
-      "title": "Biryusa Krasnoyarsk vs Agidel Ufa",
+      "title": "Sverdlovsk Region vs Khimik Voskresensk",
       "sport": "Ice Hockey",
       "league": "Russian WHL",
-      "time": "December 23, 2026 07:00:00",
-      "url": "https://tvevents.org/Hockey.php/Biryusa-Krasnoyarsk---Agidel-Ufa/3959279/",
+      "time": "December 24, 2026 03:00:00",
+      "url": "https://tvevents.org/Hockey.php/Sverdlovsk-Region---Khimik-Voskresensk/3959901/",
+      "has_tv": false,
+      "has_pred": false
+    },
+    {
+      "title": "Dynamo-Neva vs Sakhalin",
+      "sport": "Ice Hockey",
+      "league": "Russian WHL",
+      "time": "December 24, 2026 05:00:00",
+      "url": "https://tvevents.org/Hockey.php/Dynamo-Neva---Sakhalin/3959280/",
+      "has_tv": false,
+      "has_pred": false
+    },
+    {
+      "title": "Sibirskie Snaypery vs Molot Perm",
+      "sport": "Ice Hockey",
+      "league": "MHL",
+      "time": "December 24, 2026 06:30:00",
+      "url": "https://tvevents.org/Hockey.php/Sibirskie-Snaypery---Molot-Perm/3959298/",
       "has_tv": false,
       "has_pred": false
     }
