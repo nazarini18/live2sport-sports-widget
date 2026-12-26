@@ -1,161 +1,161 @@
 {
   "provider": "TVEvents.org",
   "provider_url": "https://tvevents.org",
-  "updated_at": "2026-12-25 11:53:01 UTC",
+  "updated_at": "2026-12-26 11:23:09 UTC",
   "total_fixtures": 17,
   "fixtures": [
     {
-      "title": "Wofoo Tai Po vs Eastern AA",
+      "title": "Lee Man vs Kowloon City",
       "sport": "Soccer",
       "league": "Hong Kong Senior Shield",
-      "time": "December 25, 2026 02:00:00",
-      "url": "https://tvevents.org/Soccer.php/Wofoo-Tai-Po---Eastern-AA/3960296/",
+      "time": "December 26, 2026 02:00:00",
+      "url": "https://tvevents.org/Soccer.php/Lee-Man---Kowloon-City/3960302/",
       "has_tv": false,
       "has_pred": true
     },
     {
-      "title": "PWD SC vs Bashundhara Kings",
+      "title": "Taichung Sakura vs Taipei Bravo",
       "sport": "Soccer",
-      "league": "Bangladesh BFL",
-      "time": "December 25, 2026 03:30:00",
-      "url": "https://tvevents.org/Soccer.php/PWD-SC---Bashundhara-Kings/3959559/",
-      "has_tv": true,
-      "has_pred": true
-    },
-    {
-      "title": "Mohammedan vs Chattogram City",
-      "sport": "Soccer",
-      "league": "Bangladesh BFL",
-      "time": "December 25, 2026 03:30:00",
-      "url": "https://tvevents.org/Soccer.php/Mohammedan---Chattogram-City/3959561/",
-      "has_tv": true,
-      "has_pred": true
-    },
-    {
-      "title": "Dhaka Wanderers vs Bangladesh Police",
-      "sport": "Soccer",
-      "league": "Bangladesh BFL",
-      "time": "December 25, 2026 03:45:00",
-      "url": "https://tvevents.org/Soccer.php/Dhaka-Wanderers---Bangladesh-Police/3959560/",
-      "has_tv": true,
-      "has_pred": true
-    },
-    {
-      "title": "Ayeyawady United vs Shan United",
-      "sport": "Soccer",
-      "league": "Myanmar M League",
-      "time": "December 25, 2026 04:00:00",
-      "url": "https://tvevents.org/Soccer.php/Ayeyawady-United---Shan-United/3876864/",
-      "has_tv": true,
-      "has_pred": true
-    },
-    {
-      "title": "Maccabi Kiryat Ata Bialik vs Beitar Nahariya",
-      "sport": "Soccer",
-      "league": "Israeli Liga Alef North",
-      "time": "December 25, 2026 04:30:00",
-      "url": "https://tvevents.org/Soccer.php/Maccabi-Kiryat-Ata-Bialik---Beitar-Nahariya/3959563/",
-      "has_tv": false,
-      "has_pred": true
-    },
-    {
-      "title": "Goyang Sono Skygunners vs Ulsan Mobis Phoebus",
-      "sport": "Basketball",
-      "league": "KBL",
-      "time": "December 25, 2026 00:00:00",
-      "url": "https://tvevents.org/Basketball.php/Goyang-Sono-Skygunners---Ulsan-Mobis-Phoebus/3960381/",
-      "has_tv": false,
-      "has_pred": true
-    },
-    {
-      "title": "Changwon LG Sakers vs Daegu KOGAS",
-      "sport": "Basketball",
-      "league": "KBL",
-      "time": "December 25, 2026 00:00:00",
-      "url": "https://tvevents.org/Basketball.php/Changwon-LG-Sakers---Daegu-KOGAS/3960382/",
+      "league": "Taiwan Football League Women",
+      "time": "December 26, 2026 02:00:00",
+      "url": "https://tvevents.org/Soccer.php/Taichung-Sakura---Taipei-Bravo/3960305/",
       "has_tv": false,
       "has_pred": false
     },
     {
-      "title": "Yongin Samsung Blueminx vs Incheon Shinhan Bank S-Birds",
+      "title": "Hualien vs Kaohsiung Yangxin",
+      "sport": "Soccer",
+      "league": "Taiwan Football League Women",
+      "time": "December 26, 2026 02:00:00",
+      "url": "https://tvevents.org/Soccer.php/Hualien---Kaohsiung-Yangxin/3960306/",
+      "has_tv": false,
+      "has_pred": false
+    },
+    {
+      "title": "New Taipei Hang Yuen vs Taichung Blue Whale",
+      "sport": "Soccer",
+      "league": "Taiwan Football League Women",
+      "time": "December 26, 2026 02:30:00",
+      "url": "https://tvevents.org/Soccer.php/New-Taipei-Hang-Yuen---Taichung-Blue-Whale/3960307/",
+      "has_tv": false,
+      "has_pred": false
+    },
+    {
+      "title": "Bali United Pusam vs Persebaya Surabaya",
+      "sport": "Soccer",
+      "league": "Indonesian Super League",
+      "time": "December 26, 2026 03:30:00",
+      "url": "https://tvevents.org/Soccer.php/Bali-United-Pusam---Persebaya-Surabaya/3958721/",
+      "has_tv": true,
+      "has_pred": true
+    },
+    {
+      "title": "Java United vs Dewa United",
+      "sport": "Soccer",
+      "league": "Indonesian Super League",
+      "time": "December 26, 2026 03:30:00",
+      "url": "https://tvevents.org/Soccer.php/Java-United---Dewa-United/3958722/",
+      "has_tv": true,
+      "has_pred": true
+    },
+    {
+      "title": "JX Eneos Sunflowers vs Fujitsu Red Wave",
+      "sport": "Basketball",
+      "league": "Japan W League Basketball",
+      "time": "December 26, 2026 00:00:00",
+      "url": "https://tvevents.org/Basketball.php/JX-Eneos-Sunflowers---Fujitsu-Red-Wave/3960057/",
+      "has_tv": false,
+      "has_pred": false
+    },
+    {
+      "title": "Cheongju KB Stars vs Bucheon KEB Hana Bank",
       "sport": "Basketball",
       "league": "WKBL",
-      "time": "December 25, 2026 02:00:00",
-      "url": "https://tvevents.org/Basketball.php/Yongin-Samsung-Blueminx---Incheon-Shinhan-Bank-S-Birds/3960384/",
+      "time": "December 26, 2026 00:00:00",
+      "url": "https://tvevents.org/Basketball.php/Cheongju-KB-Stars---Bucheon-KEB-Hana-Bank/3960648/",
       "has_tv": false,
       "has_pred": false
     },
     {
-      "title": "Seoul SK Knights vs Seoul Samsung Thunders",
+      "title": "Wonju Dongbu Promy vs Anyang",
       "sport": "Basketball",
       "league": "KBL",
-      "time": "December 25, 2026 02:30:00",
-      "url": "https://tvevents.org/Basketball.php/Seoul-SK-Knights---Seoul-Samsung-Thunders/3960383/",
+      "time": "December 26, 2026 00:00:00",
+      "url": "https://tvevents.org/Basketball.php/Wonju-Dongbu-Promy---Anyang/3960672/",
       "has_tv": false,
-      "has_pred": true
+      "has_pred": false
     },
     {
-      "title": "Aryna Sabalenka vs Naomi Osaka",
+      "title": "Kumamoto Volters vs Saitama Broncos",
+      "sport": "Basketball",
+      "league": "Japan B League One",
+      "time": "December 26, 2026 00:05:00",
+      "url": "https://tvevents.org/Basketball.php/Kumamoto-Volters---Saitama-Broncos/3960100/",
+      "has_tv": true,
+      "has_pred": false
+    },
+    {
+      "title": "Elena Rybakina vs Aryna Sabalenka",
       "sport": "Tennis",
       "league": "Exhibition Women THE SIX",
-      "time": "December 25, 2026 00:00:00",
-      "url": "https://tvevents.org/Tennis.php/Aryna-Sabalenka---Naomi-Osaka/3958860/",
+      "time": "December 26, 2026 00:00:00",
+      "url": "https://tvevents.org/Tennis.php/Elena-Rybakina---Aryna-Sabalenka/3960666/",
       "has_tv": true,
       "has_pred": true
     },
     {
-      "title": "Franziska Sziedat vs Arina Arifullina",
-      "sport": "Tennis",
-      "league": "ITF Women Singles W35 Pune",
-      "time": "December 25, 2026 00:40:00",
-      "url": "https://tvevents.org/Tennis.php/Franziska-Sziedat---Arina-Arifullina/3960348/",
-      "has_tv": false,
-      "has_pred": true
-    },
-    {
-      "title": "Zuzanna Bednarz vs Victoria Milovanova",
-      "sport": "Tennis",
-      "league": "ITF Women Singles W35 Pune",
-      "time": "December 25, 2026 01:40:00",
-      "url": "https://tvevents.org/Tennis.php/Zuzanna-Bednarz---Victoria-Milovanova/3960347/",
-      "has_tv": false,
-      "has_pred": false
-    },
-    {
-      "title": "Heorhii Shylov vs Daniil Stepanov",
+      "title": "Filip Cristian Jianu vs Dmitry Popko",
       "sport": "Tennis",
       "league": "ITF Men Singles M15 Antalya 13",
-      "time": "December 25, 2026 02:00:00",
-      "url": "https://tvevents.org/Tennis.php/Heorhii-Shylov---Daniil-Stepanov/3960479/",
+      "time": "December 26, 2026 02:00:00",
+      "url": "https://tvevents.org/Tennis.php/Filip-Cristian-Jianu---Dmitry-Popko/3960862/",
       "has_tv": false,
       "has_pred": false
     },
     {
-      "title": "Magnitka Magnitogorsk vs Dinamo St. Petersburg",
-      "sport": "Ice Hockey",
-      "league": "VHL",
-      "time": "December 25, 2026 03:00:00",
-      "url": "https://tvevents.org/Hockey.php/Magnitka-Magnitogorsk---Dinamo-St-Petersburg/3959902/",
-      "has_tv": false,
-      "has_pred": true
-    },
-    {
-      "title": "Sverdlovsk Region vs Khimik Voskresensk",
-      "sport": "Ice Hockey",
-      "league": "Russian WHL",
-      "time": "December 25, 2026 03:00:00",
-      "url": "https://tvevents.org/Hockey.php/Sverdlovsk-Region---Khimik-Voskresensk/3960398/",
+      "title": "Heorhii Shylov vs Mykyta Mashtakov",
+      "sport": "Tennis",
+      "league": "ITF Men Singles M15 Antalya 13",
+      "time": "December 26, 2026 02:00:00",
+      "url": "https://tvevents.org/Tennis.php/Heorhii-Shylov---Mykyta-Mashtakov/3960863/",
       "has_tv": false,
       "has_pred": false
     },
     {
-      "title": "Amur Khabarovsk vs Admiral Vladivostok",
+      "title": "Andreea Prisacariu vs Adelina Lachinova",
+      "sport": "Tennis",
+      "league": "ITF Women Singles W15 Antalya 13",
+      "time": "December 26, 2026 02:00:00",
+      "url": "https://tvevents.org/Tennis.php/Andreea-Prisacariu---Adelina-Lachinova/3960879/",
+      "has_tv": false,
+      "has_pred": false
+    },
+    {
+      "title": "Stars Kobe vs Nikkō Ice Bucks",
       "sport": "Ice Hockey",
-      "league": "KHL",
-      "time": "December 25, 2026 04:00:00",
-      "url": "https://tvevents.org/Hockey.php/Amur-Khabarovsk---Admiral-Vladivostok/3959259/",
-      "has_tv": true,
+      "league": "Asia League Ice Hockey",
+      "time": "December 26, 2026 00:00:00",
+      "url": "https://tvevents.org/Hockey.php/Stars-Kobe---NikkC58D-Ice-Bucks/3959829/",
+      "has_tv": false,
+      "has_pred": false
+    },
+    {
+      "title": "Tohoku Free Blades vs Red Eagles Hokkaido",
+      "sport": "Ice Hockey",
+      "league": "Asia League Ice Hockey",
+      "time": "December 26, 2026 00:00:00",
+      "url": "https://tvevents.org/Hockey.php/Tohoku-Free-Blades---Red-Eagles-Hokkaido/3959830/",
+      "has_tv": false,
       "has_pred": true
+    },
+    {
+      "title": "Sakhalinskie Akuly vs Amurskie Tigry",
+      "sport": "Ice Hockey",
+      "league": "MHL",
+      "time": "December 26, 2026 01:00:00",
+      "url": "https://tvevents.org/Hockey.php/Sakhalinskie-Akuly---Amurskie-Tigry/3959831/",
+      "has_tv": false,
+      "has_pred": false
     }
   ]
 }
