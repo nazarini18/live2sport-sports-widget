@@ -37,27 +37,27 @@ Try the interactive widget directly in your browser:
 ## 📅 Today's Featured Match Center (Live Broadcast Directory)
 
 <!-- DAILY_MATCHES_START -->
-*Daily schedule snapshot curated from the [TVEvents.org](https://tvevents.org) broadcast engine. Last updated: 2026-12-27 11:31 UTC.*
+*Daily schedule snapshot curated from the [TVEvents.org](https://tvevents.org) broadcast engine. Last updated: 2026-12-28 13:49 UTC.*
 
 | Sport | Match | Competition | Kick-off | Live TV Broadcast & Channels |
 | :--- | :--- | :--- | :---: | :--- |
-| **Soccer** | Kitchee U22 vs Southern District U22 | Hong Kong Premier League U22 | December 27, 2026 00:30:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Kitchee-U22---Southern-District-U22/3960474/) |
-| **Soccer** | Adelaide United vs Central Coast Mariners | Australian A-League Women | December 27, 2026 00:50:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Adelaide-United---Central-Coast-Mariners/3958018/) |
-| **Soccer** | Kashima Antlers vs Yokohama FC | Japan Emperors Cup | December 27, 2026 01:05:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Kashima-Antlers---Yokohama-FC/3960430/) |
-| **Soccer** | Melbourne City vs Auckland FC | Australian A-League | December 27, 2026 02:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Melbourne-City---Auckland-FC/3958015/) |
-| **Soccer** | Kowloon City U22 vs Lee Man U22 | Hong Kong Premier League U22 | December 27, 2026 02:30:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Kowloon-City-U22---Lee-Man-U22/3961085/) |
-| **Soccer** | Bhayangkara vs Persik Kediri | Indonesian Super League | December 27, 2026 03:30:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Bhayangkara---Persik-Kediri/3959368/) |
-| **Basketball** | JX Eneos Sunflowers vs Fujitsu Red Wave | Japan W League Basketball | December 27, 2026 00:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Basketball.php/JX-Eneos-Sunflowers---Fujitsu-Red-Wave/3961177/) |
-| **Basketball** | Seoul SK Knights vs Ulsan Mobis Phoebus | KBL | December 27, 2026 00:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Basketball.php/Seoul-SK-Knights---Ulsan-Mobis-Phoebus/3961178/) |
-| **Basketball** | Daegu KOGAS vs Seoul Samsung Thunders | KBL | December 27, 2026 00:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Basketball.php/Daegu-KOGAS---Seoul-Samsung-Thunders/3961179/) |
-| **Basketball** | Tokyo SunRockers vs Ibaraki Robots | Japan B League Premier | December 27, 2026 00:05:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Basketball.php/Tokyo-SunRockers---Ibaraki-Robots/3961139/) |
-| **Tennis** | Aryna Sabalenka vs Mirra Andreeva | Exhibition Women THE SIX | December 27, 2026 00:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Tennis.php/Aryna-Sabalenka---Mirra-Andreeva/3961238/) |
-| **Tennis** | Petr Nesterov vs Roan Jones | ITF Men Singles M15 Monastir 45 | December 27, 2026 04:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Tennis.php/Petr-Nesterov---Roan-Jones/3961431/) |
-| **Tennis** | Amarni Banks vs Gala Ivanovic | ITF Women Singles W15 Monastir 37 | December 27, 2026 04:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Tennis.php/Amarni-Banks---Gala-Ivanovic/3961432/) |
-| **Tennis** | Filip Cristian Jianu vs Mykyta Mashtakov | ITF Men Singles M15 Antalya 13 | December 27, 2026 05:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Tennis.php/Filip-Cristian-Jianu---Mykyta-Mashtakov/3961314/) |
-| **Ice Hockey** | Tohoku Free Blades vs Red Eagles Hokkaido | Asia League Ice Hockey | December 27, 2026 00:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Hockey.php/Tohoku-Free-Blades---Red-Eagles-Hokkaido/3961150/) |
-| **Ice Hockey** | Kuznetskie Medvedi vs Reaktor | MHL | December 27, 2026 01:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Hockey.php/Kuznetskie-Medvedi---Reaktor/3960442/) |
-| **Ice Hockey** | Sakhalinskie Akuly vs Amurskie Tigry | MHL | December 27, 2026 01:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Hockey.php/Sakhalinskie-Akuly---Amurskie-Tigry/3961182/) |
+| **Soccer** | Western Sydney Wanderers vs Canberra United | Australian A-League Women | December 28, 2026 01:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Western-Sydney-Wanderers---Canberra-United/3958662/) |
+| **Soccer** | Sydney vs Macarthur FC | Australian A-League | December 28, 2026 03:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Sydney---Macarthur-FC/3957845/) |
+| **Soccer** | Arema vs Persita Tangerang | Indonesian Super League | December 28, 2026 03:30:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Arema---Persita-Tangerang/3960043/) |
+| **Soccer** | Sha Tin U22 vs Eastern AA U22 | Hong Kong Premier League U22 | December 28, 2026 05:45:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Sha-Tin-U22---Eastern-AA-U22/3961630/) |
+| **Soccer** | Borneo Samarinda vs Madura United | Indonesian Super League | December 28, 2026 07:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Borneo-Samarinda---Madura-United/3960204/) |
+| **Soccer** | Iraq U20 vs Iran U20 | Friendly | December 28, 2026 07:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Iraq-U20---Iran-U20/3961894/) |
+| **Basketball** | Wonju Dongbu Promy vs Suwon KT Sonicboom | KBL | December 28, 2026 05:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Basketball.php/Wonju-Dongbu-Promy---Suwon-KT-Sonicboom/3961817/) |
+| **Basketball** | Bucheon KEB Hana Bank vs Yongin Samsung Blueminx | WKBL | December 28, 2026 05:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Basketball.php/Bucheon-KEB-Hana-Bank---Yongin-Samsung-Blueminx/3961818/) |
+| **Basketball** | Hefei vs Sichuan Jin Qiang | WCBA | December 28, 2026 06:30:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Basketball.php/Hefei---Sichuan-Jin-Qiang/3961838/) |
+| **Basketball** | Liaoning Flying Eagles vs Shanghai Baoshan Dahua | WCBA | December 28, 2026 06:30:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Basketball.php/Liaoning-Flying-Eagles---Shanghai-Baoshan-Dahua/3961839/) |
+| **Tennis** | Filip Cristian Jianu vs Mykyta Mashtakov | ITF Men Singles M15 Antalya 13 | December 28, 2026 03:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Tennis.php/Filip-Cristian-Jianu---Mykyta-Mashtakov/3961314/) |
+| **Tennis** | Andreea Prisacariu vs Sara Victoria Balan | ITF Women Singles W15 Antalya 13 | December 28, 2026 03:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Tennis.php/Andreea-Prisacariu---Sara-Victoria-Balan/3961315/) |
+| **Tennis** | Carlos Alcaraz Garfia vs Lorenzo Musetti | Exhibition Six Kings Slam Men | December 28, 2026 11:30:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Tennis.php/Carlos-Alcaraz-Garfia---Lorenzo-Musetti/3962077/) |
+| **Tennis** | Novak Djokovic vs Alexander Zverev | Exhibition Six Kings Slam Men | December 28, 2026 13:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Tennis.php/Novak-Djokovic---Alexander-Zverev/3962078/) |
+| **Ice Hockey** | Amur Khabarovsk vs Sibir Novosibirsk | KHL | December 28, 2026 04:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Hockey.php/Amur-Khabarovsk---Sibir-Novosibirsk/3960659/) |
+| **Ice Hockey** | Admiral Vladivostok vs Sochi | KHL | December 28, 2026 04:30:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Hockey.php/Admiral-Vladivostok---Sochi/3960660/) |
+| **Ice Hockey** | Kuznetskie Medvedi vs Reaktor | MHL | December 28, 2026 06:30:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Hockey.php/Kuznetskie-Medvedi---Reaktor/3961156/) |
 
 <!-- DAILY_MATCHES_END -->
 
