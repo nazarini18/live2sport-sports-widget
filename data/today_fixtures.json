@@ -1,160 +1,160 @@
 {
   "provider": "TVEvents.org",
   "provider_url": "https://tvevents.org",
-  "updated_at": "2026-12-29 13:13:53 UTC",
+  "updated_at": "2026-12-30 12:27:40 UTC",
   "total_fixtures": 17,
   "fixtures": [
     {
-      "title": "Melbourne Victory vs Wellington Phoenix",
+      "title": "Brisbane Roar vs Perth Glory",
       "sport": "Soccer",
       "league": "Australian A-League Women",
-      "time": "December 29, 2026 00:15:00",
-      "url": "https://tvevents.org/Soccer.php/Melbourne-Victory---Wellington-Phoenix/3959321/",
+      "time": "December 30, 2026 00:50:00",
+      "url": "https://tvevents.org/Soccer.php/Brisbane-Roar---Perth-Glory/3959987/",
+      "has_tv": true,
+      "has_pred": true
+    },
+    {
+      "title": "Ayutthaya PK vs Ratchaburi",
+      "sport": "Soccer",
+      "league": "Thai League Cup",
+      "time": "December 30, 2026 03:00:00",
+      "url": "https://tvevents.org/Soccer.php/Ayutthaya-PK---Ratchaburi/3962926/",
       "has_tv": false,
       "has_pred": false
     },
     {
-      "title": "Bashundhara Kings vs PWD SC",
-      "sport": "Soccer",
-      "league": "Bangladesh Federation Cup",
-      "time": "December 29, 2026 03:30:00",
-      "url": "https://tvevents.org/Soccer.php/Bashundhara-Kings---PWD-SC/3962180/",
-      "has_tv": true,
-      "has_pred": false
-    },
-    {
-      "title": "Melbourne Victory vs Wellington Phoenix",
+      "title": "Brisbane Roar vs Perth Glory",
       "sport": "Soccer",
       "league": "Australian A-League",
-      "time": "December 29, 2026 03:45:00",
-      "url": "https://tvevents.org/Soccer.php/Melbourne-Victory---Wellington-Phoenix/3958547/",
+      "time": "December 30, 2026 03:40:00",
+      "url": "https://tvevents.org/Soccer.php/Brisbane-Roar---Perth-Glory/3959219/",
       "has_tv": true,
       "has_pred": true
     },
     {
-      "title": "Kheybar Khorramabad vs Esteghlal",
+      "title": "Jordan U20 vs Lebanon U20",
       "sport": "Soccer",
-      "league": "Iran Pro League",
-      "time": "December 29, 2026 07:00:00",
-      "url": "https://tvevents.org/Soccer.php/Kheybar-Khorramabad---Esteghlal/3916511/",
-      "has_tv": true,
-      "has_pred": true
+      "league": "Friendly",
+      "time": "December 30, 2026 04:00:00",
+      "url": "https://tvevents.org/Soccer.php/Jordan-U20---Lebanon-U20/3961520/",
+      "has_tv": false,
+      "has_pred": false
     },
     {
-      "title": "Al-Kawkab vs Jerash",
+      "title": "Southern District U22 vs Hong Kong FC U22",
       "sport": "Soccer",
-      "league": "Saudi Division 2",
-      "time": "December 29, 2026 07:15:00",
-      "url": "https://tvevents.org/Soccer.php/Al-Kawkab---Jerash/3899227/",
+      "league": "Hong Kong Premier League U22",
+      "time": "December 30, 2026 05:30:00",
+      "url": "https://tvevents.org/Soccer.php/Southern-District-U22---Hong-Kong-FC-U22/3962585/",
       "has_tv": false,
-      "has_pred": true
+      "has_pred": false
     },
     {
-      "title": "Al-Bukayriyah vs Al-Najma",
+      "title": "Buriram United vs Pathum United",
       "sport": "Soccer",
-      "league": "Saudi Division 1",
-      "time": "December 29, 2026 07:25:00",
-      "url": "https://tvevents.org/Soccer.php/Al-Bukayriyah---Al-Najma/3962138/",
+      "league": "Thai League 1",
+      "time": "December 30, 2026 06:00:00",
+      "url": "https://tvevents.org/Soccer.php/Buriram-United---Pathum-United/3960791/",
       "has_tv": true,
-      "has_pred": false
+      "has_pred": true
     },
     {
-      "title": "Sydney Flames vs Tasmania Jewels",
+      "title": "Shinshu Brave Warriors Nagano vs Kawasaki Brave Thunders",
       "sport": "Basketball",
-      "league": "Australian WNBL",
-      "time": "December 29, 2026 01:00:00",
-      "url": "https://tvevents.org/Basketball.php/Sydney-Flames---Tasmania-Jewels/3961620/",
-      "has_tv": true,
-      "has_pred": false
-    },
-    {
-      "title": "Southside Flyers vs Townsville Fire",
-      "sport": "Basketball",
-      "league": "Australian WNBL",
-      "time": "December 29, 2026 03:00:00",
-      "url": "https://tvevents.org/Basketball.php/Southside-Flyers---Townsville-Fire/3960276/",
-      "has_tv": true,
-      "has_pred": false
-    },
-    {
-      "title": "Sydney Kings vs Melbourne United",
-      "sport": "Basketball",
-      "league": "Australian NBL",
-      "time": "December 29, 2026 03:30:00",
-      "url": "https://tvevents.org/Basketball.php/Sydney-Kings---Melbourne-United/3960983/",
-      "has_tv": true,
-      "has_pred": false
-    },
-    {
-      "title": "Anyang vs Changwon LG Sakers",
-      "sport": "Basketball",
-      "league": "KBL",
-      "time": "December 29, 2026 05:00:00",
-      "url": "https://tvevents.org/Basketball.php/Anyang---Changwon-LG-Sakers/3962115/",
+      "league": "Japan B League Premier",
+      "time": "December 30, 2026 00:05:00",
+      "url": "https://tvevents.org/Basketball.php/Shinshu-Brave-Warriors-Nagano---Kawasaki-Brave-Thunders/3962141/",
       "has_tv": false,
       "has_pred": true
     },
     {
-      "title": "Thasaporn Naklo vs Zuzanna Bednarz",
+      "title": "Diamond Dolphins Nagoya vs Shimane Susanoo Magic",
+      "sport": "Basketball",
+      "league": "Japan B League Premier",
+      "time": "December 30, 2026 00:05:00",
+      "url": "https://tvevents.org/Basketball.php/Diamond-Dolphins-Nagoya---Shimane-Susanoo-Magic/3962142/",
+      "has_tv": false,
+      "has_pred": false
+    },
+    {
+      "title": "Shiga Lakestars vs Kyoto Hannaryz",
+      "sport": "Basketball",
+      "league": "Japan B League Premier",
+      "time": "December 30, 2026 00:05:00",
+      "url": "https://tvevents.org/Basketball.php/Shiga-Lakestars---Kyoto-Hannaryz/3962143/",
+      "has_tv": false,
+      "has_pred": true
+    },
+    {
+      "title": "Osaka Evessa vs Levanga Hokkaido",
+      "sport": "Basketball",
+      "league": "Japan B League Premier",
+      "time": "December 30, 2026 00:05:00",
+      "url": "https://tvevents.org/Basketball.php/Osaka-Evessa---Levanga-Hokkaido/3962144/",
+      "has_tv": false,
+      "has_pred": false
+    },
+    {
+      "title": "Florent Bax vs Ryuki Matsuda",
+      "sport": "Tennis",
+      "league": "ITF Men Singles M25 Bali",
+      "time": "December 30, 2026 00:00:00",
+      "url": "https://tvevents.org/Tennis.php/Florent-Bax---Ryuki-Matsuda/3962209/",
+      "has_tv": false,
+      "has_pred": true
+    },
+    {
+      "title": "Hiroko Kuwata vs Shihomi Li Xuan Leong",
       "sport": "Tennis",
       "league": "ITF Women Singles W35 Pune 2",
-      "time": "December 29, 2026 00:40:00",
-      "url": "https://tvevents.org/Tennis.php/Thasaporn-Naklo---Zuzanna-Bednarz/3962187/",
+      "time": "December 30, 2026 00:35:00",
+      "url": "https://tvevents.org/Tennis.php/Hiroko-Kuwata---Shihomi-Li-Xuan-Leong/3962872/",
       "has_tv": false,
       "has_pred": false
     },
     {
-      "title": "Michika Ozeki vs Zuzanna Pawlikowska",
+      "title": "Elina Nepliy vs Madhurima Sawant",
       "sport": "Tennis",
       "league": "ITF Women Singles W35 Pune 2",
-      "time": "December 29, 2026 02:00:00",
-      "url": "https://tvevents.org/Tennis.php/Michika-Ozeki---Zuzanna-Pawlikowska/3962189/",
+      "time": "December 30, 2026 00:35:00",
+      "url": "https://tvevents.org/Tennis.php/Elina-Nepliy---Madhurima-Sawant/3962873/",
       "has_tv": false,
-      "has_pred": false
+      "has_pred": true
     },
     {
-      "title": "Zeel Desai vs Ekaterina Yashina",
+      "title": "Akansha Ghosh vs Ksenia Zaytseva",
       "sport": "Tennis",
       "league": "ITF Women Singles W35 Pune 2",
-      "time": "December 29, 2026 02:35:00",
-      "url": "https://tvevents.org/Tennis.php/Zeel-Desai---Ekaterina-Yashina/3962197/",
+      "time": "December 30, 2026 00:35:00",
+      "url": "https://tvevents.org/Tennis.php/Akansha-Ghosh---Ksenia-Zaytseva/3962913/",
       "has_tv": false,
       "has_pred": false
     },
     {
-      "title": "Akanksha Dileep Nitture vs Ikumi Yamazaki",
-      "sport": "Tennis",
-      "league": "ITF Women Singles W35 Pune 2",
-      "time": "December 29, 2026 03:35:00",
-      "url": "https://tvevents.org/Tennis.php/Akanksha-Dileep-Nitture---Ikumi-Yamazaki/3962188/",
-      "has_tv": false,
-      "has_pred": false
-    },
-    {
-      "title": "Omskie Krylia vs Zauralie Kurgan",
-      "sport": "Ice Hockey",
-      "league": "VHL",
-      "time": "December 29, 2026 06:00:00",
-      "url": "https://tvevents.org/Hockey.php/Omskie-Krylia---Zauralie-Kurgan/3961152/",
-      "has_tv": false,
-      "has_pred": false
-    },
-    {
-      "title": "Yugra Khanty-Mansiysk vs Norilsk",
-      "sport": "Ice Hockey",
-      "league": "VHL",
-      "time": "December 29, 2026 07:00:00",
-      "url": "https://tvevents.org/Hockey.php/Yugra-Khanty-Mansiysk---Norilsk/3961153/",
-      "has_tv": false,
-      "has_pred": false
-    },
-    {
-      "title": "Avangard Omsk vs Neftekhimik Nizhnekamsk",
+      "title": "Amur Khabarovsk vs Sochi",
       "sport": "Ice Hockey",
       "league": "KHL",
-      "time": "December 29, 2026 08:30:00",
-      "url": "https://tvevents.org/Hockey.php/Avangard-Omsk---Neftekhimik-Nizhnekamsk/3961140/",
+      "time": "December 30, 2026 04:00:00",
+      "url": "https://tvevents.org/Hockey.php/Amur-Khabarovsk---Sochi/3961623/",
       "has_tv": true,
+      "has_pred": false
+    },
+    {
+      "title": "Admiral Vladivostok vs Sibir Novosibirsk",
+      "sport": "Ice Hockey",
+      "league": "KHL",
+      "time": "December 30, 2026 04:30:00",
+      "url": "https://tvevents.org/Hockey.php/Admiral-Vladivostok---Sibir-Novosibirsk/3961624/",
+      "has_tv": true,
+      "has_pred": true
+    },
+    {
+      "title": "Slovakia U18 vs Finland U18",
+      "sport": "Ice Hockey",
+      "league": "Friendly International Ice Hockey",
+      "time": "December 30, 2026 05:00:00",
+      "url": "https://tvevents.org/Hockey.php/Slovakia-U18---Finland-U18/3961566/",
+      "has_tv": false,
       "has_pred": false
     }
   ]
