@@ -37,27 +37,27 @@ Try the interactive widget directly in your browser:
 ## 📅 Today's Featured Match Center (Live Broadcast Directory)
 
 <!-- DAILY_MATCHES_START -->
-*Daily schedule snapshot curated from the [TVEvents.org](https://tvevents.org) broadcast engine. Last updated: 2026-12-31 12:49 UTC.*
+*Daily schedule snapshot curated from the [TVEvents.org](https://tvevents.org) broadcast engine. Last updated: 2027-01-01 13:20 UTC.*
 
 | Sport | Match | Competition | Kick-off | Live TV Broadcast & Channels |
 | :--- | :--- | :--- | :---: | :--- |
-| **Soccer** | Central Coast Mariners vs Melbourne City | Australian A-League Women | December 31, 2026 00:15:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Central-Coast-Mariners---Melbourne-City/3961237/) |
-| **Soccer** | Central Coast Mariners vs Melbourne City | Australian A-League | December 31, 2026 03:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Central-Coast-Mariners---Melbourne-City/3959812/) |
-| **Soccer** | Damascus Al-Ahli vs Hutteen | Syrian Premier League | December 31, 2026 06:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Damascus-Al-Ahli---Hutteen/3959337/) |
-| **Soccer** | Felgueiras vs Estrela da Amadora | Taça de Portugal | December 31, 2026 06:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Felgueiras---Estrela-da-Amadora/3963319/) |
-| **Soccer** | Duhok vs Al-Kahraba | Iraqi Premier League | December 31, 2026 06:15:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Duhok---Al-Kahraba/3960368/) |
-| **Soccer** | Al-Karkh vs Zakho | Iraqi Premier League | December 31, 2026 06:15:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Al-Karkh---Zakho/3962822/) |
-| **Basketball** | Illawarra Hawks vs South East Melbourne Phoenix | Australian NBL | December 31, 2026 01:30:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Basketball.php/Illawarra-Hawks---South-East-Melbourne-Phoenix/3961639/) |
-| **Basketball** | Townsville Fire vs Bendigo Spirit | Australian WNBL | December 31, 2026 03:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Basketball.php/Townsville-Fire---Bendigo-Spirit/3962789/) |
-| **Basketball** | Cairns Taipans vs New Zealand Breakers | Australian NBL | December 31, 2026 03:30:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Basketball.php/Cairns-Taipans---New-Zealand-Breakers/3961916/) |
-| **Basketball** | Suwon KT Sonicboom vs Goyang Sono Skygunners | KBL | December 31, 2026 05:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Basketball.php/Suwon-KT-Sonicboom---Goyang-Sono-Skygunners/3963414/) |
-| **Tennis** | Sahaja Yamalapalli vs Reina Goto | ITF Women Singles W35 Pune 2 | December 31, 2026 00:45:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Tennis.php/Sahaja-Yamalapalli---Reina-Goto/3963366/) |
-| **Tennis** | Parthsarthi Arun Mundhe vs Shrivalli Rashmikaa Bhamidipaty | ITF Women Singles W35 Pune 2 | December 31, 2026 00:45:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Tennis.php/Parthsarthi-Arun-Mundhe---Shrivalli-Rashmikaa-Bhamidipaty/3963422/) |
-| **Tennis** | Alyssa Reguer vs Zuzanna Pawlikowska | ITF Women Singles W35 Pune 2 | December 31, 2026 00:45:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Tennis.php/Alyssa-Reguer---Zuzanna-Pawlikowska/3963454/) |
-| **Tennis** | Sandeepti Singh Rao vs Victoria Milovanova | ITF Women Singles W35 Pune 2 | December 31, 2026 01:35:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Tennis.php/Sandeepti-Singh-Rao---Victoria-Milovanova/3963410/) |
-| **Ice Hockey** | Frölunda vs US Collegiate Selects | Spengler Cup | December 31, 2026 06:10:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Hockey.php/FrC3B6lunda---US-Collegiate-Selects/3963747/) |
-| **Ice Hockey** | Kölner Haie vs Fischtown Pinguins Bremerhaven | German Ice Hockey League | December 31, 2026 07:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Hockey.php/KC3B6lner-Haie---Fischtown-Pinguins-Bremerhaven/3963176/) |
-| **Ice Hockey** | Glasgow Clan vs Dundee Stars | United Kingdom Elite League | December 31, 2026 10:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Hockey.php/Glasgow-Clan---Dundee-Stars/3963775/) |
+| **Soccer** | Newcastle Jets vs Wellington Phoenix | Australian A-League Women | January 01, 2027 01:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Newcastle-Jets---Wellington-Phoenix/3961746/) |
+| **Soccer** | North District vs Eastern AA | Hong Kong Premier League | January 01, 2027 02:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/North-District---Eastern-AA/3961753/) |
+| **Soccer** | Western Sydney Wanderers vs Macarthur FC | Australian A-League | January 01, 2027 03:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Western-Sydney-Wanderers---Macarthur-FC/3960309/) |
+| **Soccer** | Bangladesh Police vs Bashundhara Kings | Bangladesh BFL | January 01, 2027 03:30:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Bangladesh-Police---Bashundhara-Kings/3962907/) |
+| **Soccer** | Mohammedan vs Brothers Union | Bangladesh BFL | January 01, 2027 03:30:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Mohammedan---Brothers-Union/3962908/) |
+| **Soccer** | Fakirerpool YMC vs Chattogram City | Bangladesh BFL | January 01, 2027 03:30:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Fakirerpool-YMC---Chattogram-City/3964257/) |
+| **Basketball** | Wonju Dongbu Promy vs Changwon LG Sakers | KBL | January 01, 2027 00:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Basketball.php/Wonju-Dongbu-Promy---Changwon-LG-Sakers/3963598/) |
+| **Basketball** | Kobe Storks vs Shinshu Brave Warriors Nagano | Japan B League Premier | January 01, 2027 00:05:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Basketball.php/Kobe-Storks---Shinshu-Brave-Warriors-Nagano/3963496/) |
+| **Basketball** | Kawasaki Brave Thunders vs Akita Northern Happinets | Japan B League Premier | January 01, 2027 01:05:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Basketball.php/Kawasaki-Brave-Thunders---Akita-Northern-Happinets/3963497/) |
+| **Basketball** | Asan Woori Bank Wibee vs Cheongju KB Stars | WKBL | January 01, 2027 02:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Basketball.php/Asan-Woori-Bank-Wibee---Cheongju-KB-Stars/3963600/) |
+| **Tennis** | Elina Nepliy vs Ekaterina Yashina | ITF Women Singles W35 Pune 2 | January 01, 2027 00:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Tennis.php/Elina-Nepliy---Ekaterina-Yashina/3964000/) |
+| **Tennis** | Sahaja Yamalapalli vs Zuzanna Pawlikowska | ITF Women Singles W35 Pune 2 | January 01, 2027 00:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Tennis.php/Sahaja-Yamalapalli---Zuzanna-Pawlikowska/3964012/) |
+| **Tennis** | Ella Seidel vs Shrivalli Rashmikaa Bhamidipaty | ITF Women Singles W35 Pune 2 | January 01, 2027 02:35:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Tennis.php/Ella-Seidel---Shrivalli-Rashmikaa-Bhamidipaty/3964011/) |
+| **Tennis** | Maria Golovina vs Victoria Milovanova | ITF Women Singles W35 Pune 2 | January 01, 2027 02:35:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Tennis.php/Maria-Golovina---Victoria-Milovanova/3964047/) |
+| **Ice Hockey** | Cardiff Devils vs Guildford Flames | United Kingdom Elite League | January 01, 2027 11:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Hockey.php/Cardiff-Devils---Guildford-Flames/3963748/) |
+| **Ice Hockey** | Graz 99ers vs Red Bull Salzburg | Austrian Ice Hockey League | January 01, 2027 11:30:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Hockey.php/Graz-99ers---Red-Bull-Salzburg/3963715/) |
+| **Ice Hockey** | TWK Innsbruck vs Black Wings Linz | Austrian Ice Hockey League | January 01, 2027 11:30:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Hockey.php/TWK-Innsbruck---Black-Wings-Linz/3963716/) |
 
 <!-- DAILY_MATCHES_END -->
 

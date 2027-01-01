@@ -1,161 +1,161 @@
 {
   "provider": "TVEvents.org",
   "provider_url": "https://tvevents.org",
-  "updated_at": "2026-12-31 12:49:27 UTC",
+  "updated_at": "2027-01-01 13:20:07 UTC",
   "total_fixtures": 17,
   "fixtures": [
     {
-      "title": "Central Coast Mariners vs Melbourne City",
+      "title": "Newcastle Jets vs Wellington Phoenix",
       "sport": "Soccer",
       "league": "Australian A-League Women",
-      "time": "December 31, 2026 00:15:00",
-      "url": "https://tvevents.org/Soccer.php/Central-Coast-Mariners---Melbourne-City/3961237/",
+      "time": "January 01, 2027 01:00:00",
+      "url": "https://tvevents.org/Soccer.php/Newcastle-Jets---Wellington-Phoenix/3961746/",
       "has_tv": true,
-      "has_pred": false
+      "has_pred": true
     },
     {
-      "title": "Central Coast Mariners vs Melbourne City",
+      "title": "North District vs Eastern AA",
+      "sport": "Soccer",
+      "league": "Hong Kong Premier League",
+      "time": "January 01, 2027 02:00:00",
+      "url": "https://tvevents.org/Soccer.php/North-District---Eastern-AA/3961753/",
+      "has_tv": true,
+      "has_pred": true
+    },
+    {
+      "title": "Western Sydney Wanderers vs Macarthur FC",
       "sport": "Soccer",
       "league": "Australian A-League",
-      "time": "December 31, 2026 03:00:00",
-      "url": "https://tvevents.org/Soccer.php/Central-Coast-Mariners---Melbourne-City/3959812/",
+      "time": "January 01, 2027 03:00:00",
+      "url": "https://tvevents.org/Soccer.php/Western-Sydney-Wanderers---Macarthur-FC/3960309/",
       "has_tv": true,
       "has_pred": true
     },
     {
-      "title": "Damascus Al-Ahli vs Hutteen",
+      "title": "Bangladesh Police vs Bashundhara Kings",
       "sport": "Soccer",
-      "league": "Syrian Premier League",
-      "time": "December 31, 2026 06:00:00",
-      "url": "https://tvevents.org/Soccer.php/Damascus-Al-Ahli---Hutteen/3959337/",
+      "league": "Bangladesh BFL",
+      "time": "January 01, 2027 03:30:00",
+      "url": "https://tvevents.org/Soccer.php/Bangladesh-Police---Bashundhara-Kings/3962907/",
       "has_tv": true,
       "has_pred": false
     },
     {
-      "title": "Felgueiras vs Estrela da Amadora",
+      "title": "Mohammedan vs Brothers Union",
       "sport": "Soccer",
-      "league": "Taça de Portugal",
-      "time": "December 31, 2026 06:00:00",
-      "url": "https://tvevents.org/Soccer.php/Felgueiras---Estrela-da-Amadora/3963319/",
-      "has_tv": true,
-      "has_pred": true
-    },
-    {
-      "title": "Duhok vs Al-Kahraba",
-      "sport": "Soccer",
-      "league": "Iraqi Premier League",
-      "time": "December 31, 2026 06:15:00",
-      "url": "https://tvevents.org/Soccer.php/Duhok---Al-Kahraba/3960368/",
-      "has_tv": true,
-      "has_pred": true
-    },
-    {
-      "title": "Al-Karkh vs Zakho",
-      "sport": "Soccer",
-      "league": "Iraqi Premier League",
-      "time": "December 31, 2026 06:15:00",
-      "url": "https://tvevents.org/Soccer.php/Al-Karkh---Zakho/3962822/",
-      "has_tv": true,
-      "has_pred": true
-    },
-    {
-      "title": "Illawarra Hawks vs South East Melbourne Phoenix",
-      "sport": "Basketball",
-      "league": "Australian NBL",
-      "time": "December 31, 2026 01:30:00",
-      "url": "https://tvevents.org/Basketball.php/Illawarra-Hawks---South-East-Melbourne-Phoenix/3961639/",
+      "league": "Bangladesh BFL",
+      "time": "January 01, 2027 03:30:00",
+      "url": "https://tvevents.org/Soccer.php/Mohammedan---Brothers-Union/3962908/",
       "has_tv": true,
       "has_pred": false
     },
     {
-      "title": "Townsville Fire vs Bendigo Spirit",
-      "sport": "Basketball",
-      "league": "Australian WNBL",
-      "time": "December 31, 2026 03:00:00",
-      "url": "https://tvevents.org/Basketball.php/Townsville-Fire---Bendigo-Spirit/3962789/",
+      "title": "Fakirerpool YMC vs Chattogram City",
+      "sport": "Soccer",
+      "league": "Bangladesh BFL",
+      "time": "January 01, 2027 03:30:00",
+      "url": "https://tvevents.org/Soccer.php/Fakirerpool-YMC---Chattogram-City/3964257/",
       "has_tv": true,
-      "has_pred": true
+      "has_pred": false
     },
     {
-      "title": "Cairns Taipans vs New Zealand Breakers",
-      "sport": "Basketball",
-      "league": "Australian NBL",
-      "time": "December 31, 2026 03:30:00",
-      "url": "https://tvevents.org/Basketball.php/Cairns-Taipans---New-Zealand-Breakers/3961916/",
-      "has_tv": true,
-      "has_pred": true
-    },
-    {
-      "title": "Suwon KT Sonicboom vs Goyang Sono Skygunners",
+      "title": "Wonju Dongbu Promy vs Changwon LG Sakers",
       "sport": "Basketball",
       "league": "KBL",
-      "time": "December 31, 2026 05:00:00",
-      "url": "https://tvevents.org/Basketball.php/Suwon-KT-Sonicboom---Goyang-Sono-Skygunners/3963414/",
+      "time": "January 01, 2027 00:00:00",
+      "url": "https://tvevents.org/Basketball.php/Wonju-Dongbu-Promy---Changwon-LG-Sakers/3963598/",
+      "has_tv": false,
+      "has_pred": false
+    },
+    {
+      "title": "Kobe Storks vs Shinshu Brave Warriors Nagano",
+      "sport": "Basketball",
+      "league": "Japan B League Premier",
+      "time": "January 01, 2027 00:05:00",
+      "url": "https://tvevents.org/Basketball.php/Kobe-Storks---Shinshu-Brave-Warriors-Nagano/3963496/",
+      "has_tv": false,
+      "has_pred": false
+    },
+    {
+      "title": "Kawasaki Brave Thunders vs Akita Northern Happinets",
+      "sport": "Basketball",
+      "league": "Japan B League Premier",
+      "time": "January 01, 2027 01:05:00",
+      "url": "https://tvevents.org/Basketball.php/Kawasaki-Brave-Thunders---Akita-Northern-Happinets/3963497/",
+      "has_tv": false,
+      "has_pred": false
+    },
+    {
+      "title": "Asan Woori Bank Wibee vs Cheongju KB Stars",
+      "sport": "Basketball",
+      "league": "WKBL",
+      "time": "January 01, 2027 02:00:00",
+      "url": "https://tvevents.org/Basketball.php/Asan-Woori-Bank-Wibee---Cheongju-KB-Stars/3963600/",
+      "has_tv": false,
+      "has_pred": false
+    },
+    {
+      "title": "Elina Nepliy vs Ekaterina Yashina",
+      "sport": "Tennis",
+      "league": "ITF Women Singles W35 Pune 2",
+      "time": "January 01, 2027 00:00:00",
+      "url": "https://tvevents.org/Tennis.php/Elina-Nepliy---Ekaterina-Yashina/3964000/",
+      "has_tv": false,
+      "has_pred": false
+    },
+    {
+      "title": "Sahaja Yamalapalli vs Zuzanna Pawlikowska",
+      "sport": "Tennis",
+      "league": "ITF Women Singles W35 Pune 2",
+      "time": "January 01, 2027 00:00:00",
+      "url": "https://tvevents.org/Tennis.php/Sahaja-Yamalapalli---Zuzanna-Pawlikowska/3964012/",
+      "has_tv": false,
+      "has_pred": false
+    },
+    {
+      "title": "Ella Seidel vs Shrivalli Rashmikaa Bhamidipaty",
+      "sport": "Tennis",
+      "league": "ITF Women Singles W35 Pune 2",
+      "time": "January 01, 2027 02:35:00",
+      "url": "https://tvevents.org/Tennis.php/Ella-Seidel---Shrivalli-Rashmikaa-Bhamidipaty/3964011/",
+      "has_tv": false,
+      "has_pred": false
+    },
+    {
+      "title": "Maria Golovina vs Victoria Milovanova",
+      "sport": "Tennis",
+      "league": "ITF Women Singles W35 Pune 2",
+      "time": "January 01, 2027 02:35:00",
+      "url": "https://tvevents.org/Tennis.php/Maria-Golovina---Victoria-Milovanova/3964047/",
+      "has_tv": false,
+      "has_pred": false
+    },
+    {
+      "title": "Cardiff Devils vs Guildford Flames",
+      "sport": "Ice Hockey",
+      "league": "United Kingdom Elite League",
+      "time": "January 01, 2027 11:00:00",
+      "url": "https://tvevents.org/Hockey.php/Cardiff-Devils---Guildford-Flames/3963748/",
       "has_tv": false,
       "has_pred": true
     },
     {
-      "title": "Sahaja Yamalapalli vs Reina Goto",
-      "sport": "Tennis",
-      "league": "ITF Women Singles W35 Pune 2",
-      "time": "December 31, 2026 00:45:00",
-      "url": "https://tvevents.org/Tennis.php/Sahaja-Yamalapalli---Reina-Goto/3963366/",
-      "has_tv": false,
-      "has_pred": false
-    },
-    {
-      "title": "Parthsarthi Arun Mundhe vs Shrivalli Rashmikaa Bhamidipaty",
-      "sport": "Tennis",
-      "league": "ITF Women Singles W35 Pune 2",
-      "time": "December 31, 2026 00:45:00",
-      "url": "https://tvevents.org/Tennis.php/Parthsarthi-Arun-Mundhe---Shrivalli-Rashmikaa-Bhamidipaty/3963422/",
-      "has_tv": false,
-      "has_pred": false
-    },
-    {
-      "title": "Alyssa Reguer vs Zuzanna Pawlikowska",
-      "sport": "Tennis",
-      "league": "ITF Women Singles W35 Pune 2",
-      "time": "December 31, 2026 00:45:00",
-      "url": "https://tvevents.org/Tennis.php/Alyssa-Reguer---Zuzanna-Pawlikowska/3963454/",
-      "has_tv": false,
-      "has_pred": false
-    },
-    {
-      "title": "Sandeepti Singh Rao vs Victoria Milovanova",
-      "sport": "Tennis",
-      "league": "ITF Women Singles W35 Pune 2",
-      "time": "December 31, 2026 01:35:00",
-      "url": "https://tvevents.org/Tennis.php/Sandeepti-Singh-Rao---Victoria-Milovanova/3963410/",
-      "has_tv": false,
-      "has_pred": false
-    },
-    {
-      "title": "Frölunda vs US Collegiate Selects",
+      "title": "Graz 99ers vs Red Bull Salzburg",
       "sport": "Ice Hockey",
-      "league": "Spengler Cup",
-      "time": "December 31, 2026 06:10:00",
-      "url": "https://tvevents.org/Hockey.php/FrC3B6lunda---US-Collegiate-Selects/3963747/",
+      "league": "Austrian Ice Hockey League",
+      "time": "January 01, 2027 11:30:00",
+      "url": "https://tvevents.org/Hockey.php/Graz-99ers---Red-Bull-Salzburg/3963715/",
       "has_tv": true,
       "has_pred": false
     },
     {
-      "title": "Kölner Haie vs Fischtown Pinguins Bremerhaven",
+      "title": "TWK Innsbruck vs Black Wings Linz",
       "sport": "Ice Hockey",
-      "league": "German Ice Hockey League",
-      "time": "December 31, 2026 07:00:00",
-      "url": "https://tvevents.org/Hockey.php/KC3B6lner-Haie---Fischtown-Pinguins-Bremerhaven/3963176/",
+      "league": "Austrian Ice Hockey League",
+      "time": "January 01, 2027 11:30:00",
+      "url": "https://tvevents.org/Hockey.php/TWK-Innsbruck---Black-Wings-Linz/3963716/",
       "has_tv": true,
-      "has_pred": false
-    },
-    {
-      "title": "Glasgow Clan vs Dundee Stars",
-      "sport": "Ice Hockey",
-      "league": "United Kingdom Elite League",
-      "time": "December 31, 2026 10:00:00",
-      "url": "https://tvevents.org/Hockey.php/Glasgow-Clan---Dundee-Stars/3963775/",
-      "has_tv": true,
-      "has_pred": false
+      "has_pred": true
     }
   ]
 }
