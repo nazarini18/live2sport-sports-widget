@@ -37,27 +37,27 @@ Try the interactive widget directly in your browser:
 ## 📅 Today's Featured Match Center (Live Broadcast Directory)
 
 <!-- DAILY_MATCHES_START -->
-*Daily schedule snapshot curated from the [TVEvents.org](https://tvevents.org) broadcast engine. Last updated: 2027-01-01 13:20 UTC.*
+*Daily schedule snapshot curated from the [TVEvents.org](https://tvevents.org) broadcast engine. Last updated: 2027-01-02 11:52 UTC.*
 
 | Sport | Match | Competition | Kick-off | Live TV Broadcast & Channels |
 | :--- | :--- | :--- | :---: | :--- |
-| **Soccer** | Newcastle Jets vs Wellington Phoenix | Australian A-League Women | January 01, 2027 01:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Newcastle-Jets---Wellington-Phoenix/3961746/) |
-| **Soccer** | North District vs Eastern AA | Hong Kong Premier League | January 01, 2027 02:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/North-District---Eastern-AA/3961753/) |
-| **Soccer** | Western Sydney Wanderers vs Macarthur FC | Australian A-League | January 01, 2027 03:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Western-Sydney-Wanderers---Macarthur-FC/3960309/) |
-| **Soccer** | Bangladesh Police vs Bashundhara Kings | Bangladesh BFL | January 01, 2027 03:30:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Bangladesh-Police---Bashundhara-Kings/3962907/) |
-| **Soccer** | Mohammedan vs Brothers Union | Bangladesh BFL | January 01, 2027 03:30:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Mohammedan---Brothers-Union/3962908/) |
-| **Soccer** | Fakirerpool YMC vs Chattogram City | Bangladesh BFL | January 01, 2027 03:30:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Fakirerpool-YMC---Chattogram-City/3964257/) |
-| **Basketball** | Wonju Dongbu Promy vs Changwon LG Sakers | KBL | January 01, 2027 00:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Basketball.php/Wonju-Dongbu-Promy---Changwon-LG-Sakers/3963598/) |
-| **Basketball** | Kobe Storks vs Shinshu Brave Warriors Nagano | Japan B League Premier | January 01, 2027 00:05:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Basketball.php/Kobe-Storks---Shinshu-Brave-Warriors-Nagano/3963496/) |
-| **Basketball** | Kawasaki Brave Thunders vs Akita Northern Happinets | Japan B League Premier | January 01, 2027 01:05:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Basketball.php/Kawasaki-Brave-Thunders---Akita-Northern-Happinets/3963497/) |
-| **Basketball** | Asan Woori Bank Wibee vs Cheongju KB Stars | WKBL | January 01, 2027 02:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Basketball.php/Asan-Woori-Bank-Wibee---Cheongju-KB-Stars/3963600/) |
-| **Tennis** | Elina Nepliy vs Ekaterina Yashina | ITF Women Singles W35 Pune 2 | January 01, 2027 00:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Tennis.php/Elina-Nepliy---Ekaterina-Yashina/3964000/) |
-| **Tennis** | Sahaja Yamalapalli vs Zuzanna Pawlikowska | ITF Women Singles W35 Pune 2 | January 01, 2027 00:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Tennis.php/Sahaja-Yamalapalli---Zuzanna-Pawlikowska/3964012/) |
-| **Tennis** | Ella Seidel vs Shrivalli Rashmikaa Bhamidipaty | ITF Women Singles W35 Pune 2 | January 01, 2027 02:35:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Tennis.php/Ella-Seidel---Shrivalli-Rashmikaa-Bhamidipaty/3964011/) |
-| **Tennis** | Maria Golovina vs Victoria Milovanova | ITF Women Singles W35 Pune 2 | January 01, 2027 02:35:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Tennis.php/Maria-Golovina---Victoria-Milovanova/3964047/) |
-| **Ice Hockey** | Cardiff Devils vs Guildford Flames | United Kingdom Elite League | January 01, 2027 11:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Hockey.php/Cardiff-Devils---Guildford-Flames/3963748/) |
-| **Ice Hockey** | Graz 99ers vs Red Bull Salzburg | Austrian Ice Hockey League | January 01, 2027 11:30:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Hockey.php/Graz-99ers---Red-Bull-Salzburg/3963715/) |
-| **Ice Hockey** | TWK Innsbruck vs Black Wings Linz | Austrian Ice Hockey League | January 01, 2027 11:30:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Hockey.php/TWK-Innsbruck---Black-Wings-Linz/3963716/) |
+| **Soccer** | Sydney FC vs Brisbane Roar | Australian A-League Women | January 02, 2027 00:50:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Sydney-FC---Brisbane-Roar/3962185/) |
+| **Soccer** | Canberra United vs Melbourne Victory | Australian A-League Women | January 02, 2027 01:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Canberra-United---Melbourne-Victory/3962183/) |
+| **Soccer** | Western Sydney Wanderers vs Adelaide United | Australian A-League Women | January 02, 2027 02:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Western-Sydney-Wanderers---Adelaide-United/3962184/) |
+| **Soccer** | Eastern District vs Lee Man | Hong Kong Premier League | January 02, 2027 02:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Eastern-District---Lee-Man/3963451/) |
+| **Soccer** | Taichung Blue Whale vs Taipei Bravo | Taiwan Football League Women | January 02, 2027 02:30:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Taichung-Blue-Whale---Taipei-Bravo/3885769/) |
+| **Soccer** | Abahani Limited vs Fortis | Bangladesh BFL | January 02, 2027 03:30:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Soccer.php/Abahani-Limited---Fortis/3964198/) |
+| **Basketball** | Goyang Sono Skygunners vs Jeonju KCC Egis | KBL | January 02, 2027 00:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Basketball.php/Goyang-Sono-Skygunners---Jeonju-KCC-Egis/3964641/) |
+| **Basketball** | Daegu KOGAS vs Suwon KT Sonicboom | KBL | January 02, 2027 00:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Basketball.php/Daegu-KOGAS---Suwon-KT-Sonicboom/3964642/) |
+| **Basketball** | Yongin Samsung Blueminx vs Busan BNK Sum | WKBL | January 02, 2027 00:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Basketball.php/Yongin-Samsung-Blueminx---Busan-BNK-Sum/3964696/) |
+| **Basketball** | Levanga Hokkaido vs Utsunomiya Brex | Japan B League Premier | January 02, 2027 00:05:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Basketball.php/Levanga-Hokkaido---Utsunomiya-Brex/3964127/) |
+| **Tennis** | Ekaterina Yashina vs Sahaja Yamalapalli | ITF Women Singles W35 Pune 2 | January 02, 2027 00:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Tennis.php/Ekaterina-Yashina---Sahaja-Yamalapalli/3964550/) |
+| **Tennis** | Dane Sweeny vs Lloyd Harris | ATP Brisbane | January 02, 2027 00:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Tennis.php/Dane-Sweeny---Lloyd-Harris/3964587/) |
+| **Tennis** | Titouan Droguet vs Philip Sekulic | ATP Brisbane | January 02, 2027 00:35:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Tennis.php/Titouan-Droguet---Philip-Sekulic/3964577/) |
+| **Tennis** | Ethan Quinn vs Casey Hoole | ATP Brisbane | January 02, 2027 00:35:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Tennis.php/Ethan-Quinn---Casey-Hoole/3964583/) |
+| **Ice Hockey** | Pelicans U20 vs Ässät U20 | Finnish SM-sarja U20 | January 02, 2027 05:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Hockey.php/Pelicans-U20---C384ssC3A4t-U20/3963395/) |
+| **Ice Hockey** | Ilves U20 vs HIFK U20 | Finnish SM-sarja U20 | January 02, 2027 06:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Hockey.php/Ilves-U20---HIFK-U20/3963396/) |
+| **Ice Hockey** | Genève-Servette vs Bern | Swiss National League Hockey | January 02, 2027 08:00:00 | [📺 TV Schedule & Match Center](https://tvevents.org/Hockey.php/GenC3A8ve-Servette---Bern/3960937/) |
 
 <!-- DAILY_MATCHES_END -->
 

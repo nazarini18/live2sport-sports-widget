@@ -1,159 +1,159 @@
 {
   "provider": "TVEvents.org",
   "provider_url": "https://tvevents.org",
-  "updated_at": "2027-01-01 13:20:07 UTC",
+  "updated_at": "2027-01-02 11:52:16 UTC",
   "total_fixtures": 17,
   "fixtures": [
     {
-      "title": "Newcastle Jets vs Wellington Phoenix",
+      "title": "Sydney FC vs Brisbane Roar",
       "sport": "Soccer",
       "league": "Australian A-League Women",
-      "time": "January 01, 2027 01:00:00",
-      "url": "https://tvevents.org/Soccer.php/Newcastle-Jets---Wellington-Phoenix/3961746/",
+      "time": "January 02, 2027 00:50:00",
+      "url": "https://tvevents.org/Soccer.php/Sydney-FC---Brisbane-Roar/3962185/",
       "has_tv": true,
       "has_pred": true
     },
     {
-      "title": "North District vs Eastern AA",
+      "title": "Canberra United vs Melbourne Victory",
+      "sport": "Soccer",
+      "league": "Australian A-League Women",
+      "time": "January 02, 2027 01:00:00",
+      "url": "https://tvevents.org/Soccer.php/Canberra-United---Melbourne-Victory/3962183/",
+      "has_tv": true,
+      "has_pred": true
+    },
+    {
+      "title": "Western Sydney Wanderers vs Adelaide United",
+      "sport": "Soccer",
+      "league": "Australian A-League Women",
+      "time": "January 02, 2027 02:00:00",
+      "url": "https://tvevents.org/Soccer.php/Western-Sydney-Wanderers---Adelaide-United/3962184/",
+      "has_tv": true,
+      "has_pred": true
+    },
+    {
+      "title": "Eastern District vs Lee Man",
       "sport": "Soccer",
       "league": "Hong Kong Premier League",
-      "time": "January 01, 2027 02:00:00",
-      "url": "https://tvevents.org/Soccer.php/North-District---Eastern-AA/3961753/",
+      "time": "January 02, 2027 02:00:00",
+      "url": "https://tvevents.org/Soccer.php/Eastern-District---Lee-Man/3963451/",
       "has_tv": true,
       "has_pred": true
     },
     {
-      "title": "Western Sydney Wanderers vs Macarthur FC",
+      "title": "Taichung Blue Whale vs Taipei Bravo",
       "sport": "Soccer",
-      "league": "Australian A-League",
-      "time": "January 01, 2027 03:00:00",
-      "url": "https://tvevents.org/Soccer.php/Western-Sydney-Wanderers---Macarthur-FC/3960309/",
-      "has_tv": true,
-      "has_pred": true
+      "league": "Taiwan Football League Women",
+      "time": "January 02, 2027 02:30:00",
+      "url": "https://tvevents.org/Soccer.php/Taichung-Blue-Whale---Taipei-Bravo/3885769/",
+      "has_tv": false,
+      "has_pred": false
     },
     {
-      "title": "Bangladesh Police vs Bashundhara Kings",
+      "title": "Abahani Limited vs Fortis",
       "sport": "Soccer",
       "league": "Bangladesh BFL",
-      "time": "January 01, 2027 03:30:00",
-      "url": "https://tvevents.org/Soccer.php/Bangladesh-Police---Bashundhara-Kings/3962907/",
+      "time": "January 02, 2027 03:30:00",
+      "url": "https://tvevents.org/Soccer.php/Abahani-Limited---Fortis/3964198/",
       "has_tv": true,
       "has_pred": false
     },
     {
-      "title": "Mohammedan vs Brothers Union",
-      "sport": "Soccer",
-      "league": "Bangladesh BFL",
-      "time": "January 01, 2027 03:30:00",
-      "url": "https://tvevents.org/Soccer.php/Mohammedan---Brothers-Union/3962908/",
-      "has_tv": true,
-      "has_pred": false
-    },
-    {
-      "title": "Fakirerpool YMC vs Chattogram City",
-      "sport": "Soccer",
-      "league": "Bangladesh BFL",
-      "time": "January 01, 2027 03:30:00",
-      "url": "https://tvevents.org/Soccer.php/Fakirerpool-YMC---Chattogram-City/3964257/",
-      "has_tv": true,
-      "has_pred": false
-    },
-    {
-      "title": "Wonju Dongbu Promy vs Changwon LG Sakers",
+      "title": "Goyang Sono Skygunners vs Jeonju KCC Egis",
       "sport": "Basketball",
       "league": "KBL",
-      "time": "January 01, 2027 00:00:00",
-      "url": "https://tvevents.org/Basketball.php/Wonju-Dongbu-Promy---Changwon-LG-Sakers/3963598/",
+      "time": "January 02, 2027 00:00:00",
+      "url": "https://tvevents.org/Basketball.php/Goyang-Sono-Skygunners---Jeonju-KCC-Egis/3964641/",
       "has_tv": false,
       "has_pred": false
     },
     {
-      "title": "Kobe Storks vs Shinshu Brave Warriors Nagano",
+      "title": "Daegu KOGAS vs Suwon KT Sonicboom",
       "sport": "Basketball",
-      "league": "Japan B League Premier",
-      "time": "January 01, 2027 00:05:00",
-      "url": "https://tvevents.org/Basketball.php/Kobe-Storks---Shinshu-Brave-Warriors-Nagano/3963496/",
+      "league": "KBL",
+      "time": "January 02, 2027 00:00:00",
+      "url": "https://tvevents.org/Basketball.php/Daegu-KOGAS---Suwon-KT-Sonicboom/3964642/",
       "has_tv": false,
       "has_pred": false
     },
     {
-      "title": "Kawasaki Brave Thunders vs Akita Northern Happinets",
-      "sport": "Basketball",
-      "league": "Japan B League Premier",
-      "time": "January 01, 2027 01:05:00",
-      "url": "https://tvevents.org/Basketball.php/Kawasaki-Brave-Thunders---Akita-Northern-Happinets/3963497/",
-      "has_tv": false,
-      "has_pred": false
-    },
-    {
-      "title": "Asan Woori Bank Wibee vs Cheongju KB Stars",
+      "title": "Yongin Samsung Blueminx vs Busan BNK Sum",
       "sport": "Basketball",
       "league": "WKBL",
-      "time": "January 01, 2027 02:00:00",
-      "url": "https://tvevents.org/Basketball.php/Asan-Woori-Bank-Wibee---Cheongju-KB-Stars/3963600/",
+      "time": "January 02, 2027 00:00:00",
+      "url": "https://tvevents.org/Basketball.php/Yongin-Samsung-Blueminx---Busan-BNK-Sum/3964696/",
       "has_tv": false,
       "has_pred": false
     },
     {
-      "title": "Elina Nepliy vs Ekaterina Yashina",
-      "sport": "Tennis",
-      "league": "ITF Women Singles W35 Pune 2",
-      "time": "January 01, 2027 00:00:00",
-      "url": "https://tvevents.org/Tennis.php/Elina-Nepliy---Ekaterina-Yashina/3964000/",
-      "has_tv": false,
-      "has_pred": false
-    },
-    {
-      "title": "Sahaja Yamalapalli vs Zuzanna Pawlikowska",
-      "sport": "Tennis",
-      "league": "ITF Women Singles W35 Pune 2",
-      "time": "January 01, 2027 00:00:00",
-      "url": "https://tvevents.org/Tennis.php/Sahaja-Yamalapalli---Zuzanna-Pawlikowska/3964012/",
-      "has_tv": false,
-      "has_pred": false
-    },
-    {
-      "title": "Ella Seidel vs Shrivalli Rashmikaa Bhamidipaty",
-      "sport": "Tennis",
-      "league": "ITF Women Singles W35 Pune 2",
-      "time": "January 01, 2027 02:35:00",
-      "url": "https://tvevents.org/Tennis.php/Ella-Seidel---Shrivalli-Rashmikaa-Bhamidipaty/3964011/",
-      "has_tv": false,
-      "has_pred": false
-    },
-    {
-      "title": "Maria Golovina vs Victoria Milovanova",
-      "sport": "Tennis",
-      "league": "ITF Women Singles W35 Pune 2",
-      "time": "January 01, 2027 02:35:00",
-      "url": "https://tvevents.org/Tennis.php/Maria-Golovina---Victoria-Milovanova/3964047/",
-      "has_tv": false,
-      "has_pred": false
-    },
-    {
-      "title": "Cardiff Devils vs Guildford Flames",
-      "sport": "Ice Hockey",
-      "league": "United Kingdom Elite League",
-      "time": "January 01, 2027 11:00:00",
-      "url": "https://tvevents.org/Hockey.php/Cardiff-Devils---Guildford-Flames/3963748/",
+      "title": "Levanga Hokkaido vs Utsunomiya Brex",
+      "sport": "Basketball",
+      "league": "Japan B League Premier",
+      "time": "January 02, 2027 00:05:00",
+      "url": "https://tvevents.org/Basketball.php/Levanga-Hokkaido---Utsunomiya-Brex/3964127/",
       "has_tv": false,
       "has_pred": true
     },
     {
-      "title": "Graz 99ers vs Red Bull Salzburg",
-      "sport": "Ice Hockey",
-      "league": "Austrian Ice Hockey League",
-      "time": "January 01, 2027 11:30:00",
-      "url": "https://tvevents.org/Hockey.php/Graz-99ers---Red-Bull-Salzburg/3963715/",
-      "has_tv": true,
+      "title": "Ekaterina Yashina vs Sahaja Yamalapalli",
+      "sport": "Tennis",
+      "league": "ITF Women Singles W35 Pune 2",
+      "time": "January 02, 2027 00:00:00",
+      "url": "https://tvevents.org/Tennis.php/Ekaterina-Yashina---Sahaja-Yamalapalli/3964550/",
+      "has_tv": false,
       "has_pred": false
     },
     {
-      "title": "TWK Innsbruck vs Black Wings Linz",
+      "title": "Dane Sweeny vs Lloyd Harris",
+      "sport": "Tennis",
+      "league": "ATP Brisbane",
+      "time": "January 02, 2027 00:00:00",
+      "url": "https://tvevents.org/Tennis.php/Dane-Sweeny---Lloyd-Harris/3964587/",
+      "has_tv": false,
+      "has_pred": true
+    },
+    {
+      "title": "Titouan Droguet vs Philip Sekulic",
+      "sport": "Tennis",
+      "league": "ATP Brisbane",
+      "time": "January 02, 2027 00:35:00",
+      "url": "https://tvevents.org/Tennis.php/Titouan-Droguet---Philip-Sekulic/3964577/",
+      "has_tv": false,
+      "has_pred": true
+    },
+    {
+      "title": "Ethan Quinn vs Casey Hoole",
+      "sport": "Tennis",
+      "league": "ATP Brisbane",
+      "time": "January 02, 2027 00:35:00",
+      "url": "https://tvevents.org/Tennis.php/Ethan-Quinn---Casey-Hoole/3964583/",
+      "has_tv": false,
+      "has_pred": false
+    },
+    {
+      "title": "Pelicans U20 vs Ässät U20",
       "sport": "Ice Hockey",
-      "league": "Austrian Ice Hockey League",
-      "time": "January 01, 2027 11:30:00",
-      "url": "https://tvevents.org/Hockey.php/TWK-Innsbruck---Black-Wings-Linz/3963716/",
+      "league": "Finnish SM-sarja U20",
+      "time": "January 02, 2027 05:00:00",
+      "url": "https://tvevents.org/Hockey.php/Pelicans-U20---C384ssC3A4t-U20/3963395/",
+      "has_tv": false,
+      "has_pred": false
+    },
+    {
+      "title": "Ilves U20 vs HIFK U20",
+      "sport": "Ice Hockey",
+      "league": "Finnish SM-sarja U20",
+      "time": "January 02, 2027 06:00:00",
+      "url": "https://tvevents.org/Hockey.php/Ilves-U20---HIFK-U20/3963396/",
+      "has_tv": false,
+      "has_pred": false
+    },
+    {
+      "title": "Genève-Servette vs Bern",
+      "sport": "Ice Hockey",
+      "league": "Swiss National League Hockey",
+      "time": "January 02, 2027 08:00:00",
+      "url": "https://tvevents.org/Hockey.php/GenC3A8ve-Servette---Bern/3960937/",
       "has_tv": true,
       "has_pred": true
     }
